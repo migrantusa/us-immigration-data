@@ -9,9 +9,73 @@ overwrite it; this file keeps the change itself.
 [`scripts/refresh.py`](scripts/refresh.py). Canonical human-readable version, with
 full context on each entry: <https://migrantusa.com/updates/>
 
-Showing the 40 most recent of 267 recorded changes. Source data as of 2026-11-18.
+Showing the 40 most recent of 280 recorded changes. Source data as of 2026-11-18.
 
 ---
+
+### 2026-11-28 · CORRECTION
+
+**Correction: the Special Immigrant Juvenile page said the petition was free; an H.R.1 fee of $250 applies**
+
+The Special Immigrant Juvenile page described the petition as free. Public Law 119-21 (H.R.1) added a separate "I-360 Special Immigrant Juvenile (SIJ) Fee," listed at $250 for fiscal year 2027 in the Federal Register's fee table (document 2026-20187). The page now shows that fee from our fee dataset. An unsourced line about an annual cap was removed.
+
+Primary source: <https://www.federalregister.gov/documents/2026/10/01/2026-20187/fiscal-year-2027-inflation-adjustment-to-hr-1-immigration-fees>
+
+### 2026-11-28 · PROCEDURES
+
+**Form I-131: from December 21, 2026 USCIS accepts only the 04/22/26 edition**
+
+The I-131 page now quotes USCIS's edition notice: "Starting Dec. 21, 2026, we will accept only the 04/22/26 edition. Until that date, we will continue to accept the 01/20/25 edition."
+
+Primary source: <https://www.uscis.gov/i-131>
+
+### 2026-11-28 · DATA
+
+**Visa interview wait times updated to the State Department's November 24, 2026 edition**
+
+The wait-time table for the 22 Latin American posts we track now matches the State Department page marked "Last updated: 24-NOV-2026" (16 values changed from the October 21 edition).
+
+Primary source: <https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html>
+
+### 2026-11-28 · DATA
+
+**Visa Bulletin for December 2026 loaded: 12 cut-off dates advanced, none moved back**
+
+The visa bulletin tables and the movement dataset now carry the State Department's December 2026 bulletin. Compared with November, 12 cut-off dates advanced, 91 held and none retrogressed; 47 cells are current.
+
+Primary source: <https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html>
+
+### 2026-11-27 · TPS
+
+**Lebanon TPS: the listed date, November 27, 2026, passed with no notice published**
+
+Lebanon's listed TPS date, November 27, 2026, has passed. As read on November 28, 2026, no Federal Register notice for Lebanon has been published since the six-month automatic extension of May 29, 2026, and the USCIS Lebanon page (last updated May 29, 2026) still lists "TPS Designated Through: Nov. 27, 2026". Unlike the El Salvador, Sudan and Ukraine pages, it carries no alert about a coming announcement. Our TPS pages and work-permit table now show Lebanon as "listed date passed" and state no new end date.
+
+Primary source: <https://www.uscis.gov/humanitarian/temporary-protected-status/temporary-protected-status-designated-country-lebanon>
+
+### 2026-11-23 · RULE-CHANGE
+
+**Employee or independent contractor: Labor Department final rule published, in effect January 22, 2027**
+
+The Department of Labor published its final rule on employee or independent contractor status under the Fair Labor Standards Act on November 23, 2026 (91 FR 75646). The workplace rights page now states the test that applies before January 22, 2027 and the test that starts January 22, 2027, quoting the rule.
+
+Primary source: <https://www.federalregister.gov/documents/2026/11/23/2026-23777/employee-or-independent-contractor-status-under-the-fair-labor-standards-act-family-and-medical>
+
+### 2026-11-23 · COURTS
+
+**HUD mixed-status housing rule: four lawsuits filed between November 16 and 23, 2026**
+
+Four lawsuits now challenge the HUD final rule at 91 FR 72978: M.P. v. Turner (C.D. Cal., filed November 16), Massachusetts Union of Public Housing Tenants v. Turner (D. Mass., November 19), and California v. HUD and City of San Francisco v. HUD (D. Mass., both November 23). The housing hub lists each case with its docket; the state housing and HUD-office pages point to that list. On CourtListener's copies of the four dockets, read November 28, 2026, we found no order blocking the rule.
+
+Primary source: <https://www.courtlistener.com/docket/75127902/mp-v-scott-turner/>
+
+### 2026-11-23 · COURTS
+
+**Immigration courts: new EOIR memo replaces some first hearings with written deadlines for people who have a lawyer**
+
+EOIR Policy Memorandum 27-02, effective November 23, 2026, cancels PM 21-18 and sets a revised case-flow model for certain represented cases. The Notice to Appear page now quotes the memo's own deadlines and its warning that a hearing stays on the calendar unless the court sends a notice saying otherwise.
+
+Primary source: <https://www.justice.gov/eoir/media/1474016/dl?inline>
 
 ### 2026-11-21 · PROCEDURES
 
@@ -268,70 +332,6 @@ Primary source: <https://www.courtlistener.com/docket/72122041/jane-doe-1-v-unit
 Re-read November 21, 2026: both USCIS pages (last updated October 19, 2026) still say an announcement will be made at the appropriate time and that holders retain protection including work authorization; no Federal Register document for Sudan or Ukraine TPS since January 18, 2025 (positive control: Lebanon 2026-10704 returns); nothing on public inspection; E-Verify guidance unchanged since October 19. Checked dates updated.
 
 Primary source: <https://www.uscis.gov/humanitarian/temporary-protected-status/temporary-protected-status-designated-country-sudan>
-
-### 2026-11-21 · BENEFITS
-
-**California Medi-Cal: adult dental cut delayed to July 1, 2027; premiums for adults 19-59 set to rise to $50 from July 1, 2027**
-
-California's 2026-27 Enacted Budget Summary delays the elimination of full-scope dental coverage for Medi-Cal adults with unsatisfactory immigration status to July 1, 2027 (restricted-scope emergency dental continues) and raises their monthly premium (ages 19-59) from $30 to $50 effective July 1, 2027, subject to a determination in the 2027-28 May Revision. The health-coverage dataset's California entry and timeline were corrected (they said dental ends July 1, 2026 and premiums are $30).
-
-Primary source: <https://ebudget.ca.gov/2026-27/pdf/Enacted/BudgetSummary/HealthandHumanServices.pdf>
-
-### 2026-11-17 · CONSULATES
-
-**Honduras suspended passport issuance November 17-22, 2026, including at consular offices abroad**
-
-Honduras's migration institute (INM) announced that passport issuance would be suspended "a nivel nacional e internacional" from Tuesday, November 17 to Sunday, November 22, 2026, while it updated its passport-issuance system (Sistema Integral Migratorio). INM said no travel documents would be processed during that time at service centers in Honduras, airport offices or consular offices abroad, and that service was set to resume on Monday, November 23, 2026. The notices do not name individual consulates or say what happens to appointments booked for those dates (checked November 21, 2026).
-
-Primary source: <https://inm.gob.hn/noticias/migracion-honduras-suspende-emision-de-pasaportes-del-17-al-22-de-noviembre>
-
-### 2026-11-17 · RULE-CHANGE
-
-**DOJ final rule brings back the 10-day immigration-appeal deadline and default summary dismissal (effective December 17, 2026)**
-
-The Justice Department's final rule Appellate Procedures for the Board of Immigration Appeals (FR Doc 2026-23320), published November 17, 2026 and effective December 17, 2026, finalizes the February 2026 interim rule with minor changes. It re-adopts the three provisions a federal court vacated on March 8, 2026 in Amica Center v. EOIR: the appeal deadline cut from 30 to 10 days (except appeals of the merits of certain asylum decisions), issues not raised in the Notice of Appeal deemed waived, and default summary dismissal by a single Board Member within 15 days of filing unless a majority of permanent Board members votes en banc within 10 days to accept the appeal. DOJ says the rule does not apply to appeals already pending before the Board.
-
-Primary source: <https://www.federalregister.gov/documents/2026/11/17/2026-23320/appellate-procedures-for-the-board-of-immigration-appeals>
-
-### 2026-11-12 · RULE-CHANGE
-
-**HUD final rule: every household member must show citizenship or eligible immigration status, and prorated assistance for mixed-status families becomes temporary (effective December 14, 2026)**
-
-HUD's final rule Housing and Community Development Act of 1980: Verification of Eligible Status (FR Doc. 2026-23003, 91 FR 72978), published November 12, 2026 and effective December 14, 2026, requires evidence of U.S. citizenship or eligible immigration status from every applicant and tenant in public housing, the Section 8 programs and Section 236, regardless of age, with primary verification through DHS's SAVE system. Prorated assistance for a mixed family lasts while the other members' status is pending final verification, or for families that qualify for continued assistance (families assisted on June 19, 1995 that meet the rule's conditions) or a temporary deferral of termination of up to 18 months in total. Tenants in mixed families who have not submitted evidence must do so within 90 days of December 14, 2026, with extensions limited to 60 days in total, and housing agencies and owners must send the required notice by January 11, 2027.
-
-Primary source: <https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status>
-
-### 2026-11-01 · CONSULATES
-
-**Cuba's new Migration, Citizenship and Foreign Nationals laws (Leyes 171, 172 and 173) are now in force**
-
-The three laws published in Gaceta Oficial No. 39 on May 5, 2026, together with their regulations, took effect on Sunday, November 1, 2026, Granma reported on November 2. Ley 172 repeals Decreto-Ley 352 on citizenship by descent, and Ley 171 replaces the 24-month stay-abroad rule with "residencia efectiva migratoria". Procedures already under way when Decreto 136 took effect continue under the earlier rules. As of November 3, 2026, the Cuban consular page for the United States had not yet updated its instructions.
-
-Primary source: <https://www.granma.cu/cuba/2026-11-02/entra-en-vigor-nuevo-marco-legal-para-la-migracion-la-extranjeria-y-la-ciudadania-cubanas-02-11-2026-13-11-14>
-
-### 2026-10-16 · FEES
-
-**H.R. 1 fiscal year 2027 fee amounts now in effect: Annual Asylum Fee $105, initial work permit $570, TPS registration $520, parole $1,050, in-absentia fee $5,300**
-
-The fiscal year 2027 inflation adjustment to the fees created by H.R. 1 took effect on October 16, 2026, under three Federal Register notices published October 1, 2026 (CBP 2026-20185, 91 FR 62534; ICE 2026-20186, 91 FR 62542; DHS/USCIS 2026-20187, 91 FR 62540). USCIS requires the new amounts for requests postmarked on or after that date; the parole fee applies to grants of parole on or after it. New amounts: Annual Asylum Fee $105 (was $102); initial I-765 work permit for asylum, parole and TPS $570 (was $560); TPS registration (I-821) $520 (was $510); parole fee $1,050 (was $1,020); in-absentia removal fee and between-ports apprehension fee $5,300 (was $5,130). Unchanged: I-589 filing fee $100, I-765 renewals $280, SIJ petition $250, I-94 $24. The pages on this site that quote these fees now show the fiscal year 2027 amounts. The proposal to raise the in-absentia fee to $18,000 (FR 2026-10082) is still only proposed.
-
-Primary source: <https://www.federalregister.gov/documents/2026/10/01/2026-20187/fiscal-year-2027-inflation-adjustment-to-hr-1-immigration-fees>
-
-### 2026-10-14 · RULE-CHANGE
-
-**Refugee-status termination: 10 days to answer a Notice of Intent to Terminate (interim final rule)**
-
-A DHS interim final rule effective October 14, 2026 (FR Doc. 2026-20956, 91 FR 65077) reduces the response period to a Notice of Intent to Terminate refugee status from thirty to ten days, for people DHS determines were not refugees at admission. An interview request must also be made within that period. Comments are accepted until November 13, 2026.
-
-Primary source: <https://www.federalregister.gov/documents/2026/10/14/2026-20956/>
-
-### 2026-10-14 · COURTS
-
-**Government appeals the Diversity Visa orders in Medani v. Trump; status conference moved to October 22**
-
-On October 14, 2026 the government filed a notice of appeal to the Ninth Circuit in Medani v. Trump (N.D. Cal. No. 5:26-cv-06332) from the September 30, 2026 order and the earlier class-certification, preliminary-injunction and enforcement orders. On October 13, 2026 the court granted the government's motion for an extension of time and clarification and continued the October 15 status conference to October 22, 2026.
-
-Primary source: <https://www.courtlistener.com/docket/73529774/medani-v-trump/>
 
 ---
 

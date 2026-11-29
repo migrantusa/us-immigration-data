@@ -2,17 +2,17 @@
  "_meta": {
   "title_en": "Immigration litigation tracker — 62 cases, status and dated movement",
   "title_es": "Rastreador de litigios migratorios — 62 casos, estado y movimiento fechado",
-  "as_of": "2026-11-21",
+  "as_of": "2026-11-28",
   "source": "MigrantUSA's own case tracker, maintained from the primary record for each case: the court's order or opinion, the Federal Register document, and the agency's own alert page. Each case entry carries its docket number and court so any row can be checked at the source.",
   "source_url": "https://migrantusa.com/immigration-cases/",
   "case_count": 62,
-  "event_count": 391,
-  "dated_event_count": 387,
+  "event_count": 406,
+  "dated_event_count": 402,
   "anchor_event_count": 4,
   "upcoming_event_count": 0,
   "next_scheduled_date": null,
   "earliest_event": "1997-01-28",
-  "latest_event": "2026-11-18",
+  "latest_event": "2026-11-20",
   "months_covered": 35,
   "busiest_month": "2026-06",
   "busiest_month_events": 41,
@@ -20,9 +20,9 @@
   "quantified_case_count": 6,
   "people_affected_total": 3229724,
   "status_counts": {
-   "decided": 8,
    "partially_blocked": 9,
    "in_effect": 21,
+   "decided": 8,
    "active_litigation": 10,
    "awaiting_decision": 6,
    "injunction_in_effect": 8
@@ -30,6 +30,56 @@
   "notes": "Counts describe the cases we track, not the universe of immigration litigation. 'Status' is the case's posture at last check, not a prediction and not legal advice about any individual's situation."
  },
  "cases": [
+  {
+   "id": "sijs-deferred-action-rescission",
+   "title_en": "SIJS Deferred Action and Work Permit Changes",
+   "title_es": "Cambios en la acción diferida y el permiso de trabajo (SIJS)",
+   "case_name": "A.C.R. v. Noem",
+   "docket": "No. 1:25-cv-03962 (E.D.N.Y.); appeal pending in the U.S. Court of Appeals for the Second Circuit",
+   "court_en": "U.S. District Court for the Eastern District of New York (appeal pending before the U.S. Court of Appeals for the Second Circuit)",
+   "court_es": "Tribunal de Distrito de EE. UU. para el Distrito Este de Nueva York (apelación pendiente ante la Corte de Apelaciones del Segundo Circuito)",
+   "status": "partially_blocked",
+   "status_label_en": "Partially blocked",
+   "status_label_es": "Parcialmente bloqueada",
+   "what_it_affects_en": "Affects immigrant youth who have an approved Special Immigrant Juvenile Status (SIJS) petition but cannot yet apply for a green card because no visa is available. Under the 2022 policy, USCIS automatically considered these youth for deferred action, which provides protection from deportation and access to a work permit (EAD). The changes determine whether that automatic consideration continues: petitions filed before May 10, 2026 are still considered automatically, while petitions filed on or after that date are not. Young people who already hold SIJS-based deferred action generally keep it, and their work permit, until it expires, though USCIS can end it case by case. Advocacy groups estimate the policy has affected roughly 200,000 SIJS youth.",
+   "what_it_affects_es": "Afecta a jóvenes inmigrantes que tienen una petición aprobada de Estatus Especial de Inmigrante Juvenil (SIJS) pero que aún no pueden solicitar la residencia permanente porque no hay una visa disponible. Bajo la política de 2022, USCIS consideraba automáticamente a estos jóvenes para la acción diferida, lo que ofrece protección contra la deportación y acceso a un permiso de trabajo (EAD). Los cambios determinan si esa consideración automática continúa: las peticiones presentadas antes del 10 de mayo de 2026 aún se consideran automáticamente, mientras que las presentadas en esa fecha o después no. Los jóvenes que ya tienen acción diferida basada en el SIJS por lo general la conservan, junto con su permiso de trabajo, hasta que venza, aunque USCIS puede terminarla caso por caso. Grupos de defensa estiman que la política ha afectado a unos 200,000 jóvenes con SIJS.",
+   "people_affected": null,
+   "timeline_events": 7,
+   "first_event": "2025-06-06",
+   "latest_event": "2026-11-20",
+   "last_checked": "2026-11-28",
+   "topics": [
+    "green-card",
+    "work-permit"
+   ],
+   "url_en": "/immigration-cases/sijs-deferred-action-and-work-permit-changes/",
+   "url_es": "/es/casos-de-inmigracion/sijs-cambios-en-accion-diferida-y-permiso-de-trabajo/"
+  },
+  {
+   "id": "tps-terminations",
+   "title_en": "TPS termination litigation",
+   "title_es": "Litigio sobre la terminación del TPS",
+   "case_name": "Mullin v. Doe / Trump v. Miot; National TPS Alliance v. Noem",
+   "docket": "Nos. 25-1083 & 25-1084 (U.S.); Nos. 25A326, 26-48 & 26A714 (U.S.); 9th Cir. No. 25-5724; 3:25-cv-01766 (N.D. Cal.)",
+   "court_en": "U.S. Supreme Court; 9th Circuit; N.D. California",
+   "court_es": "Corte Suprema de EE.UU.; Noveno Circuito; Distrito Norte de California",
+   "status": "in_effect",
+   "status_label_en": "Policy in effect",
+   "status_label_es": "Política en vigor",
+   "what_it_affects_en": "Holders of Temporary Protected Status from countries whose 2025 termination notices were challenged in court — chiefly Venezuela, Haiti, Syria, Honduras, Nicaragua and Nepal — and their U.S. employers and U.S.-citizen children. After the June 25, 2026 ruling these terminations are in effect.",
+   "what_it_affects_es": "Titulares del Estatus de Protección Temporal de países cuyos avisos de terminación de 2025 fueron impugnados en los tribunales — principalmente Venezuela, Haití, Siria, Honduras, Nicaragua y Nepal — y sus empleadores e hijos ciudadanos estadounidenses. Tras el fallo del 25 de junio de 2026, estas terminaciones están en vigor.",
+   "people_affected": 359091,
+   "timeline_events": 27,
+   "first_event": "2025-05-19",
+   "latest_event": "2026-11-19",
+   "last_checked": "2026-11-28",
+   "topics": [
+    "tps",
+    "work-permit"
+   ],
+   "url_en": "/immigration-cases/tps-termination-litigation/",
+   "url_es": "/es/casos-de-inmigracion/litigio-terminacion-tps/"
+  },
   {
    "id": "benefits-adjudication-hold-vacated",
    "title_en": "Court vacates USCIS asylum and benefits adjudication holds (39 countries)",
@@ -72,7 +122,7 @@
    "timeline_events": 6,
    "first_event": "2025-04-14",
    "latest_event": "2026-11-17",
-   "last_checked": "2026-11-21",
+   "last_checked": "2026-11-28",
    "topics": [
     "enforcement",
     "asylum"
@@ -103,6 +153,30 @@
    ],
    "url_en": "/immigration-cases/ead-automatic-540-day-extension-eliminated/",
    "url_es": "/es/casos-de-inmigracion/extension-automatica-540-dias-permiso-trabajo-eliminada/"
+  },
+  {
+   "id": "day-one-asylum-bar",
+   "title_en": "Day-one asylum suspension (Proclamation 10888)",
+   "title_es": "Suspensión del asilo del primer día (Proclamación 10888)",
+   "case_name": "Mullin v. Refugee and Immigrant Center for Education and Legal Services; RAICES v. Noem",
+   "docket": "U.S. No. 26-239; D.C. Cir. No. 25-5243 (appeal from D.D.C. No. 1:25-cv-00306, Moss, J.)",
+   "court_en": "U.S. Supreme Court; U.S. Court of Appeals for the D.C. Circuit",
+   "court_es": "Corte Suprema de EE.UU.; Circuito de DC",
+   "status": "partially_blocked",
+   "status_label_en": "Partially blocked",
+   "status_label_es": "Parcialmente bloqueada",
+   "what_it_affects_en": "Affects noncitizens present in or arriving at the U.S. southern border who seek asylum — the litigation covers a certified nationwide class of all individuals subject to Proclamation 10888 who are now or will be present in the United States. Because of a partial appellate stay, the proclamation's bar on asylum still operates at the border, while withholding-of-removal and Convention Against Torture protection screening remains available.",
+   "what_it_affects_es": "No ciudadanos presentes en o llegando a la frontera sur de EE.UU. que buscan asilo — el litigio cubre una clase nacional certificada de todas las personas sujetas a la Proclamación 10888 que están o estarán en EE.UU. Por una suspensión parcial de apelación, la prohibición del asilo sigue operando en la frontera, mientras que la evaluación para withholding of removal y protección bajo la Convención contra la Tortura sigue disponible.",
+   "people_affected": null,
+   "timeline_events": 9,
+   "first_event": "2025-01-20",
+   "latest_event": "2026-11-13",
+   "last_checked": "2026-11-28",
+   "topics": [
+    "asylum"
+   ],
+   "url_en": "/immigration-cases/asylum-suspension-proclamation/",
+   "url_es": "/es/casos-de-inmigracion/proclamacion-suspension-asilo/"
   },
   {
    "id": "chnv-parole",
@@ -154,6 +228,31 @@
    ],
    "url_en": "/immigration-cases/hr1-obbba-asylum-ead-tps-immigration-fees-2025/",
    "url_es": "/es/casos-de-inmigracion/tarifas-migratorias-hr1-obbba-asilo-permiso-trabajo-tps-2025/"
+  },
+  {
+   "id": "tuition-equity",
+   "title_en": "In-state tuition for undocumented students",
+   "title_es": "Matrícula estatal para estudiantes indocumentados",
+   "case_name": "U.S. challenges to state tuition-equity laws (8 U.S.C. § 1623)",
+   "docket": "multiple — e.g., 5th Cir. No. 25-10898 (TX); D. Minn. 0:25-cv-02668; S.D. Ill. 3:25-cv-01691; D. Del. 1:26-cv-01266 (University of Delaware); M.D. Pa. 4:26-cv-03279 (Penn State)",
+   "court_en": "Multiple U.S. District Courts; 5th, 6th, 8th & 10th Circuits",
+   "court_es": "Varios tribunales federales de distrito; Circuitos 5.º, 6.º, 8.º y 10.º",
+   "status": "active_litigation",
+   "status_label_en": "Active litigation",
+   "status_label_es": "Litigio activo",
+   "what_it_affects_en": "Undocumented students (and, depending on the state, DACA recipients and some other noncitizens) who qualify for in-state tuition rates at public colleges. Where laws were struck, affected students lose in-state rates; the status of each pending case is in the case timeline.",
+   "what_it_affects_es": "Estudiantes indocumentados (y, según el estado, beneficiarios de DACA y otros no ciudadanos) que califican para tarifas de matrícula estatal en universidades públicas. Donde se anularon las leyes, los estudiantes afectados pierden la tarifa estatal; la situación de cada caso pendiente está en la cronología del caso.",
+   "people_affected": null,
+   "timeline_events": 18,
+   "first_event": "2025-06-04",
+   "latest_event": "2026-11-05",
+   "last_checked": "2026-11-21",
+   "topics": [
+    "tuition",
+    "benefits"
+   ],
+   "url_en": "/immigration-cases/in-state-tuition-equity/",
+   "url_es": "/es/casos-de-inmigracion/matricula-estatal-equidad/"
   },
   {
    "id": "adjustment-of-status-memo",
@@ -280,31 +379,6 @@
    "url_es": "/es/casos-de-inmigracion/tennessee-sb-1779-permanecer-tras-una-orden-de-expulsion/"
   },
   {
-   "id": "tuition-equity",
-   "title_en": "In-state tuition for undocumented students",
-   "title_es": "Matrícula estatal para estudiantes indocumentados",
-   "case_name": "U.S. challenges to state tuition-equity laws (8 U.S.C. § 1623)",
-   "docket": "multiple — e.g., 5th Cir. No. 25-10898 (TX); D. Minn. 0:25-cv-02668; S.D. Ill. 3:25-cv-01691",
-   "court_en": "Multiple U.S. District Courts; 5th, 6th, 8th & 10th Circuits",
-   "court_es": "Varios tribunales federales de distrito; Circuitos 5.º, 6.º, 8.º y 10.º",
-   "status": "active_litigation",
-   "status_label_en": "Active litigation",
-   "status_label_es": "Litigio activo",
-   "what_it_affects_en": "Undocumented students (and, depending on the state, DACA recipients and some other noncitizens) who qualify for in-state tuition rates at public colleges. Where laws were struck, affected students lose in-state rates; where cases continue, eligibility holds pending the courts.",
-   "what_it_affects_es": "Estudiantes indocumentados (y, según el estado, beneficiarios de DACA y otros no ciudadanos) que califican para tarifas de matrícula estatal en universidades públicas. Donde se anularon las leyes, los estudiantes afectados pierden la tarifa estatal; donde el caso continúa, la elegibilidad se mantiene a la espera de los tribunales.",
-   "people_affected": null,
-   "timeline_events": 16,
-   "first_event": "2025-06-04",
-   "latest_event": "2026-10-05",
-   "last_checked": "2026-11-21",
-   "topics": [
-    "tuition",
-    "benefits"
-   ],
-   "url_en": "/immigration-cases/in-state-tuition-equity/",
-   "url_es": "/es/casos-de-inmigracion/matricula-estatal-equidad/"
-  },
-  {
    "id": "civil-denaturalization-surge",
    "title_en": "Civil denaturalization: efforts to revoke naturalized U.S. citizenship",
    "title_es": "Desnaturalización civil: esfuerzos para revocar la ciudadanía estadounidense naturalizada",
@@ -346,7 +420,7 @@
    "timeline_events": 12,
    "first_event": "2025-01-20",
    "latest_event": "2026-10-05",
-   "last_checked": "2026-11-21",
+   "last_checked": "2026-11-28",
    "topics": [
     "citizenship",
     "kyr"
@@ -396,7 +470,7 @@
    "timeline_events": 6,
    "first_event": "2025-11-19",
    "latest_event": "2026-09-18",
-   "last_checked": "2026-11-21",
+   "last_checked": "2026-11-28",
    "topics": [
     "benefits",
     "green-card"
@@ -454,31 +528,6 @@
    ],
    "url_en": "/immigration-cases/irs-ice-taxpayer-data-sharing/",
    "url_es": "/es/casos-de-inmigracion/irs-ice-comparticion-datos-contribuyentes/"
-  },
-  {
-   "id": "tps-terminations",
-   "title_en": "TPS termination litigation",
-   "title_es": "Litigio sobre la terminación del TPS",
-   "case_name": "Mullin v. Doe / Trump v. Miot; National TPS Alliance v. Noem",
-   "docket": "Nos. 25-1083 & 25-1084 (U.S.); No. 25A326 (U.S.); 3:25-cv-01766 (N.D. Cal.)",
-   "court_en": "U.S. Supreme Court; 9th Circuit; N.D. California",
-   "court_es": "Corte Suprema de EE.UU.; Noveno Circuito; Distrito Norte de California",
-   "status": "in_effect",
-   "status_label_en": "Policy in effect",
-   "status_label_es": "Política en vigor",
-   "what_it_affects_en": "Holders of Temporary Protected Status from countries whose 2025 termination notices were challenged in court — chiefly Venezuela, Haiti, Syria, Honduras, Nicaragua and Nepal — and their U.S. employers and U.S.-citizen children. After the June 25, 2026 ruling these terminations are in effect.",
-   "what_it_affects_es": "Titulares del Estatus de Protección Temporal de países cuyos avisos de terminación de 2025 fueron impugnados en los tribunales — principalmente Venezuela, Haití, Siria, Honduras, Nicaragua y Nepal — y sus empleadores e hijos ciudadanos estadounidenses. Tras el fallo del 25 de junio de 2026, estas terminaciones están en vigor.",
-   "people_affected": 359091,
-   "timeline_events": 20,
-   "first_event": "2025-05-19",
-   "latest_event": "2026-08-25",
-   "last_checked": "2026-11-21",
-   "topics": [
-    "tps",
-    "work-permit"
-   ],
-   "url_en": "/immigration-cases/tps-termination-litigation/",
-   "url_es": "/es/casos-de-inmigracion/litigio-terminacion-tps/"
   },
   {
    "id": "naturalization-fee-increase-2026",
@@ -619,7 +668,7 @@
    "timeline_events": 3,
    "first_event": "2026-02-23",
    "latest_event": "2026-07-21",
-   "last_checked": "2026-11-21",
+   "last_checked": "2026-11-28",
    "topics": [
     "asylum",
     "work-permit"
@@ -854,30 +903,6 @@
    "url_es": "/es/casos-de-inmigracion/ley-secure-america-fondos-para-control-migratorio/"
   },
   {
-   "id": "day-one-asylum-bar",
-   "title_en": "Day-one asylum suspension (Proclamation 10888)",
-   "title_es": "Suspensión del asilo del primer día (Proclamación 10888)",
-   "case_name": "RAICES v. Noem",
-   "docket": "D.C. Cir. No. 25-5243 (appeal from D.D.C. No. 1:25-cv-00306, Moss, J.)",
-   "court_en": "U.S. Court of Appeals for the D.C. Circuit",
-   "court_es": "Circuito de DC",
-   "status": "partially_blocked",
-   "status_label_en": "Partially blocked",
-   "status_label_es": "Parcialmente bloqueada",
-   "what_it_affects_en": "Affects noncitizens present in or arriving at the U.S. southern border who seek asylum — the litigation covers a certified nationwide class of all individuals subject to Proclamation 10888 who are now or will be present in the United States. Because of a partial appellate stay, the proclamation's bar on asylum still operates at the border, while withholding-of-removal and Convention Against Torture protection screening remains available.",
-   "what_it_affects_es": "No ciudadanos presentes en o llegando a la frontera sur de EE.UU. que buscan asilo — el litigio cubre una clase nacional certificada de todas las personas sujetas a la Proclamación 10888 que están o estarán en EE.UU. Por una suspensión parcial de apelación, la prohibición del asilo sigue operando en la frontera, mientras que la evaluación para withholding of removal y protección bajo la Convención contra la Tortura sigue disponible.",
-   "people_affected": null,
-   "timeline_events": 5,
-   "first_event": "2025-01-20",
-   "latest_event": "2026-06-08",
-   "last_checked": "2026-08-26",
-   "topics": [
-    "asylum"
-   ],
-   "url_en": "/immigration-cases/asylum-suspension-proclamation/",
-   "url_es": "/es/casos-de-inmigracion/proclamacion-suspension-asilo/"
-  },
-  {
    "id": "camp-east-montana-detention-conditions",
    "title_en": "Lawsuit over detention conditions at Camp East Montana (Fort Bliss, El Paso)",
    "title_es": "Demanda por las condiciones de detención en Camp East Montana (Fort Bliss, El Paso)",
@@ -926,31 +951,6 @@
    ],
    "url_en": "/immigration-cases/supreme-court-declines-cdl-undocumented-drivers-suit/",
    "url_es": "/es/casos-de-inmigracion/corte-suprema-rechaza-demanda-licencias-comerciales-indocumentados/"
-  },
-  {
-   "id": "sijs-deferred-action-rescission",
-   "title_en": "SIJS Deferred Action and Work Permit Changes",
-   "title_es": "Cambios en la acción diferida y el permiso de trabajo (SIJS)",
-   "case_name": "A.C.R. v. Noem",
-   "docket": "No. 1:25-cv-03962 (E.D.N.Y.); appeal pending in the U.S. Court of Appeals for the Second Circuit",
-   "court_en": "U.S. District Court for the Eastern District of New York (appeal pending before the U.S. Court of Appeals for the Second Circuit)",
-   "court_es": "Tribunal de Distrito de EE. UU. para el Distrito Este de Nueva York (apelación pendiente ante la Corte de Apelaciones del Segundo Circuito)",
-   "status": "partially_blocked",
-   "status_label_en": "Partially blocked",
-   "status_label_es": "Parcialmente bloqueada",
-   "what_it_affects_en": "Affects immigrant youth who have an approved Special Immigrant Juvenile Status (SIJS) petition but cannot yet apply for a green card because no visa is available. Under the 2022 policy, USCIS automatically considered these youth for deferred action, which provides protection from deportation and access to a work permit (EAD). The changes determine whether that automatic consideration continues: petitions filed before May 10, 2026 are still considered automatically, while petitions filed on or after that date are not. Young people who already hold SIJS-based deferred action generally keep it, and their work permit, until it expires, though USCIS can end it case by case. Advocacy groups estimate the policy has affected roughly 200,000 SIJS youth.",
-   "what_it_affects_es": "Afecta a jóvenes inmigrantes que tienen una petición aprobada de Estatus Especial de Inmigrante Juvenil (SIJS) pero que aún no pueden solicitar la residencia permanente porque no hay una visa disponible. Bajo la política de 2022, USCIS consideraba automáticamente a estos jóvenes para la acción diferida, lo que ofrece protección contra la deportación y acceso a un permiso de trabajo (EAD). Los cambios determinan si esa consideración automática continúa: las peticiones presentadas antes del 10 de mayo de 2026 aún se consideran automáticamente, mientras que las presentadas en esa fecha o después no. Los jóvenes que ya tienen acción diferida basada en el SIJS por lo general la conservan, junto con su permiso de trabajo, hasta que venza, aunque USCIS puede terminarla caso por caso. Grupos de defensa estiman que la política ha afectado a unos 200,000 jóvenes con SIJS.",
-   "people_affected": null,
-   "timeline_events": 5,
-   "first_event": "2025-06-06",
-   "latest_event": "2026-05-10",
-   "last_checked": "2026-08-26",
-   "topics": [
-    "green-card",
-    "work-permit"
-   ],
-   "url_en": "/immigration-cases/sijs-deferred-action-and-work-permit-changes/",
-   "url_es": "/es/casos-de-inmigracion/sijs-cambios-en-accion-diferida-y-permiso-de-trabajo/"
   },
   {
    "id": "i9-substantive-violations-reclassification",
@@ -1676,13 +1676,13 @@
   },
   {
    "month": "2025-09",
-   "events": 12,
-   "cases_with_activity": 11
+   "events": 13,
+   "cases_with_activity": 12
   },
   {
    "month": "2025-10",
-   "events": 9,
-   "cases_with_activity": 9
+   "events": 10,
+   "cases_with_activity": 10
   },
   {
    "month": "2025-11",
@@ -1726,28 +1726,28 @@
   },
   {
    "month": "2026-07",
-   "events": 31,
-   "cases_with_activity": 15
-  },
-  {
-   "month": "2026-08",
-   "events": 34,
+   "events": 33,
    "cases_with_activity": 16
   },
   {
+   "month": "2026-08",
+   "events": 35,
+   "cases_with_activity": 17
+  },
+  {
    "month": "2026-09",
-   "events": 31,
-   "cases_with_activity": 13
+   "events": 32,
+   "cases_with_activity": 14
   },
   {
    "month": "2026-10",
-   "events": 25,
-   "cases_with_activity": 13
+   "events": 28,
+   "cases_with_activity": 14
   },
   {
    "month": "2026-11",
-   "events": 8,
-   "cases_with_activity": 6
+   "events": 14,
+   "cases_with_activity": 10
   }
  ]
 }

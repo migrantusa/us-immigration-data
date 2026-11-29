@@ -57,6 +57,102 @@
  ],
  "changes": [
   {
+   "date": "2026-11-28",
+   "precision": "day",
+   "category": "correction",
+   "title_en": "Correction: the Special Immigrant Juvenile page said the petition was free; an H.R.1 fee of $250 applies",
+   "title_es": "Corrección: la página de Inmigrante Juvenil Especial decía que la petición era gratis; aplica una tarifa H.R.1 de $250",
+   "summary_en": "The Special Immigrant Juvenile page described the petition as free. Public Law 119-21 (H.R.1) added a separate \"I-360 Special Immigrant Juvenile (SIJ) Fee,\" listed at $250 for fiscal year 2027 in the Federal Register's fee table (document 2026-20187). The page now shows that fee from our fee dataset. An unsourced line about an annual cap was removed.",
+   "summary_es": "La página de Inmigrante Juvenil Especial describía la petición como gratuita. La Ley Pública 119-21 (H.R.1) agregó una tarifa aparte, la \"I-360 Special Immigrant Juvenile (SIJ) Fee\", que figura en $250 para el año fiscal 2027 en la tabla de tarifas del Registro Federal (documento 2026-20187). La página muestra ahora esa tarifa desde nuestro conjunto de datos de tarifas. Se eliminó una línea sin fuente sobre un tope anual.",
+   "link_en": "/procedures/path-to-legal-status/sij-special-immigrant-juvenile/",
+   "link_es": "/es/tramites/camino-a-estatus-legal/sij-inmigrante-juvenil-especial/",
+   "source_url": "https://www.federalregister.gov/documents/2026/10/01/2026-20187/fiscal-year-2027-inflation-adjustment-to-hr-1-immigration-fees"
+  },
+  {
+   "date": "2026-11-28",
+   "precision": "day",
+   "category": "procedures",
+   "title_en": "Form I-131: from December 21, 2026 USCIS accepts only the 04/22/26 edition",
+   "title_es": "Formulario I-131: desde el 21 de diciembre de 2026 USCIS acepta solo la edición 04/22/26",
+   "summary_en": "The I-131 page now quotes USCIS's edition notice: \"Starting Dec. 21, 2026, we will accept only the 04/22/26 edition. Until that date, we will continue to accept the 01/20/25 edition.\"",
+   "summary_es": "La página del I-131 cita ahora el aviso de edición de USCIS: \"Starting Dec. 21, 2026, we will accept only the 04/22/26 edition. Until that date, we will continue to accept the 01/20/25 edition\" (desde el 21 de diciembre de 2026 solo se aceptará la edición 04/22/26; hasta esa fecha se sigue aceptando la edición 01/20/25).",
+   "link_en": "/procedures/uscis/i-131-travel-document-advance-parole/",
+   "link_es": "/es/tramites/uscis/i-131-documento-viaje-advance-parole/",
+   "source_url": "https://www.uscis.gov/i-131"
+  },
+  {
+   "date": "2026-11-28",
+   "precision": "day",
+   "category": "data",
+   "title_en": "Visa interview wait times updated to the State Department's November 24, 2026 edition",
+   "title_es": "Tiempos de espera para entrevista de visa actualizados a la edición del 24 de noviembre de 2026 del Departamento de Estado",
+   "summary_en": "The wait-time table for the 22 Latin American posts we track now matches the State Department page marked \"Last updated: 24-NOV-2026\" (16 values changed from the October 21 edition).",
+   "summary_es": "La tabla de tiempos de espera de los 22 puestos consulares de América Latina que seguimos coincide ahora con la página del Departamento de Estado marcada \"Last updated: 24-NOV-2026\" (16 valores cambiaron frente a la edición del 21 de octubre).",
+   "link_en": "/datasets/visa-interview-wait-times/",
+   "link_es": "/es/datos/tiempos-espera-visa/",
+   "source_url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html"
+  },
+  {
+   "date": "2026-11-28",
+   "precision": "day",
+   "category": "data",
+   "title_en": "Visa Bulletin for December 2026 loaded: 12 cut-off dates advanced, none moved back",
+   "title_es": "Boletín de Visas de diciembre de 2026 cargado: 12 fechas de corte avanzaron, ninguna retrocedió",
+   "summary_en": "The visa bulletin tables and the movement dataset now carry the State Department's December 2026 bulletin. Compared with November, 12 cut-off dates advanced, 91 held and none retrogressed; 47 cells are current.",
+   "summary_es": "Las tablas del boletín de visas y el conjunto de datos de movimiento contienen ahora el boletín de diciembre de 2026 del Departamento de Estado. Frente a noviembre, 12 fechas de corte avanzaron, 91 se mantuvieron y ninguna retrocedió; 47 celdas están al corriente.",
+   "link_en": "/datasets/visa-bulletin-movement/",
+   "link_es": "/es/datos/movimiento-boletin-visas/",
+   "source_url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html"
+  },
+  {
+   "date": "2026-11-27",
+   "precision": "day",
+   "category": "tps",
+   "title_en": "Lebanon TPS: the listed date, November 27, 2026, passed with no notice published",
+   "title_es": "TPS de Líbano: la fecha indicada, 27 de noviembre de 2026, pasó sin que se publicara un aviso",
+   "summary_en": "Lebanon's listed TPS date, November 27, 2026, has passed. As read on November 28, 2026, no Federal Register notice for Lebanon has been published since the six-month automatic extension of May 29, 2026, and the USCIS Lebanon page (last updated May 29, 2026) still lists \"TPS Designated Through: Nov. 27, 2026\". Unlike the El Salvador, Sudan and Ukraine pages, it carries no alert about a coming announcement. Our TPS pages and work-permit table now show Lebanon as \"listed date passed\" and state no new end date.",
+   "summary_es": "La fecha indicada para el TPS de Líbano, 27 de noviembre de 2026, ya pasó. Según lo leído el 28 de noviembre de 2026, no se ha publicado ningún aviso en el Registro Federal sobre Líbano desde la extensión automática de seis meses del 29 de mayo de 2026, y la página de USCIS sobre Líbano (actualizada por última vez el 29 de mayo de 2026) todavía indica \"TPS Designated Through: Nov. 27, 2026\". A diferencia de las páginas de El Salvador, Sudán y Ucrania, no trae ninguna alerta sobre un anuncio próximo. Nuestras páginas de TPS y la tabla de permisos de trabajo muestran ahora a Líbano como \"fecha indicada ya pasó\" y no afirman ninguna fecha de término nueva.",
+   "link_en": "/procedures/tps-by-country/",
+   "link_es": "/es/tramites/tps-por-pais/",
+   "source_url": "https://www.uscis.gov/humanitarian/temporary-protected-status/temporary-protected-status-designated-country-lebanon"
+  },
+  {
+   "date": "2026-11-23",
+   "precision": "day",
+   "category": "rule-change",
+   "title_en": "Employee or independent contractor: Labor Department final rule published, in effect January 22, 2027",
+   "title_es": "Empleado o contratista independiente: regla final del Departamento de Trabajo publicada, entra en vigor el 22 de enero de 2027",
+   "summary_en": "The Department of Labor published its final rule on employee or independent contractor status under the Fair Labor Standards Act on November 23, 2026 (91 FR 75646). The workplace rights page now states the test that applies before January 22, 2027 and the test that starts January 22, 2027, quoting the rule.",
+   "summary_es": "El Departamento de Trabajo publicó el 23 de noviembre de 2026 su regla final sobre la condición de empleado o contratista independiente bajo la Ley de Normas Justas de Trabajo (91 FR 75646). La página de derechos laborales indica ahora la prueba que aplica antes del 22 de enero de 2027 y la que empieza el 22 de enero de 2027, citando la regla.",
+   "link_en": "/know-your-rights/workplace-rights/",
+   "link_es": "/es/conoce-tus-derechos/derechos-laborales/",
+   "source_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23777/employee-or-independent-contractor-status-under-the-fair-labor-standards-act-family-and-medical"
+  },
+  {
+   "date": "2026-11-23",
+   "precision": "day",
+   "category": "courts",
+   "title_en": "HUD mixed-status housing rule: four lawsuits filed between November 16 and 23, 2026",
+   "title_es": "Regla de HUD sobre familias de estatus mixto: cuatro demandas presentadas entre el 16 y el 23 de noviembre de 2026",
+   "summary_en": "Four lawsuits now challenge the HUD final rule at 91 FR 72978: M.P. v. Turner (C.D. Cal., filed November 16), Massachusetts Union of Public Housing Tenants v. Turner (D. Mass., November 19), and California v. HUD and City of San Francisco v. HUD (D. Mass., both November 23). The housing hub lists each case with its docket; the state housing and HUD-office pages point to that list. On CourtListener's copies of the four dockets, read November 28, 2026, we found no order blocking the rule.",
+   "summary_es": "Cuatro demandas impugnan ahora la regla final de HUD en 91 FR 72978: M.P. v. Turner (C.D. Cal., presentada el 16 de noviembre), Massachusetts Union of Public Housing Tenants v. Turner (D. Mass., 19 de noviembre), y California v. HUD y City of San Francisco v. HUD (D. Mass., ambas el 23 de noviembre). La página central de vivienda lista cada caso con su expediente; las páginas estatales de vivienda y de oficinas de HUD remiten a esa lista. En las copias de CourtListener de los cuatro expedientes, leídas el 28 de noviembre de 2026, no encontramos ninguna orden que bloquee la regla.",
+   "link_en": "/benefits/housing-by-state/#hud-rule-lawsuits",
+   "link_es": "/es/beneficios/vivienda-por-estado/#demandas-regla-hud",
+   "source_url": "https://www.courtlistener.com/docket/75127902/mp-v-scott-turner/"
+  },
+  {
+   "date": "2026-11-23",
+   "precision": "day",
+   "category": "courts",
+   "title_en": "Immigration courts: new EOIR memo replaces some first hearings with written deadlines for people who have a lawyer",
+   "title_es": "Cortes de inmigración: nuevo memorando de EOIR reemplaza algunas primeras audiencias por plazos escritos para quienes tienen abogado",
+   "summary_en": "EOIR Policy Memorandum 27-02, effective November 23, 2026, cancels PM 21-18 and sets a revised case-flow model for certain represented cases. The Notice to Appear page now quotes the memo's own deadlines and its warning that a hearing stays on the calendar unless the court sends a notice saying otherwise.",
+   "summary_es": "El Memorando de Política 27-02 de EOIR, vigente desde el 23 de noviembre de 2026, cancela el PM 21-18 y fija un modelo revisado de flujo de casos para ciertos casos con representación. La página del Aviso de Comparecencia cita ahora los plazos del propio memorando y su advertencia de que la audiencia sigue en el calendario salvo que la corte envíe un aviso que diga lo contrario.",
+   "link_en": "/know-your-rights/notice-to-appear/",
+   "link_es": "/es/conoce-tus-derechos/aviso-de-comparecencia/",
+   "source_url": "https://www.justice.gov/eoir/media/1474016/dl?inline"
+  },
+  {
    "date": "2026-11-21",
    "precision": "day",
    "category": "procedures",
@@ -453,6 +549,42 @@
    "source_url": "https://ebudget.ca.gov/2026-27/pdf/Enacted/BudgetSummary/HealthandHumanServices.pdf"
   },
   {
+   "date": "2026-11-20",
+   "precision": "day",
+   "category": "rule-change",
+   "title_en": "Special Immigrant Juvenile status: two USCIS policy alerts issued November 20, 2026",
+   "title_es": "Estatus de Inmigrante Juvenil Especial: dos alertas de política de USCIS emitidas el 20 de noviembre de 2026",
+   "summary_en": "USCIS issued Policy Alerts PA-2026-17 (the SIJ petition, Form I-360) and PA-2026-18 (SIJ-based adjustment of status), both effective immediately for requests pending or filed on or after November 20, 2026. PA-2026-17 states that an approved SIJ petition \"does not render an alien lawfully present, does not confer lawful status, and does not result in eligibility to apply for employment authorization.\" The SIJ page and the SIJ deferred-action case page now set out each alert point by point, including what the alerts do not say.",
+   "summary_es": "USCIS emitió las Alertas de Política PA-2026-17 (la petición SIJ, Formulario I-360) y PA-2026-18 (ajuste de estatus basado en SIJ), ambas con vigencia inmediata para solicitudes pendientes o presentadas a partir del 20 de noviembre de 2026. La PA-2026-17 afirma que una petición SIJ aprobada \"does not render an alien lawfully present, does not confer lawful status, and does not result in eligibility to apply for employment authorization\" (no hace que la persona esté presente legalmente, no confiere estatus legal y no da elegibilidad para solicitar autorización de empleo). La página de SIJ y la página del caso sobre acción diferida SIJ exponen ahora cada alerta punto por punto, incluido lo que las alertas no dicen.",
+   "link_en": "/procedures/path-to-legal-status/sij-special-immigrant-juvenile/",
+   "link_es": "/es/tramites/camino-a-estatus-legal/sij-inmigrante-juvenil-especial/",
+   "source_url": "https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261120-SIJIntegrity.pdf"
+  },
+  {
+   "date": "2026-11-19",
+   "precision": "day",
+   "category": "courts",
+   "title_en": "Venezuela TPS: Ninth Circuit keeps its stay in place until seven days after its judgment is published; government withdraws its Supreme Court stay application",
+   "title_es": "TPS de Venezuela: el Noveno Circuito mantiene su suspensión hasta siete días después de que se publique su sentencia; el gobierno retira su solicitud ante la Corte Suprema",
+   "summary_en": "On Nov. 18, 2026 the Ninth Circuit (National TPS Alliance v. Mullin, No. 25-5724) granted \"an administrative stay that expires seven days after the publication of our judgment\" covering Judge Edward M. Chen's Sept. 5, 2025 order that set aside the termination of Venezuela's 2023 TPS designation. The case is back before the Ninth Circuit after the Supreme Court's Oct. 5, 2026 order vacating its earlier judgment in light of Mullin v. Doe. The government filed a Supreme Court stay application (No. 26A714) on Nov. 18 and withdrew it on Nov. 19. Venezuela's 2023 designation remains terminated; USCIS's Venezuela page is archived (checked Nov. 28, 2026).",
+   "summary_es": "El 18 de noviembre de 2026 el Noveno Circuito (National TPS Alliance v. Mullin, No. 25-5724) concedió \"an administrative stay that expires seven days after the publication of our judgment\" (una suspensión administrativa que vence siete días después de que se publique su sentencia), que cubre la orden del juez Edward M. Chen del 5 de septiembre de 2025 que dejó sin efecto la terminación de la designación de TPS de Venezuela de 2023. El caso volvió al Noveno Circuito después de que la Corte Suprema anulara su sentencia anterior el 5 de octubre de 2026 a la luz de Mullin v. Doe. El gobierno presentó una solicitud de suspensión ante la Corte Suprema (No. 26A714) el 18 de noviembre y la retiró el 19 de noviembre. La designación de Venezuela de 2023 sigue terminada; la página de Venezuela de USCIS está archivada (consultada el 28 de noviembre de 2026).",
+   "link_en": "/immigration-cases/tps-termination-litigation/",
+   "link_es": "/es/casos-de-inmigracion/litigio-terminacion-tps/",
+   "source_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26A714.html"
+  },
+  {
+   "date": "2026-11-18",
+   "precision": "day",
+   "category": "enforcement",
+   "title_en": "Tacoma: GEO Group sold the Northwest ICE Processing Center to the federal government and keeps operating it",
+   "title_es": "Tacoma: GEO Group vendió el Northwest ICE Processing Center al gobierno federal y lo sigue operando",
+   "summary_en": "On November 18, 2026 The GEO Group announced it \"completed the sale of its 1,635-bed Northwest ICE Processing Center located in Tacoma, Washington to the United States of America and its assigns, by and through the Department of Homeland Security,\" and that it continues to run the center under a contract \"expected to continue through October 27, 2036.\" The facility page no longer calls the building GEO-owned.",
+   "summary_es": "El 18 de noviembre de 2026 The GEO Group anunció que \"completed the sale of its 1,635-bed Northwest ICE Processing Center located in Tacoma, Washington to the United States of America and its assigns, by and through the Department of Homeland Security\" (completó la venta del centro al gobierno de Estados Unidos por medio del Departamento de Seguridad Nacional) y que sigue operándolo bajo un contrato \"expected to continue through October 27, 2036\" (que se prevé continúe hasta el 27 de octubre de 2036). La página del centro ya no dice que el edificio es propiedad de GEO.",
+   "link_en": "/ice-detention/northwest-ice-processing-center-nwipc/",
+   "link_es": "/es/detencion-ice/northwest-ice-processing-center-nwipc/",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/923796/000119312526468605/d167150dex991.htm"
+  },
+  {
    "date": "2026-11-17",
    "precision": "day",
    "category": "consulates",
@@ -477,6 +609,18 @@
    "source_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23320/appellate-procedures-for-the-board-of-immigration-appeals"
   },
   {
+   "date": "2026-11-13",
+   "precision": "day",
+   "category": "courts",
+   "title_en": "Supreme Court agrees to review the day-one asylum suspension (Proclamation 10888), limited to two questions",
+   "title_es": "La Corte Suprema acepta revisar la suspensión del asilo del primer día (Proclamación 10888), limitada a dos preguntas",
+   "summary_en": "In Mullin v. Refugee and Immigrant Center for Education and Legal Services (No. 26-239) the Supreme Court granted certiorari \"limited to Questions 1 and 2 presented by the petition\": whether Proclamation 10888 and its implementing guidance are lawful, and whether 8 U.S.C. 1252(f)(1) bars the classwide relief entered by the district court. The full D.C. Circuit had denied rehearing en banc on July 23, 2026 and stayed its mandate on July 27, 2026, so the Aug. 1, 2025 partial stay remains in place: the asylum suspension operates at the southern border while the court denied a stay as to class members' withholding-of-removal and Convention Against Torture claims; its order defines the class as people present in the United States while the proclamation or its implementation is in effect who are not statutorily ineligible for those forms of relief. Our case page had still described the en banc petition as pending; it now reflects the grant. No argument date is set as of Nov. 28, 2026.",
+   "summary_es": "En Mullin v. Refugee and Immigrant Center for Education and Legal Services (No. 26-239) la Corte Suprema concedió certiorari \"limited to Questions 1 and 2 presented by the petition\" (limitado a las preguntas 1 y 2 planteadas en la petición): si la Proclamación 10888 y su guía de implementación son legales, y si 8 U.S.C. 1252(f)(1) impide el alivio a nivel de clase que dictó el tribunal de distrito. El Circuito de DC en pleno había negado la nueva audiencia en banc el 23 de julio de 2026 y suspendió su mandato el 27 de julio de 2026, así que la suspensión parcial del 1 de agosto de 2025 sigue vigente: la suspensión del asilo opera en la frontera sur, mientras que el tribunal negó la suspensión en cuanto a los reclamos de withholding of removal y de la Convención contra la Tortura de los miembros de la clase; su orden define la clase como las personas presentes en Estados Unidos mientras la proclamación o su implementación esté en vigor y que no sean inelegibles por ley para esas formas de alivio. Nuestra página del caso todavía describía la petición en banc como pendiente; ahora refleja la concesión. Sin fecha de argumento oral al 28 de noviembre de 2026.",
+   "link_en": "/immigration-cases/asylum-suspension-proclamation/",
+   "link_es": "/es/casos-de-inmigracion/proclamacion-suspension-asilo/",
+   "source_url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-239.html"
+  },
+  {
    "date": "2026-11-12",
    "precision": "day",
    "category": "rule-change",
@@ -487,6 +631,18 @@
    "link_en": "/benefits/housing-by-state/",
    "link_es": "/es/beneficios/vivienda-por-estado/",
    "source_url": "https://www.federalregister.gov/documents/2026/11/12/2026-23003/housing-and-community-development-act-of-1980-verification-of-eligible-status"
+  },
+  {
+   "date": "2026-11-09",
+   "precision": "day",
+   "category": "benefits",
+   "title_en": "Medicare: final rule published on the limit for certain noncitizens; coverage end date February 1, 2027",
+   "title_es": "Medicare: regla final publicada sobre el límite para ciertos no ciudadanos; fecha de fin de cobertura 1 de febrero de 2027",
+   "summary_en": "CMS published the final rule that carries out the H.R.1 Medicare eligibility limit on November 9, 2026 (91 FR 70992). The Medicare page now describes the notices, the reconsideration step and the dates as the rule prints them, and quotes the rule's two estimates: the Social Security Administration estimated \"approximately 300,000 notices\" in November 2026, and CMS actuaries projected \"approximately 32,000 individuals\" losing coverage beginning in 2027.",
+   "summary_es": "CMS publicó el 9 de noviembre de 2026 la regla final que aplica el límite de elegibilidad a Medicare de la ley H.R.1 (91 FR 70992). La página de Medicare describe ahora los avisos, el paso de reconsideración y las fechas tal como los imprime la regla, y cita sus dos estimaciones: la Administración del Seguro Social calculó \"approximately 300,000 notices\" (unos 300,000 avisos) en noviembre de 2026, y los actuarios de CMS proyectaron \"approximately 32,000 individuals\" (unas 32,000 personas) que perderían la cobertura a partir de 2027.",
+   "link_en": "/benefits/medicare/",
+   "link_es": "/es/beneficios/medicare/",
+   "source_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other"
   },
   {
    "date": "2026-11-01",

@@ -9,9 +9,17 @@ overwrite it; this file keeps the change itself.
 [`scripts/refresh.py`](scripts/refresh.py). Canonical human-readable version, with
 full context on each entry: <https://migrantusa.com/updates/>
 
-Showing the 40 most recent of 280 recorded changes. Source data as of 2026-11-18.
+Showing the 40 most recent of 281 recorded changes. Source data as of 2026-11-18.
 
 ---
+
+### 2026-12-04 · TPS
+
+**Lebanon TPS: USCIS now says holders retain protection pending an announcement**
+
+Re-read December 4, 2026: the USCIS Lebanon TPS page (last updated December 1, 2026) now says an announcement on Lebanon's TPS "will be made at the appropriate time" and that until then Lebanese individuals under TPS "retain protection including work authorization"; on November 28, 2026 it carried no such alert. E-Verify's Lebanon release dated December 1, 2026 carries the same alert, but its body still names Nov. 27, 2026 as the automatically extended EAD date and tells employers to reverify on Form I-9 before Nov. 28, 2026. No Federal Register notice for Lebanon has been published since the May 29, 2026 extension. Our TPS pages and work-permit table now show Lebanon as announcement pending, like El Salvador, Sudan and Ukraine, and state no new end date.
+
+Primary source: <https://www.uscis.gov/humanitarian/temporary-protected-status/temporary-protected-status-designated-country-lebanon>
 
 ### 2026-11-28 · CORRECTION
 
@@ -49,7 +57,7 @@ Primary source: <https://travel.state.gov/content/travel/en/legal/visa-law0/visa
 
 **Lebanon TPS: the listed date, November 27, 2026, passed with no notice published**
 
-Lebanon's listed TPS date, November 27, 2026, has passed. As read on November 28, 2026, no Federal Register notice for Lebanon has been published since the six-month automatic extension of May 29, 2026, and the USCIS Lebanon page (last updated May 29, 2026) still lists "TPS Designated Through: Nov. 27, 2026". Unlike the El Salvador, Sudan and Ukraine pages, it carries no alert about a coming announcement. Our TPS pages and work-permit table now show Lebanon as "listed date passed" and state no new end date.
+Lebanon's listed TPS date, November 27, 2026, has passed. As read on November 28, 2026, no Federal Register notice for Lebanon has been published since the six-month automatic extension of May 29, 2026, and the USCIS Lebanon page (last updated May 29, 2026) still lists "TPS Designated Through: Nov. 27, 2026". Unlike the El Salvador, Sudan and Ukraine pages, it carried no alert about a coming announcement that day. Our TPS pages and work-permit table now show Lebanon as "listed date passed" and state no new end date.
 
 Primary source: <https://www.uscis.gov/humanitarian/temporary-protected-status/temporary-protected-status-designated-country-lebanon>
 
@@ -324,14 +332,6 @@ Primary source: <https://www.courtlistener.com/docket/73139685/doe-v-mullin/>
 The C.D. Cal. docket (8:26-cv-00060) lists a November 13, 2026 filing labeled an amended complaint (Dkt. 55); its text is not in the free record. As of November 21, 2026 the CourtListener copy shows no entry for the November 16 hearing and no notice of appeal. Case page updated.
 
 Primary source: <https://www.courtlistener.com/docket/72122041/jane-doe-1-v-united-states-department-of-homeland-security/>
-
-### 2026-11-21 · TPS
-
-**Sudan and Ukraine TPS re-checked November 21, 2026: still no announcement**
-
-Re-read November 21, 2026: both USCIS pages (last updated October 19, 2026) still say an announcement will be made at the appropriate time and that holders retain protection including work authorization; no Federal Register document for Sudan or Ukraine TPS since January 18, 2025 (positive control: Lebanon 2026-10704 returns); nothing on public inspection; E-Verify guidance unchanged since October 19. Checked dates updated.
-
-Primary source: <https://www.uscis.gov/humanitarian/temporary-protected-status/temporary-protected-status-designated-country-sudan>
 
 ---
 

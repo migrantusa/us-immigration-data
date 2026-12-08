@@ -9,9 +9,129 @@ overwrite it; this file keeps the change itself.
 [`scripts/refresh.py`](scripts/refresh.py). Canonical human-readable version, with
 full context on each entry: <https://migrantusa.com/updates/>
 
-Showing the 40 most recent of 281 recorded changes. Source data as of 2026-11-18.
+Showing the 40 most recent of 296 recorded changes. Source data as of 2026-11-18.
 
 ---
+
+### 2026-12-07 · CONSULATES
+
+**New Cuba guides: Cubans abroad as small-business partners, self-employment from abroad, private elder-care residences**
+
+Three new guides read from Cuba's Gaceta Oficial on December 7, 2026. Decree-Law 133/2026 (Gaceta No. 71 Ordinaria, September 2, 2026) lets Cubans who live abroad be partners in private small and medium businesses (mipymes), which the 2024 text limited to effective residents, and lets them work on their own account when the activity does not require their presence in Cuba; cooperatives still require residence in Cuba. A third guide covers private day and live-in care residences for older adults under Acuerdo 10249 (Gaceta No. 23 Ordinaria, February 26, 2026) and MINSAP Resolution 247/2025.
+
+Primary source: <https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o71_0.pdf>
+
+### 2026-12-07 · CORRECTION
+
+**Housing state pages: unsourced income-limit range removed; tenant-rights claims sourced or cut; fee-form edition labels updated**
+
+On 52 state housing pages (and their Spanish twins) we removed the claim that public housing and Housing Choice Vouchers are "typically under 30-50% of Area Median Income"; the pages now say both programs have federal income limits measured against HUD's area median income in different categories, and link to the hub section sourced to 24 CFR 5.603, 960.201, 960.202 and 982.201. The tenant-rights page no longer says "most states" for self-help eviction, retaliation or deposits; those lines now cite Washington's RCW 59.18.290 and 59.18.300 as a labelled example and 42 U.S.C. 3604 and 3617. Fee labels on the TPS travel and permission-to-return pages, and in our H.R. 1 fee data, now cite Form G-1055 edition 11/30/26, read December 7, 2026; the amounts did not change.
+
+Primary source: <https://www.ecfr.gov/current/title-24/subtitle-A/part-5/subpart-F/section-5.603>
+
+### 2026-12-07 · CORRECTION
+
+**Cuba consulate pages: payment rules credited to the official page that states them; Resolución 37/2026 note corrected**
+
+The Cuban Consular Office in Washington has two service pages that disagree on payment. Its servicios-consulares page says personal procedures are paid only with USPS Postal Money Orders; older service sections on its servicios-consulares1 page still say cash, certified (bank) payment or bank transfer. Seven page pairs now say which page says what, checked December 7, 2026, instead of merging the two. Thirteen pairs no longer call Resolución 38/2023 the schedule that Resolución 37/2026 replaced: Resolución 37/2026 repealed Resolución 116 of October 15, 2025. The conditions of the Resolución 38/2023 death-services exemption were restored on the death-registration and consular-fees pages.
+
+Primary source: <https://misiones.cubaminrex.cu/es/eeuu/servicios-consulares>
+
+### 2026-12-07 · CORRECTION
+
+**Consulate office pages no longer show a generic services list**
+
+On 184 consulate office pages we removed a list of services that was the same for every office of a country and had not been checked against each office. Facts each office publishes on its own site stay on the page. Where we could open the office's official website on December 7, 2026, the page now links to it. Spanish pages also now say a consulate's jurisdiction is the counties or states it covers, and 369 Spanish pages now say "SSN" where they said "SSN migratorio", as the IRS page on ITINs says.
+
+Primary source: <https://www.irs.gov/tin/itin/individual-taxpayer-identification-number-itin>
+
+### 2026-12-07 · CONSULATES
+
+**New Nicaragua guides: entering and leaving Nicaragua, foreign-spouse residence, Law 535 return exemptions, Law 694 repeal, repatriation of remains**
+
+Five new guides for Nicaraguans in the US, read from Nicaragua's National Assembly legislation database on December 7, 2026: entry and exit documents under Law 761 as amended by Law 1228; residence for a foreign spouse; the household-goods and vehicle exemptions of Law 535 for returning nationals; the repeal of Law 694 (pensioners and rentiers) by Article 38 of Law 1210 (La Gaceta No. 141, August 2, 2024), though the database still labels Law 694's text as the latest published version; and the consular legalization of documents to transport remains (Decree 128-2000, Articles 123-126).
+
+Primary source: <http://legislacion.asamblea.gob.ni/Normaweb.nsf/b92aaea87dac762406257265005d21f7/6f02417066bc2c9a06258b6d00684b12?OpenDocument>
+
+### 2026-12-07 · CONSULATES
+
+**New Venezuela guides: migratory movements record, lost or stolen passport, cédula renewal, civil-status update, IVSS pension abroad**
+
+Five new guides for Venezuelans in the US, from SAIME's rebuilt website and the IVSS pages read December 7, 2026. The passport-renewal and travel-document pages were also updated: SAIME's passport page now lists its youngest age band as "0 meses a 2 años y 11 meses" (our pages and fee data said 3 months), the embassy in France now accepts debit cards and calls prepaid cards "not recommended", and the emergency travel document is processed in five days according to that embassy's page. Quotes from a SAIME page that now returns 404 were replaced on the renunciation and single-status pages.
+
+Primary source: <https://www.saime.gob.ve/pasaporte/>
+
+### 2026-12-07 · CONSULATES
+
+**New Cuba guides from the Gaceta Oficial: 2026 Housing Law, customs law for travelers, online purchases paid from abroad**
+
+Three new guides read Cuban law as published in the Gaceta Oficial: the 2026 Housing Law (Ley 187/2026) and the Decree-Law 130/2026 changes to the Civil Code, as they touch Cubans living abroad; Decree-Law 108 on customs and Decree 134's procedures for travelers; and Acuerdo 10216 on online purchases in Cuba paid from abroad. Official PDFs were read through archived copies because the Gaceta site refused automated requests on December 7, 2026; each page says so.
+
+Primary source: <https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o86.pdf>
+
+### 2026-12-07 · CORRECTION
+
+**Cuba customs page: the consolidated customs tariff law was published October 5, 2026, not pending**
+
+Our Cuba customs allowances page said the updated, consolidated text of Decree-Law 22 (Cuba's customs tariff for non-commercial imports) ordered by Decree-Law 132 was still pending. It was published in the Gaceta Oficial Special Edition No. 21 of October 5, 2026, whose note says it fulfils Decree-Law 132's First Final Provision. Earlier checks read only ordinary and extraordinary issues and missed the special edition. The page now cites it.
+
+Primary source: <https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-es21.pdf>
+
+### 2026-12-07 · PROCEDURES
+
+**New Cuba guides: gift parcels, luggage and cash, Social Security in Cuba, and OFAC unblocked status**
+
+Four new guides explain the US government rules a Cuban in the US runs into, from the regulations read on eCFR and the agencies' own pages on December 7, 2026: gift parcels to Cuba under 15 CFR 740.12 (one parcel per month per eligible recipient and an $800 retail-value cap per parcel, neither limit applying to donated food); what travelers may carry in luggage and the FinCEN 105 report for more than $10,000; how Treasury's restricted-country rule affects Social Security payments to people living in Cuba; and OFAC's unblocked-national status for Cuban nationals in the US (31 CFR 515.505).
+
+Primary source: <https://www.ecfr.gov/current/title-15/section-740.12>
+
+### 2026-12-07 · CORRECTION
+
+**USCIS field-office pages: bring every biometrics appointment notice if you received more than one**
+
+On 72 more USCIS field-office pages, the biometrics answer said to bring "the appointment notice" and left out USCIS's condition. It now says to bring all of them if you received more than one, as USCIS's Application Support Centers page says ("or notices if you have more than one"), read December 7, 2026.
+
+Primary source: <https://www.uscis.gov/about-us/find-a-uscis-office/application-support-centers>
+
+### 2026-12-07 · CORRECTION
+
+**Banking hub: ID-verification text now follows the federal rule's own words**
+
+The banking hub's explanation of what a bank must collect to open an account was rewritten from 31 CFR 1020.220 and 1010.100 (read on eCFR December 7, 2026), including the rule's exceptions for a non-U.S. person and for an applicant whose taxpayer ID is pending. A general list of what "most institutions ask for", an opening-deposit range and several FAQ sentences had no source and were removed.
+
+Primary source: <https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1020/subpart-B/section-1020.220>
+
+### 2026-12-07 · BENEFITS
+
+**HUD mixed-status rule lawsuits: hearing held December 7, request to block the rule taken under advisement**
+
+The lawsuit section on the housing-by-state and tenant-rights pages now reads as of December 7, 2026. In the Massachusetts federal court, Judge Brian E. Murphy heard argument on December 7 on the tenants' motion for a temporary restraining order and preliminary injunction; the clerk's notes record "Motion for TRO taken under advisement." The government filed its opposition December 4 and the plaintiffs replied December 6. In the Los Angeles case, the preliminary-injunction hearing is set for December 14, 2026 at 10:00 a.m., the day the rule takes effect. We found no order blocking the rule; its December 14 effective date stands unless a court orders otherwise.
+
+Primary source: <https://www.courtlistener.com/docket/75144548/x/>
+
+### 2026-12-07 · CONSULATES
+
+**New Cuba guides: seven certificates requested from the US through the consulate**
+
+Seven new guides explain how a Cuban living in the US requests, through the Cuban Consular Office in Washington, academic transcripts and degree certificates, a single-status certificate, marriage, divorce and death certificates, last-will and heirs certificates, and the certificate of legal capacity to marry. Each lists the request form the consular page links to and the fees in Resolución 37/2026 (Gaceta Oficial No. 80), as read on December 7, 2026.
+
+Primary source: <https://misiones.cubaminrex.cu/es/eeuu/servicios-consulares>
+
+### 2026-12-07 · PROCEDURES
+
+**USCIS field-office pages: biometrics centers, transit and parking re-read for the 20 most-visited offices**
+
+On 20 USCIS field-office pages (including Raleigh-Durham, Sacramento, Boston, Houston, Columbus and Louisville), the list of Application Support Centers that take biometrics for the office's ZIP codes was re-checked or added from USCIS's own center pages read December 7, 2026: address, weekday hours and military walk-in hours, plus transit, parking and accessibility notes with the source link. The biometrics answer now says to bring every appointment notice if you received more than one, as USCIS says. USCIS no longer publishes a separate page for each field office on uscis.gov; the old addresses redirect to its general field-office page.
+
+Primary source: <https://www.uscis.gov/about-us/find-a-uscis-office/application-support-centers>
+
+### 2026-12-07 · ENFORCEMENT
+
+**ICE facility pages: newest federal inspection findings added for 8 facilities**
+
+Eight facility pages now carry the newest report of ICE's Office of Detention Oversight (ODO), read December 7, 2026. North Lake Processing Center (Baldwin, Michigan) previously said no report was posted; ODO's September 22-24, 2026 inspection cited 1 deficiency and rated it Superior. Polk County Jail (Iowa) was rated Superior in its September-October 2026 inspection; the report's comparison table rates its previous rated inspection as Failure. California City Detention Facility's August 25-27, 2026 report: 18 deficiencies in 10 standards, rated Acceptable/Adequate. Madison County Jail (Mississippi), Lincoln County (Nebraska), Elizabeth (New Jersey), Ward County (North Dakota) and the Folkston Annex (Georgia) were updated from their reports too.
+
+Primary source: <https://www.ice.gov/doclib/foia/odo-compliance-inspections/NorthLakeCorrFac_BaldwinMI_Sep22-24_2026.pdf>
 
 ### 2026-12-04 · TPS
 
@@ -212,126 +332,6 @@ Primary source: <https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part
 Eighteen Venezuela procedure guides and the Venezuela hub and office pages (Washington DC, New York, Chicago, Los Angeles) now carry the same status line: on November 21, 2026 we found no announcement that any Venezuelan consulate in the US is open for services. Service lists, appointment notes and addresses that had no official source were removed. The Washington and New York pages now cite the State Department's Federal Register determination of April 3, 2023 (88 FR 19706), which says the embassy and the New York consulate general formally ceased diplomatic and consular activities in the United States on January 5, 2023; that record predates the March 5, 2026 agreement to re-establish relations.
 
 Primary source: <https://www.federalregister.gov/documents/2023/04/03/2023-06825/determination-pursuant-to-the-foreign-missions-act>
-
-### 2026-11-21 · COURTS
-
-**Immigration-court judge lists and remote-hearing links re-synced with EOIR's November 20, 2026 listing**
-
-Every immigration-court page and state roll-up now matches EOIR's hearing-access page stamped "Updated November 20, 2026" (read November 21, 2026). The count of distinct judges across the 72 courts moved from 759 to 791. Judges EOIR no longer lists were removed, newly listed judges were added, and where EOIR lists a hearing room whose link returned "not found" on November 21, the page links to EOIR's own list instead and keeps the telephone access code.
-
-Primary source: <https://www.justice.gov/eoir/find-immigration-court-and-access-internet-based-hearings>
-
-### 2026-11-21 · DATA
-
-**Health coverage regardless of status: dataset rebuilt from NILC's August 2026 table; DC prenatal coverage and Colorado's enacted cap added**
-
-The by-state dataset now follows the National Immigration Law Center table dated August 2026, with each changed row checked at the state's own source on November 21, 2026. The District of Columbia is added to the prenatal column (CHIP From Conception to End of Pregnancy, per DC's Department of Health Care Finance), bringing it to 27 jurisdictions. Colorado's row for children now carries the terms of HB26-1411 (approved June 4, 2026): a conditional 25,000-child enrollment cap for 2026-27 and a $1,100 annual dental cap from July 1, 2026. Washington's row is unchanged because the state agency's pages did not confirm NILC's note on added spaces.
-
-Primary source: <https://www.leg.colorado.gov/laws/session-laws/HB26-1411/398/download>
-
-### 2026-11-21 · COURTS
-
-**AAUP v. Mullin: court sets a summary-judgment schedule for the adjustment-of-status memo challenge**
-
-On November 5, 2026 the District of Massachusetts granted the parties' joint schedule (ECF 29-30): cross-motions for summary judgment on Claims I-V, Count VI held in abeyance; plaintiffs' motion due December 22, 2026, government cross-motion January 22, 2027, replies February 19 and March 12, 2027. No preliminary-injunction or stay motion appears; PM-602-0199 remains in effect. Case page updated.
-
-Primary source: <https://www.courtlistener.com/docket/74919678/american-association-of-university-professors-v-mullin/>
-
-### 2026-11-21 · COURTS
-
-**H.R.1 fees: First Circuit appeal No. 26-1893 dismissed (Fed. R. App. P. 42(b))**
-
-The appellants moved to dismiss on October 21, 2026; on November 9, 2026 the First Circuit entered judgment “dismissing case pursuant to Fed. R. App. P. 42(b)” and issued its mandate. The one-year cap on TPS-based work permits keeps operating; the merits case continues in the District of Massachusetts (No. 1:26-cv-13038). Case page and updates hub updated.
-
-Primary source: <https://www.courtlistener.com/docket/73728632/venezuelan-association-of-massachusetts-v-united-states-citizenship-and/>
-
-### 2026-11-21 · COURTS
-
-**Medani v. Trump: the court's October 13 order set the DV adjudication window (Oct 14-23); emergency motion to enforce filed October 22**
-
-ECF 149 ordered the State Department to resume ordinary adjudication of FY-26 Diversity Visa applications from October 14, 2026 at 12:01 a.m. through October 23, 2026 at 11:59 p.m., local time at each post. On October 22, 2026 the plaintiffs filed an emergency motion to enforce the judgment as to a nonparty class member (ECF 162). Case page and DV lottery page updated.
-
-Primary source: <https://www.courtlistener.com/docket/73529774/medani-v-trump/>
-
-### 2026-11-21 · COURTS
-
-**Dorcas appeal (1st Cir. No. 26-1703): government's opening brief filed; appellees' brief due December 14, 2026**
-
-The First Circuit docketed the government's opening brief on November 13, 2026 (served November 12) and set the appellees' brief for December 14, 2026. Case page updated.
-
-Primary source: <https://www.courtlistener.com/docket/73477958/dorcas-international-institute-of-rhode-island-v-united-states-citizenship/>
-
-### 2026-11-21 · COURTS
-
-**Supreme Court No. 26-104 (Rhoney v. Barbosa da Cunha): merits briefs due November 30, 2026 and January 13, 2027**
-
-On October 28, 2026 the Court extended the time to file the joint appendix and petitioner's brief to November 30, 2026 and respondent's brief to January 13, 2027. No argument date is set as of November 21, 2026. Case page updated.
-
-Primary source: <https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-104.html>
-
-### 2026-11-21 · COURTS
-
-**ICE detainee locator: legal-aid groups' lawsuit (D. Mass. No. 1:26-cv-14869) added to the sitewide notice**
-
-Greater Boston Legal Services v. Mullin challenges the locator's omission of people with final removal orders; according to the court docket, the plaintiffs filed a motion to stay on November 4, 2026, with no ruling as of November 21, 2026. ICE still has not confirmed the change. Notice re-checked November 21, 2026.
-
-Primary source: <https://www.courtlistener.com/docket/75031675/greater-boston-legal-services-v-mullin/>
-
-### 2026-11-21 · COURTS
-
-**EOIR pending caseload refreshed: 3,300,793 pending cases in its fiscal year 2026 figures (data generated October 22, 2026)**
-
-EOIR's Pending Cases, New Cases, and Total Completions PDF was regenerated October 22, 2026: fiscal year 2026 shows 3,300,793 pending cases, 528,889 initial receipts and 973,669 total completions, below the FY 2024 record of 3,924,917 (EOIR also revised earlier years). The figure on every immigration-court page now comes from this PDF.
-
-Primary source: <https://www.justice.gov/eoir/media/1344791/dl?inline>
-
-### 2026-11-21 · COURTS
-
-**Medani v. Trump: Ninth Circuit appeal No. 26-6876 scheduled; motion to enforce set for January 21, 2027**
-
-The status conference was advanced to and held on October 21, 2026. The Ninth Circuit set the government's opening brief for November 13 and the answering brief for December 11, 2026; no stay motion appears as of November 21, 2026 on the CourtListener copy. On November 18, 2026 the plaintiffs moved to enforce the judgment (hearing January 21, 2027). Case page and DV lottery page updated.
-
-Primary source: <https://www.courtlistener.com/docket/73529774/medani-v-trump/>
-
-### 2026-11-21 · COURTS
-
-**Tennessee SB 1779: Sixth Circuit No. 26-5832 identified as the appeal of the September 16, 2026 preliminary-injunction denial**
-
-The district docket (No. 3:26-cv-00998) shows the plaintiffs' September 18, 2026 notice of appeal from the September 16, 2026 memorandum opinion and order denying the preliminary injunction, docketed as No. 26-5832. Case page updated.
-
-Primary source: <https://www.courtlistener.com/docket/73640005/lucy-v-skrmetti/>
-
-### 2026-11-21 · EDUCATION
-
-**Virginia wins the DOJ in-state tuition suit (summary judgment, October 5, 2026)**
-
-On October 5, 2026 the Eastern District of Virginia granted Virginia's motion for summary judgment, denied DOJ's, and dismissed the case with prejudice; no appeal appears on the docket as of November 21, 2026. Virginia's in-state tuition law remains in effect. Tracker, dataset and case pages updated; suits now pending against sixteen more states and DC.
-
-Primary source: <https://www.courtlistener.com/docket/72085714/united-states-v-commonwealth-of-virginia/>
-
-### 2026-11-21 · COURTS
-
-**Alien registration: the district court case (D.D.C. 1:25-cv-00943) is voluntarily dismissed; the rule stays in effect**
-
-After the plaintiffs' October 21, 2026 notice of voluntary dismissal, the court on October 22, 2026 dismissed the case without prejudice and denied the pending motions, including the motion to lift the stay, as moot. The registration rule remains in effect. Case page updated.
-
-Primary source: <https://www.courtlistener.com/docket/69822820/coalition-for-humane-immigrant-rights-v-us-department-of-homeland/>
-
-### 2026-11-21 · COURTS
-
-**CHNV/FRP appeal: First Circuit orders another conforming brief; new brief tendered November 10, 2026**
-
-On November 3, 2026 the First Circuit again ordered the appellants to file a conforming brief and appendix by November 10, 2026; the government tendered them that day. Acceptance is not yet shown on the docket as of November 21, 2026, so the appellees' due date is not yet set by the record. Case page updated.
-
-Primary source: <https://www.courtlistener.com/docket/73139685/doe-v-mullin/>
-
-### 2026-11-21 · COURTS
-
-**EAD 540-day case: a filing labeled an amended complaint appears on the docket (November 13, 2026)**
-
-The C.D. Cal. docket (8:26-cv-00060) lists a November 13, 2026 filing labeled an amended complaint (Dkt. 55); its text is not in the free record. As of November 21, 2026 the CourtListener copy shows no entry for the November 16 hearing and no notice of appeal. Case page updated.
-
-Primary source: <https://www.courtlistener.com/docket/72122041/jane-doe-1-v-united-states-department-of-homeland-security/>
 
 ---
 

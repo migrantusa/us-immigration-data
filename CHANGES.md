@@ -9,9 +9,89 @@ overwrite it; this file keeps the change itself.
 [`scripts/refresh.py`](scripts/refresh.py). Canonical human-readable version, with
 full context on each entry: <https://migrantusa.com/updates/>
 
-Showing the 40 most recent of 296 recorded changes. Source data as of 2026-11-18.
+Showing the 40 most recent of 309 recorded changes. Source data as of 2026-12-20.
 
 ---
+
+### 2026-12-20 · DATA
+
+**ITIN banking state pages: FDIC branch counts refreshed; Bank of America now lists 5 branches in Wisconsin**
+
+We re-read the FDIC BankFind branch data on December 20, 2026 and updated the Bank of America, Wells Fargo and Chase branch counts that had changed, on 40 of the 52 state ITIN banking pages and their Spanish twins. In Wisconsin, the FDIC data now lists 5 Bank of America branches (Milwaukee, Madison, Oak Creek, Sun Prairie and Greendale, established September 2026), so the Wisconsin page no longer says the bank has no branches there.
+
+Primary source: <https://api.fdic.gov/banks/locations>
+
+### 2026-12-18 · PROCEDURES
+
+**USCIS applies Matter of Delcarmen-Lara to advance parole on any basis and to TPS travel**
+
+USCIS Policy Alert PA-2026-21 (December 18, 2026) adds a Policy Manual chapter (8 USCIS-PM O.5) on the unlawful-presence bars. It says the BIA's reasoning in Matter of Delcarmen-Lara applies equally to advance parole documents issued on any basis and to the 3-year bar as well, and that USCIS also applies the decision to TPS-authorized travel. As USCIS applies it, a departure before August 14, 2026 after first obtaining an advance parole document or TPS travel authorization document is not a departure for these bars; a departure on or after August 14, 2026 is. Our Form I-131, DACA and TPS-travel guides now carry the guidance.
+
+Primary source: <https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261218-UnlawfulPresence.pdf>
+
+### 2026-12-17 · TPS
+
+**Sudan TPS: DHS publishes a termination notice, effective February 16, 2027**
+
+On December 17, 2026 DHS published a Federal Register notice terminating Sudan's TPS designation (FR Doc. 2026-25758, 91 FR 83270), effective at 11:59 p.m. local time on February 16, 2027. The notice sets a 60-day transition period during which beneficiaries "continue to be employment authorized" and automatically extends A-12/C-19 EADs with the "Card Expires" dates it lists through February 16, 2027; E-Verify's December 17, 2026 release says no other document is needed. It opens no re-registration period. The USCIS Sudan page (last updated December 17, 2026) replaced the alert, in place since October 19, 2026, that said holders retain protection pending an announcement. Our TPS pages and work-permit table no longer describe Sudan as announcement pending; they show the termination and its effective date. Read December 20, 2026.
+
+Primary source: <https://www.federalregister.gov/documents/2026/12/17/2026-25758/termination-of-the-designation-of-sudan-for-temporary-protected-status>
+
+### 2026-12-16 · PROCEDURES
+
+**Court postpones the 10-day immigration-appeal deadline, waiver rule and default summary dismissal one day before the final rule's effective date**
+
+On December 16, 2026 Judge Randolph D. Moss (D.D.C., Amica Center v. EOIR, No. 1:26-cv-00696) postponed the effective date of the Justice Department final rule's amendments to 8 CFR 1003.1(d)(2)(ii), 1003.38(b) and 1003.106(c) "pending further consideration of the case on the merits and further order of the Court." Those sections carry default summary dismissal, the 10-day deadline to appeal to the Board of Immigration Appeals with the waiver of issues not raised in the Notice of Appeal, and the 10-day deadline in practitioner discipline cases. The rest of the final rule (FR Doc 2026-23320) took effect December 17, 2026. The court's opinion describes the currently applicable regulations as requiring the Notice of Appeal "within 30 calendar days of the underlying decision." Our pages that said the 10-day deadline would return on December 17 now reflect the order.
+
+Primary source: <https://storage.courtlistener.com/recap/gov.uscourts.dcd.289845/gov.uscourts.dcd.289845.68.0.pdf>
+
+### 2026-12-14 · TPS
+
+**Lebanon TPS: DHS publishes a termination notice, effective February 12, 2027**
+
+On December 14, 2026 DHS published a Federal Register notice terminating Lebanon's TPS designation (FR Doc. 2026-25329, 91 FR 82262), effective at 11:59 p.m. local time on February 12, 2027. The notice sets a 60-day transition period during which beneficiaries "continue to be employment authorized" and automatically extends A-12/C-19 EADs with a "Card Expires" date of May 27, 2026, or November 27, 2026 through February 12, 2027; E-Verify's December 14, 2026 release says no other document is needed. It opens no re-registration period. The USCIS Lebanon page (last updated December 14, 2026) replaced the December 1, 2026 alert that said holders retain protection pending an announcement; its EAD list names only the May 27, 2026 card date. Our TPS pages and work-permit table no longer describe Lebanon as announcement pending; they show the termination and its effective date. Read December 20, 2026.
+
+Primary source: <https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status>
+
+### 2026-12-11 · TPS
+
+**Venezuela TPS: Ninth Circuit again upholds the order against the termination; Justice Kagan stays that order**
+
+On December 8, 2026 the Ninth Circuit, on remand from the Supreme Court, again affirmed Judge Edward M. Chen's September 5, 2025 order setting aside the termination of Venezuela's 2023 TPS designation (National TPS Alliance v. Mullin, Nos. 25-5724 and 26-187). The government applied to the Supreme Court on December 10 (No. 26A841), and on December 11, 2026 Justice Kagan ordered Judge Chen's order "stayed pending further order of the undersigned or of the Court." The plaintiffs filed their response on December 18. Venezuela's 2023 designation remains terminated and USCIS's Venezuela TPS page remains archived (checked December 20, 2026).
+
+Primary source: <https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a841.html>
+
+### 2026-12-11 · COURTS
+
+**HUD mixed-status housing rule: federal court postpones its December 14, 2026 effective date**
+
+On December 11, 2026, the US District Court for the District of Massachusetts granted the tenants' motion in Massachusetts Union of Public Housing Tenants v. Turner (No. 1:26-cv-15176) and postponed the effective date of HUD's final rule Verification of Eligible Status (FR Doc. 2026-23003, 91 FR 72978) under 5 U.S.C. 705, pending a summary judgment decision by that court. The rule, which would require evidence of citizenship or eligible immigration status from every household member and make prorated assistance for mixed-status families temporary, had been set to take effect December 14, 2026; as of December 20, 2026 it is not in effect, and we found no notice of appeal on the docket. On December 16, 2026, the same court denied a separate motion by San Francisco and other cities, counties and housing authorities without prejudice, because the rule had already been stayed.
+
+Primary source: <https://storage.courtlistener.com/recap/gov.uscourts.mad.309447/gov.uscourts.mad.309447.80.0.pdf>
+
+### 2026-12-11 · COURTS
+
+**Family Reunification Parole: DHS replaces the court-blocked 2025 termination notice with a new one**
+
+FR Doc 2026-25224, published December 11, 2026, replaces and supersedes the December 15, 2025 notice (90 FR 58032), whose parole and work-permit terminations a federal court in Massachusetts enjoined on January 24, 2026. The new notice ends the FRP programs for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans and Salvadorans and their immediate family members as of December 11, 2026. USCIS will send new individual notices to parolees whose initial parole period has not expired; parole ends 60 days from each notice's date, except for parolees whose properly filed Form I-485 was received by USCIS on or before December 11, 2026 and still pending on that date. DHS says it will revoke parole-based work permits under 8 CFR 274a.14(b). We updated our FRP and CHNV case pages on December 20, 2026.
+
+Primary source: <https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans>
+
+### 2026-12-09 · LITIGATION
+
+**Third-country removals: Supreme Court hears argument in DHS v. D.V.D. (No. 26-426); decision pending**
+
+The Supreme Court heard argument on December 9, 2026 in DHS v. D.V.D., No. 26-426, the case on DHS's third-country removal guidance. No decision appeared on the docket as of December 20, 2026. The Court's September 29, 2026 stay of the district court's judgment stays in place until the Court sends down its judgment, so DHS can keep carrying out third-country removals under its guidance in the meantime.
+
+Primary source: <https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-426.html>
+
+### 2026-12-08 · COURTS
+
+**Texas DACA case: states ask Judge Hanen for a final judgment; responses due January 8, 2027**
+
+On December 8, 2026 Texas and eight other plaintiff states filed a Motion for Final Judgment or Trial in Texas v. United States (S.D. Tex. 1:18-cv-00068, ECF 829), asking the court to enter a final judgment that includes injunctive, vacatur and declaratory relief. On December 14, 2026 Judge Hanen extended the intervening DACA recipients' deadline to respond to January 8, 2027 (ECF 833). No implementing order or final judgment has issued as of December 20, 2026, and USCIS's DACA litigation page still says renewals are accepted and processed.
+
+Primary source: <https://storage.courtlistener.com/recap/gov.uscourts.txsd.1501682/gov.uscourts.txsd.1501682.833.0.pdf>
 
 ### 2026-12-07 · CONSULATES
 
@@ -141,6 +221,30 @@ Re-read December 4, 2026: the USCIS Lebanon TPS page (last updated December 1, 2
 
 Primary source: <https://www.uscis.gov/humanitarian/temporary-protected-status/temporary-protected-status-designated-country-lebanon>
 
+### 2026-12-03 · EDUCATION
+
+**DOJ appeals Virginia's in-state tuition win to the Fourth Circuit**
+
+DOJ filed a notice of appeal on December 3, 2026 from the October 5, 2026 judgment that dismissed its suit against Virginia's in-state tuition law (E.D. Va. 3:25-cv-01067, ECF 124); the Fourth Circuit docketed it as No. 26-2771. Separately, the University of Delaware moved to dismiss DOJ's suit on December 4, 2026 (D. Del. 1:26-cv-01266).
+
+Primary source: <https://www.courtlistener.com/docket/72085714/united-states-v-commonwealth-of-virginia/>
+
+### 2026-12-01 (month precision) · BENEFITS
+
+**Medicare status limit: CMS December 2026 notice and SSA phone line, evidence and appeal steps added**
+
+CMS posted on Medicare.gov a sample of its notice to people whose Medicare depends on confirming immigration status (CMS Product No. 12238, marked PINK, dated December 2026). It says: "If you don't confirm your eligibility status, your Medicare coverage will end February 1, 2027," and tells readers to check their mail for a letter from Social Security. SSA's page on the change lists 1-844-507-7131 (TTY 1-800-325-0778), upload through a my Social Security account or a local office for evidence, coverage that "will generally remain in effect through January 31, 2027," and a written appeal "within 60 days of receiving your decision letter" (online Non-Medical Appeal form or SSA-561-U2). Our Medicare guide now quotes both, as checked December 20, 2026.
+
+Primary source: <https://www.medicare.gov/publications/12238-cms-disenrollment-warning-notice.pdf>
+
+### 2026-11-30 · COURTS
+
+**D.C. Circuit denies rehearing en banc in the nationwide expedited-removal case; mandate issued December 7**
+
+On November 30, 2026 the full D.C. Circuit denied Make the Road New York's petition for rehearing en banc in No. 25-5320, and it issued its mandate on December 7, 2026. The June 23, 2026 panel decision stands and the January 2025 nationwide expedited-removal expansion remains in effect. Judge Pan, joined by three judges, concurred in the denial, writing that the panel's preliminary ruling has been overtaken by events and that the district court remains free to apply the proper legal standard to the changed facts. The merits case continues in the district court (D.D.C. 1:25-cv-00190).
+
+Primary source: <https://storage.courtlistener.com/recap/gov.uscourts.cadc.42359/gov.uscourts.cadc.42359.1208913004.0.pdf>
+
 ### 2026-11-28 · CORRECTION
 
 **Correction: the Special Immigrant Juvenile page said the petition was free; an H.R.1 fee of $250 applies**
@@ -228,110 +332,6 @@ Primary source: <https://www.lagaceta.gob.ni/la-gaceta-n%C2%BA-25-viernes-10-de-
 The sentence on 164 facility pages that told readers to report conditions or employee conduct to the ERO field office was replaced. It now gives what the "Feedback or Complaints" section of ICE's facility pages says (three pages checked November 21, 2026): a person who wishes to make a complaint of misconduct may contact the Field Office Director, write to ICE's Office of Professional Responsibility, or contact the ICE OPR Integrity Coordination Center at 1-833-4ICE-OPR, and comments on services go in writing to the Field Office Director. Each page still names the field office the facility is under.
 
 Primary source: <https://www.ice.gov/detain/detention-facilities/stewart-detention-center>
-
-### 2026-11-21 · CORRECTION
-
-**Education rights page: parent-language, student-records and federal-aid statements now cite the statute or regulation**
-
-The education rights page now cites 20 U.S.C. 6312(e) and 34 CFR 300.322(e) for communication with parents, 34 CFR 99.30 and 99.31 for the release of student records, and 20 U.S.C. 1091(a)(5) for federal student aid. General statements that had no source, including that schools must always provide interpreters and that enforcement at schools stayed rare, were removed.
-
-Primary source: <https://www.ecfr.gov/current/title-34/section-99.31>
-
-### 2026-11-21 · CORRECTION
-
-**Consulate office pages in 11 countries: template text with no source removed**
-
-On the consulate office pages for Argentina, Colombia, Cuba, the Dominican Republic, Ecuador, El Salvador, Guatemala, Honduras, Mexico, Nicaragua and Peru, we removed general statements that no source on the page supported: that consular premises "remain US soil", that an office also serves "neighboring states", generic fee wording, generic document checklists and appointment tips. The answer about record-sharing now says only that we found no official source on whether or how a consulate shares its users' records with US agencies. Addresses, phones, hours, fees and appointment systems taken from each office's own sources were kept.
-
-Primary source: <https://migrantusa.com/editorial-standards/>
-
-### 2026-11-21 · PROCEDURES
-
-**Six CBP deferred inspection site pages added: McAllen, Tucson, Juneau, Champlain, Alexandria Bay and Cleveland**
-
-Each new page gives the site's address, hours and phone as listed in CBP's deferred inspection directory on November 21, 2026, plus site-specific details from CBP's port pages. For McAllen, CBP's Hidalgo port page and a CBP fact sheet for the McAllen airport list a second number, (956) 682-2331, alongside the directory's (956) 686-1920; the page shows both with their sources.
-
-Primary source: <https://www.cbp.gov/contact/ports/deferred-inspection-sites>
-
-### 2026-11-21 · CORRECTION
-
-**ITIN banking pages: bank-identification rule now quoted from 31 CFR 1020.220; IRS processing time stated with its conditions**
-
-The ITIN banking hub and the state pages now quote the federal Customer Identification Program rule: from a non-US person a bank obtains one or more of a taxpayer identification number, a passport number and country of issuance, an alien identification card number, or the number and country of issuance of another government-issued document evidencing nationality or residence and bearing a photograph or similar safeguard. They note separately that the IRS lists the ITIN among its taxpayer identification numbers. The ITIN processing time now follows the IRS page as of November 21, 2026: allow 7 weeks, or 9-11 weeks during tax season (January 15 to April 30) or if you applied from overseas. Statements that ITIN banking is "fully legal" and that banks are "not required to refuse" were removed because the rule does not say that.
-
-Primary source: <https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1020/subpart-B/section-1020.220>
-
-### 2026-11-21 · ENFORCEMENT
-
-**ICE 287(g) agreements dataset updated to ICE's list as of November 19, 2026: 2,807 agreements**
-
-ICE's participating-agencies workbook, which ICE's page dates as of November 19, 2026, lists 2,807 agreements: 185 Jail Enforcement Model, 581 Warrant Service Officer and 2,041 Task Force Model. Of those, 2,677 (95%) were signed since February 2025. Texas has 578 agreements and Florida 355. The dataset, the growth analysis and the dataset hub lines were recomputed from that workbook.
-
-Primary source: <https://www.ice.gov/identify-and-arrest/287g>
-
-### 2026-11-21 · ENFORCEMENT
-
-**September 2026 ICE inspection reports added for Bluebonnet, Delaney Hall, Florence SPC and Miami Correctional Facility**
-
-ICE's Office of Detention Oversight posted reports on inspections held in September 2026. Bluebonnet Detention Facility (September 22 to 24): 25 standards assessed, compliant with all 25, rated Superior. Delaney Hall (September 15 to 17): 33 standards assessed, compliant with 21; the report's tables count 22 deficiencies while its conclusion says 20. Florence SPC (September 15 to 17): compliant with 22 of 29 standards, 19 deficiencies, rated Acceptable/Adequate. Miami Correctional Facility in Indiana (its first report): compliant with 17 of 25 standards, 13 deficiencies, rated Acceptable/Adequate.
-
-Primary source: <https://www.ice.gov/foia/odo-facility-inspections>
-
-### 2026-11-21 · ENFORCEMENT
-
-**Eight ICE detention facility pages added: four newly listed by ICE and four known from 2026 inspection reports**
-
-New pages cover four facilities ICE now lists in its detention directory (Appleton Detention Facility, Minnesota; Cass County Detention Center, Indiana; Henderson County Detention Center, Kentucky; Lake County Jail, Florida), built from each facility's ICE page as read on November 21, 2026. Four more cover jails known from 2026 ICE inspection reports and the sheriff's own pages (Dallas County Jail - Lew Sterrett and Tom Green County Jail, Texas; Nelson Coleman Correctional Center, Louisiana; Scott County Detention Facility, Iowa). Where a sheriff page could only be read from an archived copy, the page gives that copy's date.
-
-Primary source: <https://www.ice.gov/detention-facilities>
-
-### 2026-11-21 · FEES
-
-**USCIS fee schedule edition 11/19/26: a re-parole work permit is no longer requested on Form I-131**
-
-USCIS's fee schedule (Form G-1055) now carries the edition date 11/19/26 (read November 21, 2026). USCIS says the latest Form I-131 removed the option to request an Employment Authorization Document upon approval of a new period of parole, and that people who want employment authorization based on re-parole must file Form I-765 after re-parole is approved. The other fees are unchanged from the 10/26/26 edition, and pages that cited that edition now name the 11/19/26 edition.
-
-Primary source: <https://www.uscis.gov/g-1055>
-
-### 2026-11-21 · COURTS
-
-**In-state tuition: Justice Department suits against the University of Delaware and Penn State added, with docket status as of November 21, 2026**
-
-The tuition-equity case page and the Delaware and Pennsylvania scholarship pages now record two federal suits over in-state tuition policies: United States v. University of Delaware (D. Del., No. 1:26-cv-01266, filed October 1, 2026) and United States v. Pennsylvania State University (M.D. Pa., No. 4:26-cv-03279, filed November 5, 2026). Both complaints invoke 8 U.S.C. 1623 and 1621(d) and ask for a declaration and a permanent injunction. Neither docket showed a ruling on the merits when checked on November 21, 2026.
-
-Primary source: <https://www.justice.gov/opa/pr/department-justice-files-complaint-against-pennsylvania-state-university-challenging-its>
-
-### 2026-11-21 · BENEFITS
-
-**Free hospital care by state: 2027 limit on Marketplace savings added to all state pages**
-
-Each of the state pages now notes that, for coverage from January 1, 2027, section 71301 of Public Law 119-21 limits Marketplace savings (the premium tax credit) to lawful permanent residents, Cuban/Haitian entrants and COFA migrants. HealthCare.gov said on November 21, 2026 that other immigration statuses may be eligible for Marketplace coverage, but not savings.
-
-Primary source: <https://www.healthcare.gov/immigrants/immigration-status/>
-
-### 2026-11-21 · CORRECTION
-
-**School enrollment guide: parent-language duties now cite the statute and regulation; 2015 federal guidance marked rescinded**
-
-The Department of Education's copy of its 2015 English-learner guidance letter is now marked as formally rescinded, so the guide no longer says schools must provide interpreters and translated documents in general. It now states the two specific duties we could source: the notice that a district using federal Title I or Title III funds for an English-learner program must send parents under 20 U.S.C. 6312(e), in a language the parents can understand to the extent practicable, and 34 CFR 300.322(e), which requires a school to take whatever action is necessary so a parent understands a special-education (IEP) meeting, including arranging an interpreter. Unsourced lines about typical district registration dates were removed.
-
-Primary source: <https://www.ecfr.gov/current/title-34/section-300.322>
-
-### 2026-11-21 · CORRECTION
-
-**Consular-ID pages for seven countries: US bank, REAL ID and TSA statements rewritten from the rule text**
-
-The consular-ID pages for Argentina, El Salvador, Guatemala, Honduras, Mexico, Nicaragua and the Dominican Republic now state the US bank identification rule in its own words (31 CFR 1020.220: for a bank that verifies identity through documents, those documents may include, for an individual, unexpired government-issued identification evidencing nationality or residence and bearing a photograph or similar safeguard) and describe airport ID by what TSA's own list showed on November 21, 2026. Claims about which banks, state DMVs or city programs accept a given card were removed where no source supports them; the Mexico and Guatemala pages keep only what a 2004 GAO report (GAO-04-881) recorded, labelled with its date.
-
-Primary source: <https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1020/subpart-B/section-1020.220>
-
-### 2026-11-21 · CORRECTION
-
-**Venezuela procedure and office pages: consulate status restated as of November 21, 2026; unsourced template text removed**
-
-Eighteen Venezuela procedure guides and the Venezuela hub and office pages (Washington DC, New York, Chicago, Los Angeles) now carry the same status line: on November 21, 2026 we found no announcement that any Venezuelan consulate in the US is open for services. Service lists, appointment notes and addresses that had no official source were removed. The Washington and New York pages now cite the State Department's Federal Register determination of April 3, 2023 (88 FR 19706), which says the embassy and the New York consulate general formally ceased diplomatic and consular activities in the United States on January 5, 2023; that record predates the March 5, 2026 agreement to re-establish relations.
-
-Primary source: <https://www.federalregister.gov/documents/2023/04/03/2023-06825/determination-pursuant-to-the-foreign-missions-act>
 
 ---
 

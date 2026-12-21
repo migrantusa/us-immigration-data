@@ -2,34 +2,358 @@
  "_meta": {
   "title_en": "Immigration litigation tracker — 62 cases, status and dated movement",
   "title_es": "Rastreador de litigios migratorios — 62 casos, estado y movimiento fechado",
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-20",
   "source": "MigrantUSA's own case tracker, maintained from the primary record for each case: the court's order or opinion, the Federal Register document, and the agency's own alert page. Each case entry carries its docket number and court so any row can be checked at the source.",
   "source_url": "https://migrantusa.com/immigration-cases/",
-  "case_count": 62,
-  "event_count": 406,
-  "dated_event_count": 402,
+  "case_count": 63,
+  "event_count": 436,
+  "dated_event_count": 432,
   "anchor_event_count": 4,
   "upcoming_event_count": 0,
   "next_scheduled_date": null,
   "earliest_event": "1997-01-28",
-  "latest_event": "2026-11-20",
-  "months_covered": 35,
+  "latest_event": "2026-12-17",
+  "months_covered": 36,
   "busiest_month": "2026-06",
   "busiest_month_events": 41,
   "busiest_month_cases": 26,
   "quantified_case_count": 6,
   "people_affected_total": 3229724,
   "status_counts": {
-   "partially_blocked": 9,
-   "in_effect": 21,
-   "decided": 8,
-   "active_litigation": 10,
+   "in_effect": 22,
+   "injunction_in_effect": 9,
+   "partially_blocked": 8,
    "awaiting_decision": 6,
-   "injunction_in_effect": 8
+   "decided": 8,
+   "active_litigation": 10
   },
   "notes": "Counts describe the cases we track, not the universe of immigration litigation. 'Status' is the case's posture at last check, not a prediction and not legal advice about any individual's situation."
  },
  "cases": [
+  {
+   "id": "tps-terminations",
+   "title_en": "TPS termination litigation",
+   "title_es": "Litigio sobre la terminación del TPS",
+   "case_name": "Mullin v. Doe / Trump v. Miot; National TPS Alliance v. Noem",
+   "docket": "Nos. 25-1083 & 25-1084 (U.S.); Nos. 25A326, 26-48 & 26A714 (U.S.); 9th Cir. No. 25-5724; 3:25-cv-01766 (N.D. Cal.)",
+   "court_en": "U.S. Supreme Court; 9th Circuit; N.D. California",
+   "court_es": "Corte Suprema de EE.UU.; Noveno Circuito; Distrito Norte de California",
+   "status": "in_effect",
+   "status_label_en": "Policy in effect",
+   "status_label_es": "Política en vigor",
+   "what_it_affects_en": "Holders of Temporary Protected Status from countries whose 2025 termination notices were challenged in court — chiefly Venezuela, Haiti, Syria, Honduras, Nicaragua and Nepal — and their U.S. employers and U.S.-citizen children. After the June 25, 2026 ruling these terminations are in effect.",
+   "what_it_affects_es": "Titulares del Estatus de Protección Temporal de países cuyos avisos de terminación de 2025 fueron impugnados en los tribunales — principalmente Venezuela, Haití, Siria, Honduras, Nicaragua y Nepal — y sus empleadores e hijos ciudadanos estadounidenses. Tras el fallo del 25 de junio de 2026, estas terminaciones están en vigor.",
+   "people_affected": 359091,
+   "timeline_events": 32,
+   "first_event": "2025-05-19",
+   "latest_event": "2026-12-17",
+   "last_checked": "2026-12-20",
+   "topics": [
+    "tps",
+    "work-permit"
+   ],
+   "url_en": "/immigration-cases/tps-termination-litigation/",
+   "url_es": "/es/casos-de-inmigracion/litigio-terminacion-tps/"
+  },
+  {
+   "id": "hud-section-214-verification-rule",
+   "title_en": "HUD Section 214 verification rule for mixed-status families (final rule — effective date postponed by court order)",
+   "title_es": "Regla de HUD de verificación de la Sección 214 para familias de estatus mixto (regla final — fecha de vigencia aplazada por orden judicial)",
+   "case_name": "Massachusetts Union of Public Housing Tenants v. Turner (and related cases), challenging HUD's final rule Housing and Community Development Act of 1980: Verification of Eligible Status",
+   "docket": "D. Mass. No. 1:26-cv-15176 (related: D. Mass. Nos. 1:26-cv-15218 and 1:26-cv-15223; C.D. Cal. No. 2:26-cv-13392) — challenging HUD final rule FR Doc. 2026-23003, 91 FR 72978 (November 12, 2026); RIN 2501-AE16; HUD Docket No. FR-6524-F-02",
+   "court_en": "U.S. District Court for the District of Massachusetts (Judge Brian E. Murphy); a related case is pending in the U.S. District Court for the Central District of California (Judge Michael W. Fitzgerald)",
+   "court_es": "Tribunal de Distrito de EE. UU. para el Distrito de Massachusetts (juez Brian E. Murphy); un caso relacionado está pendiente en el Tribunal de Distrito de EE. UU. para el Distrito Central de California (juez Michael W. Fitzgerald)",
+   "status": "injunction_in_effect",
+   "status_label_en": "Blocked by injunction",
+   "status_label_es": "Bloqueada por medida cautelar",
+   "what_it_affects_en": "Families in public housing, the Section 8 housing assistance programs, Section 236 (tenants paying below market rent only) and Housing Development Grant low-income units (24 CFR 5.500(a)), especially mixed-status families, in which some members have U.S. citizenship or eligible immigration status and others do not. Under the current rule, a mixed-status family receives prorated assistance based on the number of members whose eligibility has been established. If the final rule takes effect, every household member, regardless of age, would have to submit evidence of citizenship or eligible immigration status, verified through DHS's SAVE system; prorated assistance would last only while the other members' status is pending final verification, unless the family qualifies for continued assistance or a temporary deferral of termination (at most 18 months in total, a limit that does not apply to a family that includes a refugee or an asylum seeker). The rule text set a January 11, 2027 deadline for the required tenant notice and gave tenants in mixed families 90 days from December 14, 2026 (March 14, 2027) to submit evidence; those dates are tied to the postponed effective date.",
+   "what_it_affects_es": "Familias en vivienda pública, los programas de asistencia de vivienda de la Sección 8, la Sección 236 (solo inquilinos que pagan menos que la renta de mercado) y las unidades de bajos ingresos de los Housing Development Grants (24 CFR 5.500(a)), en especial las familias de estatus mixto, en las que algunos miembros tienen ciudadanía estadounidense o estatus migratorio elegible y otros no. Con la regla actual, una familia de estatus mixto recibe asistencia prorrateada según el número de miembros cuya elegibilidad quedó establecida. Si la regla final entra en vigor, cada miembro del hogar, sin importar la edad, tendría que entregar pruebas de ciudadanía o de estatus migratorio elegible, verificadas por el sistema SAVE del DHS; la asistencia prorrateada duraría solo mientras el estatus de los demás miembros está pendiente de verificación final, salvo que la familia califique para asistencia continuada o para un aplazamiento temporal de la terminación (como máximo 18 meses en total, un límite que no aplica a una familia que incluye a un refugiado o a un solicitante de asilo). El texto de la regla fijaba el 11 de enero de 2027 como plazo para el aviso a los inquilinos y daba a los inquilinos de familias mixtas 90 días desde el 14 de diciembre de 2026 (el 14 de marzo de 2027) para entregar pruebas; esas fechas están ligadas a la fecha de vigencia aplazada.",
+   "people_affected": null,
+   "timeline_events": 7,
+   "first_event": "2026-02-20",
+   "latest_event": "2026-12-16",
+   "last_checked": "2026-12-20",
+   "topics": [
+    "benefits",
+    "kyr"
+   ],
+   "url_en": "/immigration-cases/hud-mixed-status-families-verification-rule/",
+   "url_es": "/es/casos-de-inmigracion/regla-hud-verificacion-familias-estatus-mixto/"
+  },
+  {
+   "id": "bia-eoir-restructuring",
+   "title_en": "Immigration appeals (BIA) restructuring",
+   "title_es": "Reestructuración de las apelaciones migratorias (BIA)",
+   "case_name": "Amica Center v. EOIR",
+   "docket": "1:26-cv-00696 (D.D.C.); FR rules 2025-06294, 2026-02326 & final rule 2026-23320",
+   "court_en": "U.S. District Court for the District of Columbia",
+   "court_es": "Tribunal Federal del Distrito de Columbia",
+   "status": "partially_blocked",
+   "status_label_en": "Partially blocked",
+   "status_label_es": "Parcialmente bloqueada",
+   "what_it_affects_en": "Noncitizens in removal proceedings who appeal an immigration judge's decision to the Board of Immigration Appeals, and the legal-services groups that represent them. The 2025 rule cut the Board to 15 members; the 2026 rule sought to make merits review discretionary with default summary dismissal and to shorten the appeal deadline. A court vacated those core parts in March 2026; a final rule re-adopted them, and on December 16, 2026 the court postponed them again pending its merits review, while the rest of the final rule took effect December 17, 2026.",
+   "what_it_affects_es": "No ciudadanos en proceso de deportación que apelan la decisión de un juez de inmigración ante la Junta de Apelaciones de Inmigración, y las organizaciones de servicios legales que los representan. La regla de 2025 redujo la Junta a 15 miembros; la regla de 2026 buscó hacer discrecional la revisión de fondo con rechazo sumario por defecto y acortar el plazo de apelación. Un tribunal anuló esas partes centrales en marzo de 2026; una regla final las volvió a adoptar, y el 16 de diciembre de 2026 el tribunal las aplazó de nuevo mientras examina el fondo, mientras el resto de la regla final rige desde el 17 de diciembre de 2026.",
+   "people_affected": null,
+   "timeline_events": 9,
+   "first_event": "2025-04-14",
+   "latest_event": "2026-12-16",
+   "last_checked": "2026-12-20",
+   "topics": [
+    "enforcement",
+    "asylum"
+   ],
+   "url_en": "/immigration-cases/bia-appeals-restructuring/",
+   "url_es": "/es/casos-de-inmigracion/reestructuracion-apelaciones-bia/"
+  },
+  {
+   "id": "day-one-asylum-bar",
+   "title_en": "Day-one asylum suspension (Proclamation 10888)",
+   "title_es": "Suspensión del asilo del primer día (Proclamación 10888)",
+   "case_name": "Mullin v. Refugee and Immigrant Center for Education and Legal Services; RAICES v. Noem",
+   "docket": "U.S. No. 26-239; D.C. Cir. No. 25-5243 (appeal from D.D.C. No. 1:25-cv-00306, Moss, J.)",
+   "court_en": "U.S. Supreme Court; U.S. Court of Appeals for the D.C. Circuit",
+   "court_es": "Corte Suprema de EE.UU.; Circuito de DC",
+   "status": "partially_blocked",
+   "status_label_en": "Partially blocked",
+   "status_label_es": "Parcialmente bloqueada",
+   "what_it_affects_en": "Affects noncitizens present in or arriving at the U.S. southern border who seek asylum — the litigation covers a certified nationwide class of all individuals subject to Proclamation 10888 who are now or will be present in the United States. Because of a partial appellate stay, the proclamation's bar on asylum still operates at the border, while withholding-of-removal and Convention Against Torture protection screening remains available.",
+   "what_it_affects_es": "No ciudadanos presentes en o llegando a la frontera sur de EE.UU. que buscan asilo — el litigio cubre una clase nacional certificada de todas las personas sujetas a la Proclamación 10888 que están o estarán en EE.UU. Por una suspensión parcial de apelación, la prohibición del asilo sigue operando en la frontera, mientras que la evaluación para withholding of removal y protección bajo la Convención contra la Tortura sigue disponible.",
+   "people_affected": null,
+   "timeline_events": 10,
+   "first_event": "2025-01-20",
+   "latest_event": "2026-12-14",
+   "last_checked": "2026-12-20",
+   "topics": [
+    "asylum"
+   ],
+   "url_en": "/immigration-cases/asylum-suspension-proclamation/",
+   "url_es": "/es/casos-de-inmigracion/proclamacion-suspension-asilo/"
+  },
+  {
+   "id": "daca-work-permits",
+   "title_en": "DACA work permits (Texas case)",
+   "title_es": "Permisos de trabajo de DACA (caso de Texas)",
+   "case_name": "Texas v. United States (on remand to Judge Hanen)",
+   "docket": "1:18-cv-00068 (S.D. Tex.); 5th Cir. No. 23-40653",
+   "court_en": "S.D. Texas (Judge Hanen), on remand from the 5th Circuit",
+   "court_es": "Distrito Sur de Texas (juez Hanen), tras devolución del Quinto Circuito",
+   "status": "awaiting_decision",
+   "status_label_en": "Awaiting decision",
+   "status_label_es": "En espera de fallo",
+   "what_it_affects_en": "Current DACA recipients' ability to keep renewing deferred action and employment authorization, and the legal validity of DACA work permits — at issue program-wide, with the active injunction currently limited to Texas.",
+   "what_it_affects_es": "La capacidad de los actuales beneficiarios de DACA de seguir renovando la acción diferida y la autorización de empleo, y la validez legal de los permisos de trabajo de DACA — en disputa a nivel del programa, con la orden judicial activa limitada por ahora a Texas.",
+   "people_affected": 580000,
+   "timeline_events": 7,
+   "first_event": "2025-01-17",
+   "latest_event": "2026-12-14",
+   "last_checked": "2026-12-20",
+   "topics": [
+    "daca",
+    "work-permit"
+   ],
+   "url_en": "/immigration-cases/daca-work-permits-texas/",
+   "url_es": "/es/casos-de-inmigracion/permisos-trabajo-daca-texas/"
+  },
+  {
+   "id": "benefits-adjudication-hold-vacated",
+   "title_en": "Court vacates USCIS asylum and benefits adjudication holds (39 countries)",
+   "title_es": "Un tribunal anula las pausas de USCIS en asilo y beneficios (39 países)",
+   "case_name": "Dorcas International Institute of Rhode Island v. U.S. Citizenship and Immigration Services",
+   "docket": "D.R.I. No. 1:26-cv-00132-JJM-PAS (on appeal: 1st Cir. No. 26-1703)",
+   "court_en": "U.S. District Court for the District of Rhode Island",
+   "court_es": "Tribunal de Distrito de EE.UU. para el Distrito de Rhode Island",
+   "status": "decided",
+   "status_label_en": "Decided",
+   "status_label_es": "Resuelto",
+   "what_it_affects_en": "People from 39 \"travel-ban\" countries — which include large Cuban, Haitian, and Venezuelan communities — whose green-card (adjustment of status), work-permit (EAD), naturalization, and other USCIS benefit applications had been frozen, plus anyone with a pending asylum or withholding-of-removal case, since that hold applied regardless of nationality. With most of the ruling in effect, USCIS is again issuing decisions on these applications and is no longer weighing country of origin as an automatic negative factor. One exception applies since August 14, 2026: while the appeal proceeds, a First Circuit order lets USCIS resume re-reviewing already-approved cases of people from the designated countries who entered the United States on or after January 20, 2021. None of this changes who qualifies for any benefit. Since August 24, 2026, a separate class-wide injunction from the Northern District of California (Red Eagle Law v. Edlow) independently bars USCIS from applying the two hold memos to class members and orders normal-course adjudication.",
+   "what_it_affects_es": "Personas de 39 países sujetos a la \"prohibición de viaje\" — que incluyen a grandes comunidades cubana, haitiana y venezolana — cuyas solicitudes de green card (ajuste de estatus), permiso de trabajo (EAD), naturalización y otros beneficios de USCIS estaban congeladas, además de cualquier persona con un caso pendiente de asilo o de retención de expulsión, ya que esa pausa se aplicaba sin importar la nacionalidad. Con la mayor parte del fallo en vigor, USCIS vuelve a emitir decisiones sobre estas solicitudes y ya no considera el país de origen como un factor negativo automático. Hay una excepción desde el 14 de agosto de 2026: mientras avanza la apelación, una orden del Primer Circuito permite a USCIS volver a re-revisar los casos ya aprobados de personas de los países designados que entraron a Estados Unidos el 20 de enero de 2021 o después. Nada de esto cambia quién califica para ningún beneficio. Desde el 24 de agosto de 2026, una orden judicial de clase separada del Distrito Norte de California (Red Eagle Law v. Edlow) prohíbe de forma independiente a USCIS aplicar los dos memorandos de pausa a los miembros de la clase y ordena adjudicar en curso normal.",
+   "people_affected": null,
+   "timeline_events": 21,
+   "first_event": "2025-12-02",
+   "latest_event": "2026-12-14",
+   "last_checked": "2026-12-20",
+   "topics": [
+    "asylum",
+    "benefits"
+   ],
+   "url_en": "/immigration-cases/asylum-benefits-adjudication-hold-vacated-39-countries/",
+   "url_es": "/es/casos-de-inmigracion/pausa-de-asilo-y-beneficios-anulada-39-paises/"
+  },
+  {
+   "id": "chnv-parole",
+   "title_en": "CHNV humanitarian parole termination",
+   "title_es": "Terminación del parole humanitario CHNV",
+   "case_name": "Svitlana Doe v. Noem (CHNV / humanitarian parole termination)",
+   "docket": "1:25-cv-10495 (D. Mass.); SCOTUS application 24A1079 (Noem v. Doe); 1st Cir. Nos. 26-1314 and 26-1628 (Doe v. Mullin, government appeals of the FRP preliminary injunction, consolidated July 28, 2026)",
+   "court_en": "U.S. District Court for the District of Massachusetts (Judge Indira Talwani); U.S. Supreme Court (emergency stay, No. 24A1079); U.S. Court of Appeals for the First Circuit",
+   "court_es": "Tribunal Federal del Distrito de Massachusetts (jueza Talwani); Corte Suprema (suspensión); Primer Circuito",
+   "status": "in_effect",
+   "status_label_en": "Policy in effect",
+   "status_label_es": "Política en vigor",
+   "what_it_affects_en": "People already in the United States who hold or held humanitarian parole — primarily Cuban, Haitian, Nicaraguan, and Venezuelan (CHNV) parolees, plus beneficiaries of Family Reunification Parole (FRP), Uniting for Ukraine (U4U), Operation Allies Welcome (OAW), Central American Minors (CAM), and military parole-in-place — whose parole and associated work authorization the federal government moved to terminate categorically. CHNV terminations are currently in effect. FRP parole terminations under the December 2025 notice were enjoined; DHS replaced that notice on December 11, 2026, and USCIS will send new 60-day termination notices to parolees whose initial parole period has not expired, except those whose properly filed Form I-485 was received on or before December 11, 2026 and still pending on that date.",
+   "what_it_affects_es": "Personas que ya están en EE.UU. y tienen o tuvieron parole humanitario — principalmente parolados cubanos, haitianos, nicaragüenses y venezolanos (CHNV), más beneficiarios del Parole de Reunificación Familiar (FRP), Uniting for Ukraine, Operation Allies Welcome, Central American Minors y parole militar — cuyo parole y autorización de empleo el gobierno buscó terminar de forma categórica. Las terminaciones CHNV están en vigor. Las terminaciones del parole FRP del aviso de diciembre de 2025 quedaron suspendidas por orden judicial; el DHS reemplazó ese aviso el 11 de diciembre de 2026, y USCIS enviará nuevos avisos de terminación con plazo de 60 días a quienes no hayan llegado al final de su período inicial de parole, salvo a quienes tengan un Formulario I-485 presentado correctamente, recibido a más tardar el 11 de diciembre de 2026 y pendiente en esa fecha.",
+   "people_affected": 500000,
+   "timeline_events": 16,
+   "first_event": "2025-03-25",
+   "latest_event": "2026-12-11",
+   "last_checked": "2026-12-20",
+   "topics": [
+    "enforcement",
+    "work-permit"
+   ],
+   "url_en": "/immigration-cases/chnv-humanitarian-parole-termination/",
+   "url_es": "/es/casos-de-inmigracion/terminacion-parole-humanitario-chnv/"
+  },
+  {
+   "id": "third-country-removals",
+   "title_en": "Third-country removals",
+   "title_es": "Expulsiones a terceros países",
+   "case_name": "D.V.D. v. U.S. Department of Homeland Security (third-country removals)",
+   "docket": "SCOTUS No. 26-426 (DHS v. D.V.D.; stay granted and cert granted Sept. 29, 2026; argued Dec. 9, 2026); earlier stay No. 24A1153; 1st Cir. No. 26-1212; D. Mass. 1:25-cv-10676",
+   "court_en": "U.S. Supreme Court (No. 26-426); U.S. Court of Appeals for the First Circuit; U.S. District Court for the District of Massachusetts (Judge Brian E. Murphy)",
+   "court_es": "Corte Suprema de EE.UU. (No. 26-426); Primer Circuito; Tribunal Federal del Distrito de Massachusetts (juez Murphy)",
+   "status": "awaiting_decision",
+   "status_label_en": "Awaiting decision",
+   "status_label_es": "En espera de fallo",
+   "what_it_affects_en": "Noncitizens already physically in the United States who have final orders of removal and whom DHS seeks to deport to a \"third country\" — one not designated in their removal proceedings and often not their country of origin (e.g., South Sudan, Eswatini). The litigation concerns whether DHS must give advance written notice and a meaningful chance to raise a fear-of-torture (Convention Against Torture) claim before such a removal.",
+   "what_it_affects_es": "No ciudadanos que ya están físicamente en EE.UU., con órdenes finales de expulsión, a quienes el DHS busca deportar a un \"tercer país\" — uno no designado en su proceso y a menudo distinto a su país de origen (por ejemplo, Sudán del Sur, Esuatini). El litigio trata sobre si el DHS debe dar aviso previo por escrito y una oportunidad real de plantear un temor de tortura (Convención contra la Tortura) antes de esa expulsión.",
+   "people_affected": null,
+   "timeline_events": 10,
+   "first_event": "2025-04-18",
+   "latest_event": "2026-12-09",
+   "last_checked": "2026-12-20",
+   "topics": [
+    "asylum",
+    "enforcement"
+   ],
+   "url_en": "/immigration-cases/third-country-removals/",
+   "url_es": "/es/casos-de-inmigracion/expulsiones-a-terceros-paises/"
+  },
+  {
+   "id": "detention-bond-hearings",
+   "title_en": "Prolonged immigration detention & bond hearings",
+   "title_es": "Detención migratoria prolongada y audiencias de fianza",
+   "case_name": "Genalo v. Black (dismissed); Genalo v. D.C.",
+   "docket": "No. 25-886 (dismissed Sept. 11, 2026, Rule 46); No. 26-379 (petition for certiorari before judgment, filed Sept. 21, 2026)",
+   "court_en": "U.S. Supreme Court (on certiorari to the U.S. Court of Appeals for the Second Circuit)",
+   "court_es": "Corte Suprema de EE.UU. (certiorari del Segundo Circuito)",
+   "status": "active_litigation",
+   "status_label_en": "Active litigation",
+   "status_label_es": "Litigio activo",
+   "what_it_affects_en": "Noncitizens, including lawful permanent residents, who are already physically in the United States and held in mandatory ICE custody under 8 U.S.C. Section 1226(c) for prolonged periods (months to years) while their removal proceedings are pending. This case was meant to decide whether such prolonged detention triggers a constitutional right to an individualized bond hearing and, if so, whether the government must justify continued detention by clear and convincing evidence. Because it was dismissed without a ruling, the Second Circuit decision under review (covering immigration detention in New York, Connecticut, and Vermont) was not disturbed — the government said it would not seek vacatur of it — and the same question is now back before the Supreme Court in a new petition.",
+   "what_it_affects_es": "No ciudadanos, incluidos residentes permanentes legales, que ya están físicamente en EE.UU. y están bajo custodia obligatoria de ICE conforme a 8 U.S.C. § 1226(c) por periodos prolongados (meses o años) mientras se resuelve su proceso de deportación. Este caso iba a decidir si esa detención prolongada genera un derecho constitucional a una audiencia individual de fianza y, de ser así, si el gobierno debe justificar la detención continua con prueba clara y convincente. Como fue desestimado sin un fallo, la decisión del Segundo Circuito que se revisaba (que cubre la detención migratoria en Nueva York, Connecticut y Vermont) no se alteró — el gobierno dijo que no pediría su anulación — y la misma pregunta vuelve a estar ante la Corte Suprema en una nueva petición.",
+   "people_affected": null,
+   "timeline_events": 10,
+   "first_event": "2024",
+   "latest_event": "2026-12-08",
+   "last_checked": "2026-12-20",
+   "topics": [
+    "detention",
+    "kyr"
+   ],
+   "url_en": "/immigration-cases/immigration-detention-bond-hearings/",
+   "url_es": "/es/casos-de-inmigracion/audiencias-fianza-detencion-inmigratoria/"
+  },
+  {
+   "id": "expedited-removal-expansion",
+   "title_en": "Nationwide expedited-removal expansion",
+   "title_es": "Expansión nacional de la expulsión acelerada",
+   "case_name": "Make the Road New York v. Mullin",
+   "docket": "D.C. Cir. No. 25-5320; D.D.C. No. 1:25-cv-00190",
+   "court_en": "U.S. Court of Appeals for the D.C. Circuit (on appeal from the U.S. District Court for the District of Columbia)",
+   "court_es": "Circuito de DC (apelación del Tribunal Federal del Distrito de Columbia)",
+   "status": "in_effect",
+   "status_label_en": "Policy in effect",
+   "status_label_es": "Política en vigor",
+   "what_it_affects_en": "Noncitizens already physically inside the U.S. who entered without admission or parole and cannot prove at least two years of continuous presence. The restored 2025 rule lets DHS place them in expedited removal — summary deportation without a hearing before an immigration judge — anywhere in the country's interior, not only near the border.",
+   "what_it_affects_es": "No ciudadanos que ya están físicamente dentro de EE.UU., que entraron sin admisión ni parole y no pueden probar al menos dos años de presencia continua. La regla de 2025 restaurada permite al DHS colocarlos en expulsión acelerada — deportación sumaria sin audiencia ante un juez de inmigración — en cualquier parte del interior del país, no solo cerca de la frontera.",
+   "people_affected": null,
+   "timeline_events": 8,
+   "first_event": "2025-01-21",
+   "latest_event": "2026-12-07",
+   "last_checked": "2026-12-20",
+   "topics": [
+    "enforcement",
+    "kyr"
+   ],
+   "url_en": "/immigration-cases/expedited-removal-expansion/",
+   "url_es": "/es/casos-de-inmigracion/expansion-expulsion-acelerada/"
+  },
+  {
+   "id": "tuition-equity",
+   "title_en": "In-state tuition for undocumented students",
+   "title_es": "Matrícula estatal para estudiantes indocumentados",
+   "case_name": "U.S. challenges to state tuition-equity laws (8 U.S.C. § 1623)",
+   "docket": "multiple — e.g., 5th Cir. No. 25-10898 (TX); D. Minn. 0:25-cv-02668; S.D. Ill. 3:25-cv-01691; D. Del. 1:26-cv-01266 (University of Delaware); M.D. Pa. 4:26-cv-03279 (Penn State)",
+   "court_en": "Multiple U.S. District Courts; 5th, 6th, 8th & 10th Circuits",
+   "court_es": "Varios tribunales federales de distrito; Circuitos 5.º, 6.º, 8.º y 10.º",
+   "status": "active_litigation",
+   "status_label_en": "Active litigation",
+   "status_label_es": "Litigio activo",
+   "what_it_affects_en": "Undocumented students (and, depending on the state, DACA recipients and some other noncitizens) who qualify for in-state tuition rates at public colleges. Where laws were struck, affected students lose in-state rates; the status of each pending case is in the case timeline.",
+   "what_it_affects_es": "Estudiantes indocumentados (y, según el estado, beneficiarios de DACA y otros no ciudadanos) que califican para tarifas de matrícula estatal en universidades públicas. Donde se anularon las leyes, los estudiantes afectados pierden la tarifa estatal; la situación de cada caso pendiente está en la cronología del caso.",
+   "people_affected": null,
+   "timeline_events": 20,
+   "first_event": "2025-06-04",
+   "latest_event": "2026-12-04",
+   "last_checked": "2026-12-20",
+   "topics": [
+    "tuition",
+    "benefits"
+   ],
+   "url_en": "/immigration-cases/in-state-tuition-equity/",
+   "url_es": "/es/casos-de-inmigracion/matricula-estatal-equidad/"
+  },
+  {
+   "id": "interior-arrest-bond-circuit-split",
+   "title_en": "Bond hearings after interior ICE arrests: circuit split",
+   "title_es": "Audiencias de fianza tras arrestos de ICE en el interior: división de circuitos",
+   "case_name": "Rhoney v. Barbosa da Cunha; Cunha v. Freden; Buenrostro-Mendez v. Bondi; Herrera Avila v. Bondi; Hernandez Alvarez v. Warden; Santillan Quiroz v. Mullin; Rodriguez Vazquez v. Bostock",
+   "docket": "U.S. No. 26-104; 2d Cir. No. 25-3141; 5th Cir. No. 25-20496; 8th Cir. No. 25-3248; 9th Cir. No. 25-6842; 10th Cir. No. 26-6019; 11th Cir. No. 25-14065",
+   "court_en": "U.S. Courts of Appeals (2nd, 5th, 6th, 7th, 8th, 9th, 10th & 11th Circuits); U.S. Supreme Court (certiorari granted October 1, 2026, No. 26-104)",
+   "court_es": "Cortes de Apelaciones de EE.UU. (Circuitos 2.º, 5.º, 6.º, 7.º, 8.º, 9.º, 10.º y 11.º); Corte Suprema de EE.UU. (certiorari concedido el 1 de octubre de 2026, n.º 26-104)",
+   "status": "active_litigation",
+   "status_label_en": "Active litigation",
+   "status_label_es": "Litigio activo",
+   "what_it_affects_en": "Immigrants who entered the U.S. without inspection, have been living here, and are arrested in the interior (not at or near the border) and placed in removal proceedings — and their ability to ask an immigration judge for release on bond while their case is pending. Whether a bond hearing is available now depends on the circuit where the person is detained: the courts of appeals have held one is available in the 2nd Circuit (Connecticut, New York, Vermont), the 6th (Kentucky, Michigan, Ohio, Tennessee), the 9th (Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon, Washington), the 10th (Colorado, Kansas, New Mexico, Oklahoma, Utah, Wyoming) and the 11th (Alabama, Florida, Georgia), but not in the 5th Circuit (Louisiana, Mississippi, Texas) or the 8th Circuit (Arkansas, Iowa, Minnesota, Missouri, Nebraska, North Dakota, South Dakota); the 7th Circuit's decision was splintered and failed to command a majority on this issue, though the plaintiffs won the bottom-line result there. The 11th Circuit ruling is not final: that court withheld its mandate on May 13, 2026, and on October 13, 2026 it ordered the government's petition for rehearing en banc, filed June 22, 2026, held in abeyance pending the Supreme Court's decision in Rhoney v. Barbosa da Cunha, No. 26-104. This does not change mandatory detention for people caught at or near the border, or mandatory detention under § 1226(c) for certain criminal or terrorism-related grounds.",
+   "what_it_affects_es": "Inmigrantes que entraron a EE. UU. sin inspección, han estado viviendo aquí y son arrestados en el interior (no en la frontera ni cerca de ella) y puestos en proceso de deportación — y su posibilidad de pedirle a un juez de inmigración la libertad bajo fianza mientras su caso está pendiente. Que haya o no audiencia de fianza depende ahora del circuito donde la persona esté detenida: las cortes de apelaciones han resuelto que sí la hay en el 2.º Circuito (Connecticut, Nueva York, Vermont), el 6.º (Kentucky, Michigan, Ohio, Tennessee), el 9.º (Alaska, Arizona, California, Hawái, Idaho, Montana, Nevada, Oregón, Washington), el 10.º (Colorado, Kansas, Nuevo México, Oklahoma, Utah, Wyoming) y el 11.º (Alabama, Florida, Georgia), pero no en el 5.º Circuito (Luisiana, Misisipi, Texas) ni en el 8.º Circuito (Arkansas, Iowa, Minnesota, Misuri, Nebraska, Dakota del Norte, Dakota del Sur); la decisión del 7.º Circuito fue fragmentada y no logró reunir mayoría sobre esta cuestión, aunque allí los demandantes ganaron en el resultado final. El fallo del 11.º Circuito no es definitivo: esa corte retuvo su mandato el 13 de mayo de 2026 y, el 13 de octubre de 2026, ordenó dejar en suspenso la petición del gobierno de nueva audiencia en pleno, presentada el 22 de junio de 2026, hasta que la Corte Suprema decida Rhoney v. Barbosa da Cunha, n.º 26-104. Esto no cambia la detención obligatoria de quienes son detenidos en la frontera o cerca de ella, ni la detención obligatoria de la sección 1226(c) por ciertos antecedentes penales o de terrorismo.",
+   "people_affected": null,
+   "timeline_events": 19,
+   "first_event": "2026-02-06",
+   "latest_event": "2026-11-30",
+   "last_checked": "2026-12-20",
+   "topics": [
+    "detention",
+    "kyr"
+   ],
+   "url_en": "/immigration-cases/bond-hearings-interior-ice-arrests-circuit-split/",
+   "url_es": "/es/casos-de-inmigracion/audiencias-de-fianza-arrestos-interior-division-de-circuitos/"
+  },
+  {
+   "id": "tennessee-sb1779-remain-after-removal",
+   "title_en": "Tennessee HB 1704 / SB 1779 (Public Chapter 771): state crime for remaining after a final removal order",
+   "title_es": "HB 1704 / SB 1779 de Tennessee (Capítulo Público 771): delito estatal por permanecer tras una orden final de expulsión",
+   "case_name": "Lucy v. Skrmetti",
+   "docket": "Tenn. Public Chapter 771 (HB 1704 / SB 1779); Lucy v. Skrmetti, No. 3:26-cv-00998 (M.D. Tenn.) (first suit: No. 3:26-cv-00763, dismissed June 26, 2026; appeal pending, 6th Cir. No. 26-5660, consolidated Oct. 7, 2026 with No. 26-5832 for appellee briefing and submission)",
+   "court_en": "U.S. District Court for the Middle District of Tennessee (Nashville Division); the first suit is on appeal at the U.S. Court of Appeals for the Sixth Circuit (No. 26-5660)",
+   "court_es": "Tribunal de Distrito de EE. UU. para el Distrito Medio de Tennessee (División de Nashville); la primera demanda está en apelación ante la Corte de Apelaciones del Sexto Circuito (No. 26-5660)",
+   "status": "in_effect",
+   "status_label_en": "Policy in effect",
+   "status_label_es": "Política en vigor",
+   "what_it_affects_en": "Section 1 of Tennessee's HB 1704 (Public Chapter 771) creates a new state crime — a Class A misdemeanor punishable by up to 11 months and 29 days in jail and a fine of up to $2,500. It applies only to a person 18 or older who (1) is a noncitizen against whom a valid final order of removal is outstanding by reason of being a member of one of the deportability classes listed in 8 U.S.C. § 1227(a), and (2) intentionally fails or refuses to leave Tennessee within 90 days of that final removal order. It does not reach every noncitizen who has a removal order — it is limited to people removable under the § 1227(a) deportability grounds. The statute directs the court to stay the criminal case while the person is still pursuing available federal avenues to challenge the removal order. This is Tennessee state criminal law; federal immigration enforcement is separate. A second offense in the same act (Section 2, illegal re-entry into the state) does not take effect unless and until federal law changes, and is not addressed by this litigation.",
+   "what_it_affects_es": "La Sección 1 de la HB 1704 de Tennessee (Capítulo Público 771) crea un nuevo delito estatal: un delito menor de Clase A castigado con hasta 11 meses y 29 días de cárcel y una multa de hasta $2,500. Solo se aplica a una persona de 18 años o más que (1) sea un no ciudadano contra quien exista una orden final de expulsión válida y vigente por ser miembro de una de las categorías de deportabilidad enumeradas en 8 U.S.C. § 1227(a), y que (2) de forma intencional no salga o se niegue a salir de Tennessee dentro de los 90 días siguientes a esa orden final de expulsión. No abarca a todo no ciudadano que tenga una orden de expulsión: se limita a las personas expulsables conforme a los fundamentos de deportabilidad del § 1227(a). La ley ordena al tribunal suspender el proceso penal mientras la persona siga agotando las vías federales disponibles para impugnar la orden de expulsión. Es ley penal estatal de Tennessee; la aplicación de la ley migratoria federal es algo aparte. Un segundo delito de la misma ley (Sección 2, reingreso ilegal al estado) no entra en vigor a menos que cambie la ley federal, y no es objeto de este litigio.",
+   "people_affected": null,
+   "timeline_events": 18,
+   "first_event": "2026-04-06",
+   "latest_event": "2026-11-24",
+   "last_checked": "2026-12-20",
+   "topics": [
+    "enforcement",
+    "kyr"
+   ],
+   "url_en": "/immigration-cases/tennessee-sb-1779-remaining-after-a-removal-order/",
+   "url_es": "/es/casos-de-inmigracion/tennessee-sb-1779-permanecer-tras-una-orden-de-expulsion/"
+  },
   {
    "id": "sijs-deferred-action-rescission",
    "title_en": "SIJS Deferred Action and Work Permit Changes",
@@ -47,88 +371,13 @@
    "timeline_events": 7,
    "first_event": "2025-06-06",
    "latest_event": "2026-11-20",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-12-20",
    "topics": [
     "green-card",
     "work-permit"
    ],
    "url_en": "/immigration-cases/sijs-deferred-action-and-work-permit-changes/",
    "url_es": "/es/casos-de-inmigracion/sijs-cambios-en-accion-diferida-y-permiso-de-trabajo/"
-  },
-  {
-   "id": "tps-terminations",
-   "title_en": "TPS termination litigation",
-   "title_es": "Litigio sobre la terminación del TPS",
-   "case_name": "Mullin v. Doe / Trump v. Miot; National TPS Alliance v. Noem",
-   "docket": "Nos. 25-1083 & 25-1084 (U.S.); Nos. 25A326, 26-48 & 26A714 (U.S.); 9th Cir. No. 25-5724; 3:25-cv-01766 (N.D. Cal.)",
-   "court_en": "U.S. Supreme Court; 9th Circuit; N.D. California",
-   "court_es": "Corte Suprema de EE.UU.; Noveno Circuito; Distrito Norte de California",
-   "status": "in_effect",
-   "status_label_en": "Policy in effect",
-   "status_label_es": "Política en vigor",
-   "what_it_affects_en": "Holders of Temporary Protected Status from countries whose 2025 termination notices were challenged in court — chiefly Venezuela, Haiti, Syria, Honduras, Nicaragua and Nepal — and their U.S. employers and U.S.-citizen children. After the June 25, 2026 ruling these terminations are in effect.",
-   "what_it_affects_es": "Titulares del Estatus de Protección Temporal de países cuyos avisos de terminación de 2025 fueron impugnados en los tribunales — principalmente Venezuela, Haití, Siria, Honduras, Nicaragua y Nepal — y sus empleadores e hijos ciudadanos estadounidenses. Tras el fallo del 25 de junio de 2026, estas terminaciones están en vigor.",
-   "people_affected": 359091,
-   "timeline_events": 27,
-   "first_event": "2025-05-19",
-   "latest_event": "2026-11-19",
-   "last_checked": "2026-11-28",
-   "topics": [
-    "tps",
-    "work-permit"
-   ],
-   "url_en": "/immigration-cases/tps-termination-litigation/",
-   "url_es": "/es/casos-de-inmigracion/litigio-terminacion-tps/"
-  },
-  {
-   "id": "benefits-adjudication-hold-vacated",
-   "title_en": "Court vacates USCIS asylum and benefits adjudication holds (39 countries)",
-   "title_es": "Un tribunal anula las pausas de USCIS en asilo y beneficios (39 países)",
-   "case_name": "Dorcas International Institute of Rhode Island v. U.S. Citizenship and Immigration Services",
-   "docket": "D.R.I. No. 1:26-cv-00132-JJM-PAS (on appeal: 1st Cir. No. 26-1703)",
-   "court_en": "U.S. District Court for the District of Rhode Island",
-   "court_es": "Tribunal de Distrito de EE.UU. para el Distrito de Rhode Island",
-   "status": "decided",
-   "status_label_en": "Decided",
-   "status_label_es": "Resuelto",
-   "what_it_affects_en": "People from 39 \"travel-ban\" countries — which include large Cuban, Haitian, and Venezuelan communities — whose green-card (adjustment of status), work-permit (EAD), naturalization, and other USCIS benefit applications had been frozen, plus anyone with a pending asylum or withholding-of-removal case, since that hold applied regardless of nationality. With most of the ruling in effect, USCIS is again issuing decisions on these applications and is no longer weighing country of origin as an automatic negative factor. One exception applies since August 14, 2026: while the appeal proceeds, a First Circuit order lets USCIS resume re-reviewing already-approved cases of people from the designated countries who entered the United States on or after January 20, 2021. None of this changes who qualifies for any benefit. Since August 24, 2026, a separate class-wide injunction from the Northern District of California (Red Eagle Law v. Edlow) independently bars USCIS from applying the two hold memos to class members and orders normal-course adjudication.",
-   "what_it_affects_es": "Personas de 39 países sujetos a la \"prohibición de viaje\" — que incluyen a grandes comunidades cubana, haitiana y venezolana — cuyas solicitudes de green card (ajuste de estatus), permiso de trabajo (EAD), naturalización y otros beneficios de USCIS estaban congeladas, además de cualquier persona con un caso pendiente de asilo o de retención de expulsión, ya que esa pausa se aplicaba sin importar la nacionalidad. Con la mayor parte del fallo en vigor, USCIS vuelve a emitir decisiones sobre estas solicitudes y ya no considera el país de origen como un factor negativo automático. Hay una excepción desde el 14 de agosto de 2026: mientras avanza la apelación, una orden del Primer Circuito permite a USCIS volver a re-revisar los casos ya aprobados de personas de los países designados que entraron a Estados Unidos el 20 de enero de 2021 o después. Nada de esto cambia quién califica para ningún beneficio. Desde el 24 de agosto de 2026, una orden judicial de clase separada del Distrito Norte de California (Red Eagle Law v. Edlow) prohíbe de forma independiente a USCIS aplicar los dos memorandos de pausa a los miembros de la clase y ordena adjudicar en curso normal.",
-   "people_affected": null,
-   "timeline_events": 20,
-   "first_event": "2025-12-02",
-   "latest_event": "2026-11-18",
-   "last_checked": "2026-11-21",
-   "topics": [
-    "asylum",
-    "benefits"
-   ],
-   "url_en": "/immigration-cases/asylum-benefits-adjudication-hold-vacated-39-countries/",
-   "url_es": "/es/casos-de-inmigracion/pausa-de-asilo-y-beneficios-anulada-39-paises/"
-  },
-  {
-   "id": "bia-eoir-restructuring",
-   "title_en": "Immigration appeals (BIA) restructuring",
-   "title_es": "Reestructuración de las apelaciones migratorias (BIA)",
-   "case_name": "Amica Center v. EOIR",
-   "docket": "1:26-cv-00696 (D.D.C.); FR rules 2025-06294, 2026-02326 & final rule 2026-23320",
-   "court_en": "U.S. District Court for the District of Columbia",
-   "court_es": "Tribunal Federal del Distrito de Columbia",
-   "status": "partially_blocked",
-   "status_label_en": "Partially blocked",
-   "status_label_es": "Parcialmente bloqueada",
-   "what_it_affects_en": "Noncitizens in removal proceedings who appeal an immigration judge's decision to the Board of Immigration Appeals, and the legal-services groups that represent them. The 2025 rule cut the Board to 15 members; the 2026 rule sought to make merits review discretionary with default summary dismissal and to shorten the appeal deadline. A court vacated those core parts in March 2026, and a final rule re-adopts them effective December 17, 2026.",
-   "what_it_affects_es": "No ciudadanos en proceso de deportación que apelan la decisión de un juez de inmigración ante la Junta de Apelaciones de Inmigración, y las organizaciones de servicios legales que los representan. La regla de 2025 redujo la Junta a 15 miembros; la regla de 2026 buscó hacer discrecional la revisión de fondo con rechazo sumario por defecto y acortar el plazo de apelación. Un tribunal anuló esas partes centrales en marzo de 2026, y una regla final las vuelve a adoptar con vigencia el 17 de diciembre de 2026.",
-   "people_affected": null,
-   "timeline_events": 6,
-   "first_event": "2025-04-14",
-   "latest_event": "2026-11-17",
-   "last_checked": "2026-11-28",
-   "topics": [
-    "enforcement",
-    "asylum"
-   ],
-   "url_en": "/immigration-cases/bia-appeals-restructuring/",
-   "url_es": "/es/casos-de-inmigracion/reestructuracion-apelaciones-bia/"
   },
   {
    "id": "ead-automatic-extension-ended",
@@ -153,55 +402,6 @@
    ],
    "url_en": "/immigration-cases/ead-automatic-540-day-extension-eliminated/",
    "url_es": "/es/casos-de-inmigracion/extension-automatica-540-dias-permiso-trabajo-eliminada/"
-  },
-  {
-   "id": "day-one-asylum-bar",
-   "title_en": "Day-one asylum suspension (Proclamation 10888)",
-   "title_es": "Suspensión del asilo del primer día (Proclamación 10888)",
-   "case_name": "Mullin v. Refugee and Immigrant Center for Education and Legal Services; RAICES v. Noem",
-   "docket": "U.S. No. 26-239; D.C. Cir. No. 25-5243 (appeal from D.D.C. No. 1:25-cv-00306, Moss, J.)",
-   "court_en": "U.S. Supreme Court; U.S. Court of Appeals for the D.C. Circuit",
-   "court_es": "Corte Suprema de EE.UU.; Circuito de DC",
-   "status": "partially_blocked",
-   "status_label_en": "Partially blocked",
-   "status_label_es": "Parcialmente bloqueada",
-   "what_it_affects_en": "Affects noncitizens present in or arriving at the U.S. southern border who seek asylum — the litigation covers a certified nationwide class of all individuals subject to Proclamation 10888 who are now or will be present in the United States. Because of a partial appellate stay, the proclamation's bar on asylum still operates at the border, while withholding-of-removal and Convention Against Torture protection screening remains available.",
-   "what_it_affects_es": "No ciudadanos presentes en o llegando a la frontera sur de EE.UU. que buscan asilo — el litigio cubre una clase nacional certificada de todas las personas sujetas a la Proclamación 10888 que están o estarán en EE.UU. Por una suspensión parcial de apelación, la prohibición del asilo sigue operando en la frontera, mientras que la evaluación para withholding of removal y protección bajo la Convención contra la Tortura sigue disponible.",
-   "people_affected": null,
-   "timeline_events": 9,
-   "first_event": "2025-01-20",
-   "latest_event": "2026-11-13",
-   "last_checked": "2026-11-28",
-   "topics": [
-    "asylum"
-   ],
-   "url_en": "/immigration-cases/asylum-suspension-proclamation/",
-   "url_es": "/es/casos-de-inmigracion/proclamacion-suspension-asilo/"
-  },
-  {
-   "id": "chnv-parole",
-   "title_en": "CHNV humanitarian parole termination",
-   "title_es": "Terminación del parole humanitario CHNV",
-   "case_name": "Svitlana Doe v. Noem (CHNV / humanitarian parole termination)",
-   "docket": "1:25-cv-10495 (D. Mass.); SCOTUS application 24A1079 (Noem v. Doe); 1st Cir. Nos. 26-1314 and 26-1628 (Doe v. Mullin, government appeals of the FRP preliminary injunction, consolidated July 28, 2026)",
-   "court_en": "U.S. District Court for the District of Massachusetts (Judge Indira Talwani); U.S. Supreme Court (emergency stay, No. 24A1079); U.S. Court of Appeals for the First Circuit",
-   "court_es": "Tribunal Federal del Distrito de Massachusetts (jueza Talwani); Corte Suprema (suspensión); Primer Circuito",
-   "status": "partially_blocked",
-   "status_label_en": "Partially blocked",
-   "status_label_es": "Parcialmente bloqueada",
-   "what_it_affects_en": "People already in the United States who hold or held humanitarian parole — primarily Cuban, Haitian, Nicaraguan, and Venezuelan (CHNV) parolees, plus beneficiaries of Family Reunification Parole (FRP), Uniting for Ukraine (U4U), Operation Allies Welcome (OAW), Central American Minors (CAM), and military parole-in-place — whose parole and associated work authorization the federal government moved to terminate categorically. CHNV terminations are currently in effect; FRP terminations are currently enjoined.",
-   "what_it_affects_es": "Personas que ya están en EE.UU. y tienen o tuvieron parole humanitario — principalmente parolados cubanos, haitianos, nicaragüenses y venezolanos (CHNV), más beneficiarios del Parole de Reunificación Familiar (FRP), Uniting for Ukraine, Operation Allies Welcome, Central American Minors y parole militar — cuyo parole y autorización de empleo el gobierno buscó terminar de forma categórica. Las terminaciones CHNV están en vigor; las del FRP están suspendidas por orden judicial.",
-   "people_affected": 500000,
-   "timeline_events": 13,
-   "first_event": "2025-03-25",
-   "latest_event": "2026-11-10",
-   "last_checked": "2026-11-21",
-   "topics": [
-    "enforcement",
-    "work-permit"
-   ],
-   "url_en": "/immigration-cases/chnv-humanitarian-parole-termination/",
-   "url_es": "/es/casos-de-inmigracion/terminacion-parole-humanitario-chnv/"
   },
   {
    "id": "hr1-obbba-immigration-fees-2025",
@@ -230,31 +430,6 @@
    "url_es": "/es/casos-de-inmigracion/tarifas-migratorias-hr1-obbba-asilo-permiso-trabajo-tps-2025/"
   },
   {
-   "id": "tuition-equity",
-   "title_en": "In-state tuition for undocumented students",
-   "title_es": "Matrícula estatal para estudiantes indocumentados",
-   "case_name": "U.S. challenges to state tuition-equity laws (8 U.S.C. § 1623)",
-   "docket": "multiple — e.g., 5th Cir. No. 25-10898 (TX); D. Minn. 0:25-cv-02668; S.D. Ill. 3:25-cv-01691; D. Del. 1:26-cv-01266 (University of Delaware); M.D. Pa. 4:26-cv-03279 (Penn State)",
-   "court_en": "Multiple U.S. District Courts; 5th, 6th, 8th & 10th Circuits",
-   "court_es": "Varios tribunales federales de distrito; Circuitos 5.º, 6.º, 8.º y 10.º",
-   "status": "active_litigation",
-   "status_label_en": "Active litigation",
-   "status_label_es": "Litigio activo",
-   "what_it_affects_en": "Undocumented students (and, depending on the state, DACA recipients and some other noncitizens) who qualify for in-state tuition rates at public colleges. Where laws were struck, affected students lose in-state rates; the status of each pending case is in the case timeline.",
-   "what_it_affects_es": "Estudiantes indocumentados (y, según el estado, beneficiarios de DACA y otros no ciudadanos) que califican para tarifas de matrícula estatal en universidades públicas. Donde se anularon las leyes, los estudiantes afectados pierden la tarifa estatal; la situación de cada caso pendiente está en la cronología del caso.",
-   "people_affected": null,
-   "timeline_events": 18,
-   "first_event": "2025-06-04",
-   "latest_event": "2026-11-05",
-   "last_checked": "2026-11-21",
-   "topics": [
-    "tuition",
-    "benefits"
-   ],
-   "url_en": "/immigration-cases/in-state-tuition-equity/",
-   "url_es": "/es/casos-de-inmigracion/matricula-estatal-equidad/"
-  },
-  {
    "id": "adjustment-of-status-memo",
    "title_en": "Adjustment-of-status discretion memo (PM-602-0199)",
    "title_es": "Memorando sobre la discreción en el ajuste de estatus (PM-602-0199)",
@@ -277,31 +452,6 @@
    ],
    "url_en": "/immigration-cases/adjustment-of-status-memo/",
    "url_es": "/es/casos-de-inmigracion/memorando-ajuste-de-estatus/"
-  },
-  {
-   "id": "interior-arrest-bond-circuit-split",
-   "title_en": "Bond hearings after interior ICE arrests: circuit split",
-   "title_es": "Audiencias de fianza tras arrestos de ICE en el interior: división de circuitos",
-   "case_name": "Rhoney v. Barbosa da Cunha; Cunha v. Freden; Buenrostro-Mendez v. Bondi; Herrera Avila v. Bondi; Hernandez Alvarez v. Warden; Santillan Quiroz v. Mullin; Rodriguez Vazquez v. Bostock",
-   "docket": "U.S. No. 26-104; 2d Cir. No. 25-3141; 5th Cir. No. 25-20496; 8th Cir. No. 25-3248; 9th Cir. No. 25-6842; 10th Cir. No. 26-6019; 11th Cir. No. 25-14065",
-   "court_en": "U.S. Courts of Appeals (2nd, 5th, 6th, 7th, 8th, 9th, 10th & 11th Circuits); U.S. Supreme Court (certiorari granted October 1, 2026, No. 26-104)",
-   "court_es": "Cortes de Apelaciones de EE.UU. (Circuitos 2.º, 5.º, 6.º, 7.º, 8.º, 9.º, 10.º y 11.º); Corte Suprema de EE.UU. (certiorari concedido el 1 de octubre de 2026, n.º 26-104)",
-   "status": "active_litigation",
-   "status_label_en": "Active litigation",
-   "status_label_es": "Litigio activo",
-   "what_it_affects_en": "Immigrants who entered the U.S. without inspection, have been living here, and are arrested in the interior (not at or near the border) and placed in removal proceedings — and their ability to ask an immigration judge for release on bond while their case is pending. Whether a bond hearing is available now depends on the circuit where the person is detained: the courts of appeals have held one is available in the 2nd Circuit (Connecticut, New York, Vermont), the 6th (Kentucky, Michigan, Ohio, Tennessee), the 9th (Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon, Washington), the 10th (Colorado, Kansas, New Mexico, Oklahoma, Utah, Wyoming) and the 11th (Alabama, Florida, Georgia), but not in the 5th Circuit (Louisiana, Mississippi, Texas) or the 8th Circuit (Arkansas, Iowa, Minnesota, Missouri, Nebraska, North Dakota, South Dakota); the 7th Circuit's decision was splintered and failed to command a majority on this issue, though the plaintiffs won the bottom-line result there. The 11th Circuit ruling is not final: that court withheld its mandate on May 13, 2026, and on October 13, 2026 it ordered the government's petition for rehearing en banc, filed June 22, 2026, held in abeyance pending the Supreme Court's decision in Rhoney v. Barbosa da Cunha, No. 26-104. This does not change mandatory detention for people caught at or near the border, or mandatory detention under § 1226(c) for certain criminal or terrorism-related grounds.",
-   "what_it_affects_es": "Inmigrantes que entraron a EE. UU. sin inspección, han estado viviendo aquí y son arrestados en el interior (no en la frontera ni cerca de ella) y puestos en proceso de deportación — y su posibilidad de pedirle a un juez de inmigración la libertad bajo fianza mientras su caso está pendiente. Que haya o no audiencia de fianza depende ahora del circuito donde la persona esté detenida: las cortes de apelaciones han resuelto que sí la hay en el 2.º Circuito (Connecticut, Nueva York, Vermont), el 6.º (Kentucky, Michigan, Ohio, Tennessee), el 9.º (Alaska, Arizona, California, Hawái, Idaho, Montana, Nevada, Oregón, Washington), el 10.º (Colorado, Kansas, Nuevo México, Oklahoma, Utah, Wyoming) y el 11.º (Alabama, Florida, Georgia), pero no en el 5.º Circuito (Luisiana, Misisipi, Texas) ni en el 8.º Circuito (Arkansas, Iowa, Minnesota, Misuri, Nebraska, Dakota del Norte, Dakota del Sur); la decisión del 7.º Circuito fue fragmentada y no logró reunir mayoría sobre esta cuestión, aunque allí los demandantes ganaron en el resultado final. El fallo del 11.º Circuito no es definitivo: esa corte retuvo su mandato el 13 de mayo de 2026 y, el 13 de octubre de 2026, ordenó dejar en suspenso la petición del gobierno de nueva audiencia en pleno, presentada el 22 de junio de 2026, hasta que la Corte Suprema decida Rhoney v. Barbosa da Cunha, n.º 26-104. Esto no cambia la detención obligatoria de quienes son detenidos en la frontera o cerca de ella, ni la detención obligatoria de la sección 1226(c) por ciertos antecedentes penales o de terrorismo.",
-   "people_affected": null,
-   "timeline_events": 18,
-   "first_event": "2026-02-06",
-   "latest_event": "2026-10-28",
-   "last_checked": "2026-11-21",
-   "topics": [
-    "detention",
-    "kyr"
-   ],
-   "url_en": "/immigration-cases/bond-hearings-interior-ice-arrests-circuit-split/",
-   "url_es": "/es/casos-de-inmigracion/audiencias-de-fianza-arrestos-interior-division-de-circuitos/"
   },
   {
    "id": "alien-registration",
@@ -327,56 +477,6 @@
    ],
    "url_en": "/immigration-cases/alien-registration-g325r/",
    "url_es": "/es/casos-de-inmigracion/registro-de-extranjeros-g325r/"
-  },
-  {
-   "id": "detention-bond-hearings",
-   "title_en": "Prolonged immigration detention & bond hearings",
-   "title_es": "Detención migratoria prolongada y audiencias de fianza",
-   "case_name": "Genalo v. Black (dismissed); Genalo v. D.C.",
-   "docket": "No. 25-886 (dismissed Sept. 11, 2026, Rule 46); No. 26-379 (petition for certiorari before judgment, filed Sept. 21, 2026)",
-   "court_en": "U.S. Supreme Court (on certiorari to the U.S. Court of Appeals for the Second Circuit)",
-   "court_es": "Corte Suprema de EE.UU. (certiorari del Segundo Circuito)",
-   "status": "active_litigation",
-   "status_label_en": "Active litigation",
-   "status_label_es": "Litigio activo",
-   "what_it_affects_en": "Noncitizens, including lawful permanent residents, who are already physically in the United States and held in mandatory ICE custody under 8 U.S.C. Section 1226(c) for prolonged periods (months to years) while their removal proceedings are pending. This case was meant to decide whether such prolonged detention triggers a constitutional right to an individualized bond hearing and, if so, whether the government must justify continued detention by clear and convincing evidence. Because it was dismissed without a ruling, the Second Circuit decision under review (covering immigration detention in New York, Connecticut, and Vermont) was not disturbed — the government said it would not seek vacatur of it — and the same question is now back before the Supreme Court in a new petition.",
-   "what_it_affects_es": "No ciudadanos, incluidos residentes permanentes legales, que ya están físicamente en EE.UU. y están bajo custodia obligatoria de ICE conforme a 8 U.S.C. § 1226(c) por periodos prolongados (meses o años) mientras se resuelve su proceso de deportación. Este caso iba a decidir si esa detención prolongada genera un derecho constitucional a una audiencia individual de fianza y, de ser así, si el gobierno debe justificar la detención continua con prueba clara y convincente. Como fue desestimado sin un fallo, la decisión del Segundo Circuito que se revisaba (que cubre la detención migratoria en Nueva York, Connecticut y Vermont) no se alteró — el gobierno dijo que no pediría su anulación — y la misma pregunta vuelve a estar ante la Corte Suprema en una nueva petición.",
-   "people_affected": null,
-   "timeline_events": 9,
-   "first_event": "2024",
-   "latest_event": "2026-10-08",
-   "last_checked": "2026-11-06",
-   "topics": [
-    "detention",
-    "kyr"
-   ],
-   "url_en": "/immigration-cases/immigration-detention-bond-hearings/",
-   "url_es": "/es/casos-de-inmigracion/audiencias-fianza-detencion-inmigratoria/"
-  },
-  {
-   "id": "tennessee-sb1779-remain-after-removal",
-   "title_en": "Tennessee HB 1704 / SB 1779 (Public Chapter 771): state crime for remaining after a final removal order",
-   "title_es": "HB 1704 / SB 1779 de Tennessee (Capítulo Público 771): delito estatal por permanecer tras una orden final de expulsión",
-   "case_name": "Lucy v. Skrmetti",
-   "docket": "Tenn. Public Chapter 771 (HB 1704 / SB 1779); Lucy v. Skrmetti, No. 3:26-cv-00998 (M.D. Tenn.) (first suit: No. 3:26-cv-00763, dismissed June 26, 2026; appeal pending, 6th Cir. No. 26-5660, consolidated Oct. 7, 2026 with No. 26-5832 for appellee briefing and submission)",
-   "court_en": "U.S. District Court for the Middle District of Tennessee (Nashville Division); the first suit is on appeal at the U.S. Court of Appeals for the Sixth Circuit (No. 26-5660)",
-   "court_es": "Tribunal de Distrito de EE. UU. para el Distrito Medio de Tennessee (División de Nashville); la primera demanda está en apelación ante la Corte de Apelaciones del Sexto Circuito (No. 26-5660)",
-   "status": "in_effect",
-   "status_label_en": "Policy in effect",
-   "status_label_es": "Política en vigor",
-   "what_it_affects_en": "Section 1 of Tennessee's HB 1704 (Public Chapter 771) creates a new state crime — a Class A misdemeanor punishable by up to 11 months and 29 days in jail and a fine of up to $2,500. It applies only to a person 18 or older who (1) is a noncitizen against whom a valid final order of removal is outstanding by reason of being a member of one of the deportability classes listed in 8 U.S.C. § 1227(a), and (2) intentionally fails or refuses to leave Tennessee within 90 days of that final removal order. It does not reach every noncitizen who has a removal order — it is limited to people removable under the § 1227(a) deportability grounds. The statute directs the court to stay the criminal case while the person is still pursuing available federal avenues to challenge the removal order. This is Tennessee state criminal law; federal immigration enforcement is separate. A second offense in the same act (Section 2, illegal re-entry into the state) does not take effect unless and until federal law changes, and is not addressed by this litigation.",
-   "what_it_affects_es": "La Sección 1 de la HB 1704 de Tennessee (Capítulo Público 771) crea un nuevo delito estatal: un delito menor de Clase A castigado con hasta 11 meses y 29 días de cárcel y una multa de hasta $2,500. Solo se aplica a una persona de 18 años o más que (1) sea un no ciudadano contra quien exista una orden final de expulsión válida y vigente por ser miembro de una de las categorías de deportabilidad enumeradas en 8 U.S.C. § 1227(a), y que (2) de forma intencional no salga o se niegue a salir de Tennessee dentro de los 90 días siguientes a esa orden final de expulsión. No abarca a todo no ciudadano que tenga una orden de expulsión: se limita a las personas expulsables conforme a los fundamentos de deportabilidad del § 1227(a). La ley ordena al tribunal suspender el proceso penal mientras la persona siga agotando las vías federales disponibles para impugnar la orden de expulsión. Es ley penal estatal de Tennessee; la aplicación de la ley migratoria federal es algo aparte. Un segundo delito de la misma ley (Sección 2, reingreso ilegal al estado) no entra en vigor a menos que cambie la ley federal, y no es objeto de este litigio.",
-   "people_affected": null,
-   "timeline_events": 17,
-   "first_event": "2026-04-06",
-   "latest_event": "2026-10-07",
-   "last_checked": "2026-11-21",
-   "topics": [
-    "enforcement",
-    "kyr"
-   ],
-   "url_en": "/immigration-cases/tennessee-sb-1779-remaining-after-a-removal-order/",
-   "url_es": "/es/casos-de-inmigracion/tennessee-sb-1779-permanecer-tras-una-orden-de-expulsion/"
   },
   {
    "id": "civil-denaturalization-surge",
@@ -420,38 +520,13 @@
    "timeline_events": 12,
    "first_event": "2025-01-20",
    "latest_event": "2026-10-05",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-12-19",
    "topics": [
     "citizenship",
     "kyr"
    ],
    "url_en": "/immigration-cases/birthright-citizenship-supreme-court/",
    "url_es": "/es/casos-de-inmigracion/ciudadania-por-nacimiento-corte-suprema/"
-  },
-  {
-   "id": "third-country-removals",
-   "title_en": "Third-country removals",
-   "title_es": "Expulsiones a terceros países",
-   "case_name": "D.V.D. v. U.S. Department of Homeland Security (third-country removals)",
-   "docket": "SCOTUS No. 26-426 (DHS v. D.V.D.; stay granted and cert granted Sept. 29, 2026; argument Dec. 9, 2026); earlier stay No. 24A1153; 1st Cir. No. 26-1212; D. Mass. 1:25-cv-10676",
-   "court_en": "U.S. Supreme Court (No. 26-426); U.S. Court of Appeals for the First Circuit; U.S. District Court for the District of Massachusetts (Judge Brian E. Murphy)",
-   "court_es": "Corte Suprema de EE.UU. (No. 26-426); Primer Circuito; Tribunal Federal del Distrito de Massachusetts (juez Murphy)",
-   "status": "awaiting_decision",
-   "status_label_en": "Awaiting decision",
-   "status_label_es": "En espera de fallo",
-   "what_it_affects_en": "Noncitizens already physically in the United States who have final orders of removal and whom DHS seeks to deport to a \"third country\" — one not designated in their removal proceedings and often not their country of origin (e.g., South Sudan, Eswatini). The litigation concerns whether DHS must give advance written notice and a meaningful chance to raise a fear-of-torture (Convention Against Torture) claim before such a removal.",
-   "what_it_affects_es": "No ciudadanos que ya están físicamente en EE.UU., con órdenes finales de expulsión, a quienes el DHS busca deportar a un \"tercer país\" — uno no designado en su proceso y a menudo distinto a su país de origen (por ejemplo, Sudán del Sur, Esuatini). El litigio trata sobre si el DHS debe dar aviso previo por escrito y una oportunidad real de plantear un temor de tortura (Convención contra la Tortura) antes de esa expulsión.",
-   "people_affected": null,
-   "timeline_events": 9,
-   "first_event": "2025-04-18",
-   "latest_event": "2026-10-01",
-   "last_checked": "2026-10-08",
-   "topics": [
-    "asylum",
-    "enforcement"
-   ],
-   "url_en": "/immigration-cases/third-country-removals/",
-   "url_es": "/es/casos-de-inmigracion/expulsiones-a-terceros-paises/"
   },
   {
    "id": "public-charge",
@@ -470,7 +545,7 @@
    "timeline_events": 6,
    "first_event": "2025-11-19",
    "latest_event": "2026-09-18",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-12-19",
    "topics": [
     "benefits",
     "green-card"
@@ -553,31 +628,6 @@
    ],
    "url_en": "/immigration-cases/n-400-citizenship-fee-increase-fee-waiver-elimination-2026/",
    "url_es": "/es/casos-de-inmigracion/aumento-tarifa-ciudadania-n-400-eliminacion-exencion-2026/"
-  },
-  {
-   "id": "expedited-removal-expansion",
-   "title_en": "Nationwide expedited-removal expansion",
-   "title_es": "Expansión nacional de la expulsión acelerada",
-   "case_name": "Make the Road New York v. Mullin",
-   "docket": "D.C. Cir. No. 25-5320; D.D.C. No. 1:25-cv-00190",
-   "court_en": "U.S. Court of Appeals for the D.C. Circuit (on appeal from the U.S. District Court for the District of Columbia)",
-   "court_es": "Circuito de DC (apelación del Tribunal Federal del Distrito de Columbia)",
-   "status": "in_effect",
-   "status_label_en": "Policy in effect",
-   "status_label_es": "Política en vigor",
-   "what_it_affects_en": "Noncitizens already physically inside the U.S. who entered without admission or parole and cannot prove at least two years of continuous presence. The restored 2025 rule lets DHS place them in expedited removal — summary deportation without a hearing before an immigration judge — anywhere in the country's interior, not only near the border.",
-   "what_it_affects_es": "No ciudadanos que ya están físicamente dentro de EE.UU., que entraron sin admisión ni parole y no pueden probar al menos dos años de presencia continua. La regla de 2025 restaurada permite al DHS colocarlos en expulsión acelerada — deportación sumaria sin audiencia ante un juez de inmigración — en cualquier parte del interior del país, no solo cerca de la frontera.",
-   "people_affected": null,
-   "timeline_events": 6,
-   "first_event": "2025-01-21",
-   "latest_event": "2026-08-17",
-   "last_checked": "2026-09-01",
-   "topics": [
-    "enforcement",
-    "kyr"
-   ],
-   "url_en": "/immigration-cases/expedited-removal-expansion/",
-   "url_es": "/es/casos-de-inmigracion/expansion-expulsion-acelerada/"
   },
   {
    "id": "discretionary-ead-restriction-rule",
@@ -668,38 +718,13 @@
    "timeline_events": 3,
    "first_event": "2026-02-23",
    "latest_event": "2026-07-21",
-   "last_checked": "2026-11-28",
+   "last_checked": "2026-12-19",
    "topics": [
     "asylum",
     "work-permit"
    ],
    "url_en": "/immigration-cases/asylum-work-permit-rule/",
    "url_es": "/es/casos-de-inmigracion/permiso-trabajo-asilo/"
-  },
-  {
-   "id": "daca-work-permits",
-   "title_en": "DACA work permits (Texas case)",
-   "title_es": "Permisos de trabajo de DACA (caso de Texas)",
-   "case_name": "Texas v. United States (on remand to Judge Hanen)",
-   "docket": "1:18-cv-00068 (S.D. Tex.); 5th Cir. No. 23-40653",
-   "court_en": "S.D. Texas (Judge Hanen), on remand from the 5th Circuit",
-   "court_es": "Distrito Sur de Texas (juez Hanen), tras devolución del Quinto Circuito",
-   "status": "awaiting_decision",
-   "status_label_en": "Awaiting decision",
-   "status_label_es": "En espera de fallo",
-   "what_it_affects_en": "Current DACA recipients' ability to keep renewing deferred action and employment authorization, and the legal validity of DACA work permits — at issue program-wide, with the active injunction currently limited to Texas.",
-   "what_it_affects_es": "La capacidad de los actuales beneficiarios de DACA de seguir renovando la acción diferida y la autorización de empleo, y la validez legal de los permisos de trabajo de DACA — en disputa a nivel del programa, con la orden judicial activa limitada por ahora a Texas.",
-   "people_affected": 580000,
-   "timeline_events": 5,
-   "first_event": "2025-01-17",
-   "latest_event": "2026-07-10",
-   "last_checked": "2026-10-07",
-   "topics": [
-    "daca",
-    "work-permit"
-   ],
-   "url_en": "/immigration-cases/daca-work-permits-texas/",
-   "url_es": "/es/casos-de-inmigracion/permisos-trabajo-daca-texas/"
   },
   {
    "id": "wassily-v-blanche-asylee-adjustment",
@@ -1701,8 +1726,8 @@
   },
   {
    "month": "2026-02",
-   "events": 17,
-   "cases_with_activity": 15
+   "events": 18,
+   "cases_with_activity": 16
   },
   {
    "month": "2026-03",
@@ -1731,8 +1756,8 @@
   },
   {
    "month": "2026-08",
-   "events": 35,
-   "cases_with_activity": 17
+   "events": 36,
+   "cases_with_activity": 18
   },
   {
    "month": "2026-09",
@@ -1746,8 +1771,13 @@
   },
   {
    "month": "2026-11",
-   "events": 14,
-   "cases_with_activity": 10
+   "events": 20,
+   "cases_with_activity": 14
+  },
+  {
+   "month": "2026-12",
+   "events": 22,
+   "cases_with_activity": 11
   }
  ]
 }

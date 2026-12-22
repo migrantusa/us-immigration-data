@@ -9,7 +9,7 @@ overwrite it; this file keeps the change itself.
 [`scripts/refresh.py`](scripts/refresh.py). Canonical human-readable version, with
 full context on each entry: <https://migrantusa.com/updates/>
 
-Showing the 40 most recent of 309 recorded changes. Source data as of 2026-12-20.
+Showing the 40 most recent of 311 recorded changes. Source data as of 2026-12-20.
 
 ---
 
@@ -309,6 +309,14 @@ EOIR Policy Memorandum 27-02, effective November 23, 2026, cancels PM 21-18 and 
 
 Primary source: <https://www.justice.gov/eoir/media/1474016/dl?inline>
 
+### 2026-11-23 · TAXES
+
+**DC lowers its Earned Income Tax Credit to 85% of the federal credit for tax years 2026-2028**
+
+DC's Office of Tax and Revenue notice (Nov 23, 2026) says that for tax years 2026 through 2028, eligible taxpayers with a qualifying child may receive a DC Earned Income Tax Credit equal to 85% of the federal credit. The same notice says the DC sales tax rate rises to 7.0% on October 1, 2027.
+
+Primary source: <https://otr.cfo.dc.gov/release/notice-oct-1-2026-tax-changes>
+
 ### 2026-11-21 · PROCEDURES
 
 **New page: Nicaragua's January 2026 constitutional reforms on nationality, article by article**
@@ -324,14 +332,6 @@ Primary source: <https://www.lagaceta.gob.ni/la-gaceta-no-09-viernes-16-de-enero
 New page reproducing the four articles of Nicaragua's Law No. 1145 (La Gaceta No. 25, February 10, 2023), which says persons sentenced under Law No. 1055 shall lose Nicaraguan nationality and gives its application to the judicial authority. It also quotes Law No. 1055 and lists the later constitutional texts on the same subject, and sets out the points the text does not address. Read in the official gazette on November 21, 2026.
 
 Primary source: <https://www.lagaceta.gob.ni/la-gaceta-n%C2%BA-25-viernes-10-de-febrero-de-2023/>
-
-### 2026-11-21 · CORRECTION
-
-**ICE facility pages: complaint channels now stated as ICE's own facility pages print them**
-
-The sentence on 164 facility pages that told readers to report conditions or employee conduct to the ERO field office was replaced. It now gives what the "Feedback or Complaints" section of ICE's facility pages says (three pages checked November 21, 2026): a person who wishes to make a complaint of misconduct may contact the Field Office Director, write to ICE's Office of Professional Responsibility, or contact the ICE OPR Integrity Coordination Center at 1-833-4ICE-OPR, and comments on services go in writing to the Field Office Director. Each page still names the field office the facility is under.
-
-Primary source: <https://www.ice.gov/detain/detention-facilities/stewart-detention-center>
 
 ---
 

@@ -501,6 +501,18 @@
    "source_url": "https://www.justice.gov/eoir/media/1474016/dl?inline"
   },
   {
+   "date": "2026-11-23",
+   "precision": "day",
+   "category": "taxes",
+   "title_en": "DC lowers its Earned Income Tax Credit to 85% of the federal credit for tax years 2026-2028",
+   "title_es": "DC reduce su crédito por ingreso del trabajo al 85% del crédito federal para los años tributarios 2026-2028",
+   "summary_en": "DC's Office of Tax and Revenue notice (Nov 23, 2026) says that for tax years 2026 through 2028, eligible taxpayers with a qualifying child may receive a DC Earned Income Tax Credit equal to 85% of the federal credit. The same notice says the DC sales tax rate rises to 7.0% on October 1, 2027.",
+   "summary_es": "El aviso de la Oficina de Impuestos y Rentas de DC (23 de noviembre de 2026) indica que, para los años tributarios 2026 a 2028, los contribuyentes elegibles con un hijo calificado pueden recibir un crédito por ingreso del trabajo de DC igual al 85% del crédito federal. El mismo aviso indica que el impuesto sobre las ventas de DC sube al 7.0% el 1 de octubre de 2027.",
+   "link_en": "/taxes/state-tax-by-state/district-of-columbia/",
+   "link_es": "/es/impuestos/estatales-por-estado/district-of-columbia/",
+   "source_url": "https://otr.cfo.dc.gov/release/notice-oct-1-2026-tax-changes"
+  },
+  {
    "date": "2026-11-21",
    "precision": "day",
    "category": "procedures",
@@ -3751,6 +3763,18 @@
    "source_url": "https://www.nyclu.org/press-release/after-ice-admitted-having-no-justification-for-arrests-at-immigration-courthouses-district-court-grants-stay-prohibiting-ice-from-conducting-courthouse-arrests",
    "link_en": "/know-your-rights/ice-at-courthouses/",
    "link_es": "/es/conoce-tus-derechos/ice-en-las-cortes/"
+  },
+  {
+   "date": "2026-05-01",
+   "precision": "month",
+   "category": "taxes",
+   "title_en": "Arkansas cuts its top income tax rate to 3.7% from tax year 2026 (Act 1 of 2026)",
+   "title_es": "Arkansas reduce su tasa máxima del impuesto sobre la renta al 3.7% desde el año tributario 2026 (Ley 1 de 2026)",
+   "summary_en": "Act 1 of the 2026 session sets Arkansas's top individual income tax rate at 3.7% for tax years beginning on or after January 1, 2026, with two rate tables that depend on net income.",
+   "summary_es": "La Ley 1 de la sesión de 2026 fija la tasa máxima del impuesto sobre la renta personal de Arkansas en 3.7% para los años tributarios que comienzan a partir del 1 de enero de 2026, con dos tablas de tasas que dependen del ingreso neto.",
+   "link_en": "/taxes/state-tax-by-state/arkansas/",
+   "link_es": "/es/impuestos/estatales-por-estado/arkansas/",
+   "source_url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2026S1%2FPublic%2FACT1.pdf"
   },
   {
    "date": "2026-04-06",

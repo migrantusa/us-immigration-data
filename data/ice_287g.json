@@ -2,26 +2,26 @@
  "_meta": {
   "source": "ICE — 287(g) Participating Agencies workbook (official)",
   "source_url": "https://www.ice.gov/identify-and-arrest/287g",
-  "file_url": "https://www.ice.gov/doclib/about/offices/ero/287g/participatingAgencies11182026.xlsx",
-  "ice_as_of": "November 19, 2026",
-  "scraped_on": "2026-11-21"
+  "file_url": "https://www.ice.gov/doclib/about/offices/ero/287g/participatingAgencies121626.xlsx",
+  "ice_as_of": "December 21, 2026",
+  "scraped_on": "2026-12-21"
  },
  "totals": {
-  "agreements": 2807,
+  "agreements": 2878,
   "states_with_agreements": 40,
   "by_model": {
    "JEM": 185,
-   "TFM": 2041,
-   "WSO": 581
+   "TFM": 2110,
+   "WSO": 583
   },
-  "distinct_agencies": 2417
+  "distinct_agencies": 2490
  },
  "states": {
   "Alabama": {
-   "agreements": 104,
+   "agreements": 107,
    "models": {
     "JEM": 11,
-    "TFM": 84,
+    "TFM": 87,
     "WSO": 9
    },
    "agencies": [
@@ -554,6 +554,12 @@
      "signed": "2025-12-17"
     },
     {
+     "agency": "Saraland Police Department",
+     "county": "Mobile County",
+     "model": "TFM",
+     "signed": "2026-12-11"
+    },
+    {
      "agency": "Sardis Police Department",
      "county": "Etowah County",
      "model": "TFM",
@@ -596,6 +602,12 @@
      "signed": "2026-08-20"
     },
     {
+     "agency": "Taylor Police Department",
+     "county": "Houston County",
+     "model": "TFM",
+     "signed": "2026-12-02"
+    },
+    {
      "agency": "Thomasville Police Department",
      "county": "Clarke County",
      "model": "TFM",
@@ -626,6 +638,12 @@
      "signed": "2026-11-17"
     },
     {
+     "agency": "Vance Police Department",
+     "county": "Tuscaloosa County",
+     "model": "TFM",
+     "signed": "2026-12-07"
+    },
+    {
      "agency": "Washington County Sheriff's Office",
      "county": "Washington County",
      "model": "TFM",
@@ -650,7 +668,7 @@
      "signed": "2026-10-02"
     }
    ],
-   "distinct_agencies": 87
+   "distinct_agencies": 90
   },
   "Alaska": {
    "agreements": 2,
@@ -745,15 +763,15 @@
    "distinct_agencies": 9
   },
   "Arkansas": {
-   "agreements": 184,
+   "agreements": 186,
    "models": {
-    "TFM": 128,
+    "TFM": 130,
     "JEM": 12,
     "WSO": 44
    },
    "agencies": [
     {
-     "agency": "16th Judicial Distric Drug Task Force",
+     "agency": "16th Judicial District Drug Task Force",
      "county": "Independence County",
      "model": "TFM",
      "signed": "2025-09-22"
@@ -817,6 +835,12 @@
      "county": "Pulaski County",
      "model": "TFM",
      "signed": "2026-02-10"
+    },
+    {
+     "agency": "Arkansas Highway Police",
+     "county": "N/A",
+     "model": "TFM",
+     "signed": "2026-12-02"
     },
     {
      "agency": "Arkansas National Guard",
@@ -1407,6 +1431,12 @@
      "signed": "2026-08-13"
     },
     {
+     "agency": "Lakeview Police Department",
+     "county": "Phillips County",
+     "model": "TFM",
+     "signed": "2026-11-24"
+    },
+    {
      "agency": "Lewisville Police Department",
      "county": "Lafayette County",
      "model": "TFM",
@@ -1619,6 +1649,12 @@
     {
      "agency": "Poinsett County Sheriff's Office",
      "county": "Poinsett County",
+     "model": "WSO",
+     "signed": "2026-03-23"
+    },
+    {
+     "agency": "Poinsett County Sheriff's Office",
+     "county": "Poinsett County",
      "model": "JEM",
      "signed": "2026-03-23"
     },
@@ -1626,12 +1662,6 @@
      "agency": "Poinsett County Sheriff's Office",
      "county": "Poinsett County",
      "model": "TFM",
-     "signed": "2026-03-23"
-    },
-    {
-     "agency": "Poinsett County Sheriff's Office",
-     "county": "Poinsett County",
-     "model": "WSO",
      "signed": "2026-03-23"
     },
     {
@@ -1857,7 +1887,7 @@
      "signed": "2026-08-07"
     }
    ],
-   "distinct_agencies": 146
+   "distinct_agencies": 148
   },
   "Colorado": {
    "agreements": 1,
@@ -1875,9 +1905,9 @@
    "distinct_agencies": 1
   },
   "Florida": {
-   "agreements": 355,
+   "agreements": 356,
    "models": {
-    "TFM": 281,
+    "TFM": 282,
     "WSO": 64,
     "JEM": 10
    },
@@ -2225,7 +2255,7 @@
      "signed": "2025-04-29"
     },
     {
-     "agency": "Daytona Beach Shores Public Safety",
+     "agency": "Daytona Beach Shores Department Of Public Safety",
      "county": "#N/A",
      "model": "TFM",
      "signed": "2025-03-10"
@@ -2529,6 +2559,12 @@
      "county": "Gadsden County",
      "model": "TFM",
      "signed": "2025-12-08"
+    },
+    {
+     "agency": "Groveland Police Department",
+     "county": "Lake County",
+     "model": "TFM",
+     "signed": "2026-12-14"
     },
     {
      "agency": "Gulf Breeze Police Department",
@@ -4013,13 +4049,13 @@
      "signed": "2025-04-14"
     }
    ],
-   "distinct_agencies": 291
+   "distinct_agencies": 292
   },
   "Georgia": {
-   "agreements": 156,
+   "agreements": 160,
    "models": {
-    "TFM": 107,
-    "JEM": 22,
+    "TFM": 112,
+    "JEM": 21,
     "WSO": 27
    },
    "agencies": [
@@ -4216,13 +4252,13 @@
      "signed": "2026-09-16"
     },
     {
-     "agency": "Clay County Sheriff' Department",
+     "agency": "Clay County Sheriff's Department",
      "county": "Clay County",
      "model": "TFM",
      "signed": "2026-07-07"
     },
     {
-     "agency": "Clay County Sheriff' Department",
+     "agency": "Clay County Sheriff's Department",
      "county": "Clay County",
      "model": "WSO",
      "signed": "2026-07-07"
@@ -4298,6 +4334,12 @@
      "county": "Decatur County",
      "model": "WSO",
      "signed": "2025-03-26"
+    },
+    {
+     "agency": "Effingham County Sheriff's Office",
+     "county": "Effingham County",
+     "model": "TFM",
+     "signed": "2026-11-23"
     },
     {
      "agency": "Eton Police Department",
@@ -4406,12 +4448,6 @@
      "county": "Lowndes County",
      "model": "TFM",
      "signed": "2026-04-25"
-    },
-    {
-     "agency": "Haileyville Police Department",
-     "county": "Pittsburg County",
-     "model": "TFM",
-     "signed": "2026-11-05"
     },
     {
      "agency": "Hall County Sheriff's Office",
@@ -4534,6 +4570,12 @@
      "signed": "2026-09-10"
     },
     {
+     "agency": "Lowndes County Sheriff's Office",
+     "county": "Lowndes County",
+     "model": "TFM",
+     "signed": "2026-12-07"
+    },
+    {
      "agency": "Ludowici Police Department",
      "county": "Long County",
      "model": "TFM",
@@ -4652,6 +4694,12 @@
      "county": "Muscogee County",
      "model": "TFM",
      "signed": "2026-07-07"
+    },
+    {
+     "agency": "Norman Park Police Department",
+     "county": "Colquitt County",
+     "model": "TFM",
+     "signed": "2026-11-30"
     },
     {
      "agency": "Northern Judicial Circuit Probation Office",
@@ -4786,6 +4834,18 @@
      "signed": "2026-08-12"
     },
     {
+     "agency": "St. Marys Parish Police Department",
+     "county": "St. Marys Parish",
+     "model": "TFM",
+     "signed": "2026-12-16"
+    },
+    {
+     "agency": "Stapleton Police Department",
+     "county": "Jefferson County",
+     "model": "TFM",
+     "signed": "2026-11-23"
+    },
+    {
      "agency": "Statesboro Police Department",
      "county": "Bulloch County",
      "model": "TFM",
@@ -4801,12 +4861,6 @@
      "agency": "Sylvester Police Department",
      "county": "Worth County",
      "model": "TFM",
-     "signed": "2026-07-20"
-    },
-    {
-     "agency": "Telfair County Sheriff's Department",
-     "county": "Telfair County",
-     "model": "JEM",
      "signed": "2026-07-20"
     },
     {
@@ -4906,6 +4960,12 @@
      "signed": "2025-02-24"
     },
     {
+     "agency": "Warm Springs Police Department",
+     "county": "Meriwether County",
+     "model": "TFM",
+     "signed": "2026-12-01"
+    },
+    {
      "agency": "Waycross Police Department",
      "county": "Ware County",
      "model": "TFM",
@@ -4960,7 +5020,7 @@
      "signed": "2026-09-21"
     }
    ],
-   "distinct_agencies": 128
+   "distinct_agencies": 133
   },
   "Guam": {
    "agreements": 1,
@@ -5091,9 +5151,9 @@
    "distinct_agencies": 16
   },
   "Indiana": {
-   "agreements": 49,
+   "agreements": 52,
    "models": {
-    "TFM": 40,
+    "TFM": 43,
     "WSO": 6,
     "JEM": 3
    },
@@ -5153,6 +5213,12 @@
      "signed": "2026-06-12"
     },
     {
+     "agency": "Colfax Police Department",
+     "county": "Clinton County",
+     "model": "TFM",
+     "signed": "2026-12-12"
+    },
+    {
      "agency": "Corydon Police Department",
      "county": "Harrison County",
      "model": "TFM",
@@ -5163,6 +5229,12 @@
      "county": "Jackson County",
      "model": "TFM",
      "signed": "2026-10-08"
+    },
+    {
+     "agency": "Dearborn County Sheriff's Department",
+     "county": "Dearborn County",
+     "model": "TFM",
+     "signed": "2026-11-29"
     },
     {
      "agency": "Dearborn County Sheriff's Department",
@@ -5181,6 +5253,12 @@
      "county": "Delaware County",
      "model": "TFM",
      "signed": "2026-08-26"
+    },
+    {
+     "agency": "Fairmount Police Department",
+     "county": "Grant County",
+     "model": "TFM",
+     "signed": "2026-12-12"
     },
     {
      "agency": "Gentryville Police Department",
@@ -5393,13 +5471,13 @@
      "signed": "2026-04-13"
     }
    ],
-   "distinct_agencies": 46
+   "distinct_agencies": 48
   },
   "Iowa": {
-   "agreements": 6,
+   "agreements": 7,
    "models": {
     "TFM": 5,
-    "WSO": 1
+    "WSO": 2
    },
    "agencies": [
     {
@@ -5411,13 +5489,13 @@
     {
      "agency": "Hamilton County Sheriff's Office",
      "county": "Hamilton County",
-     "model": "TFM",
+     "model": "WSO",
      "signed": "2026-09-18"
     },
     {
      "agency": "Hamilton County Sheriff's Office",
      "county": "Hamilton County",
-     "model": "WSO",
+     "model": "TFM",
      "signed": "2026-09-18"
     },
     {
@@ -5425,6 +5503,12 @@
      "county": "N/A",
      "model": "TFM",
      "signed": "2025-03-26"
+    },
+    {
+     "agency": "Lyon County Sheriff's Office",
+     "county": "Lyon County",
+     "model": "WSO",
+     "signed": "2026-12-11"
     },
     {
      "agency": "Marion County Sheriff's Office",
@@ -5439,14 +5523,14 @@
      "signed": "2026-08-28"
     }
    ],
-   "distinct_agencies": 5
+   "distinct_agencies": 6
   },
   "Kansas": {
-   "agreements": 60,
+   "agreements": 57,
    "models": {
-    "TFM": 26,
-    "WSO": 30,
-    "JEM": 4
+    "TFM": 27,
+    "WSO": 29,
+    "JEM": 1
    },
    "agencies": [
     {
@@ -5570,12 +5654,6 @@
      "signed": "2020-03-17"
     },
     {
-     "agency": "Franklin County Sheriff's Office",
-     "county": "Franklin County",
-     "model": "WSO",
-     "signed": "2025-06-17"
-    },
-    {
      "agency": "Garnett Police Department",
      "county": "Anderson County",
      "model": "TFM",
@@ -5648,10 +5726,10 @@
      "signed": "2025-12-08"
     },
     {
-     "agency": "Ottawa County Sheriff's Department",
-     "county": "Ottawa County",
-     "model": "JEM",
-     "signed": "2026-06-12"
+     "agency": "Osawatomie Police Department",
+     "county": "Miami County",
+     "model": "TFM",
+     "signed": "2026-12-03"
     },
     {
      "agency": "Ottawa County Sheriff's Department",
@@ -5680,12 +5758,6 @@
     {
      "agency": "Pratt County Sheriff's Department",
      "county": "Pratt County",
-     "model": "JEM",
-     "signed": "2026-06-22"
-    },
-    {
-     "agency": "Pratt County Sheriff's Department",
-     "county": "Pratt County",
      "model": "TFM",
      "signed": "2026-06-22"
     },
@@ -5696,7 +5768,7 @@
      "signed": "2026-06-22"
     },
     {
-     "agency": "Reno County Sheriff's office",
+     "agency": "Reno County Sheriff's Office",
      "county": "Reno County",
      "model": "WSO",
      "signed": "2025-03-05"
@@ -5776,12 +5848,6 @@
     {
      "agency": "Trego County Sheriff's Office",
      "county": "Trego County",
-     "model": "JEM",
-     "signed": "2026-04-20"
-    },
-    {
-     "agency": "Trego County Sheriff's Office",
-     "county": "Trego County",
      "model": "TFM",
      "signed": "2026-04-20"
     },
@@ -5813,16 +5879,16 @@
    "distinct_agencies": 49
   },
   "Kentucky": {
-   "agreements": 61,
+   "agreements": 69,
    "models": {
-    "TFM": 56,
+    "TFM": 64,
     "JEM": 3,
     "WSO": 2
    },
    "agencies": [
     {
      "agency": "Adair County Sheriff's Office",
-     "county": "Adaitr County",
+     "county": "Adair County",
      "model": "TFM",
      "signed": "2026-06-25"
     },
@@ -5857,6 +5923,12 @@
      "signed": "2025-09-09"
     },
     {
+     "agency": "Caldwell County Sheriff's Office",
+     "county": "Caldwell County",
+     "model": "TFM",
+     "signed": "2026-12-16"
+    },
+    {
      "agency": "Campbellsville Police Department",
      "county": "Taylor County",
      "model": "TFM",
@@ -5875,6 +5947,18 @@
      "signed": "2026-02-23"
     },
     {
+     "agency": "Casey County Sheriff's Office",
+     "county": "Casey County",
+     "model": "TFM",
+     "signed": "2026-12-10"
+    },
+    {
+     "agency": "Clark County Sheriff's Office",
+     "county": "Clark County",
+     "model": "TFM",
+     "signed": "2026-12-14"
+    },
+    {
      "agency": "Clay County Sheriff's Office",
      "county": "Clay County",
      "model": "TFM",
@@ -5887,6 +5971,12 @@
      "signed": "2025-09-09"
     },
     {
+     "agency": "Clinton Police Department",
+     "county": "Hickman County",
+     "model": "TFM",
+     "signed": "2026-12-04"
+    },
+    {
      "agency": "Crittenden County Sheriff's Office",
      "county": "Crittenden County",
      "model": "TFM",
@@ -5897,6 +5987,12 @@
      "county": "Daviess County",
      "model": "TFM",
      "signed": "2025-03-10"
+    },
+    {
+     "agency": "Edmonson County Sheriff's Office",
+     "county": "Edmonson County",
+     "model": "TFM",
+     "signed": "2026-12-14"
     },
     {
      "agency": "Falmouth Police Department",
@@ -6019,6 +6115,12 @@
      "signed": "2026-01-07"
     },
     {
+     "agency": "Leslie County Sheriff's Office",
+     "county": "Leslie County",
+     "model": "TFM",
+     "signed": "2026-12-16"
+    },
+    {
      "agency": "Letcher County Sheriff's Office",
      "county": "Letcher County",
      "model": "TFM",
@@ -6121,6 +6223,12 @@
      "signed": "2026-02-18"
     },
     {
+     "agency": "Russell Springs Police Department",
+     "county": "Russell County",
+     "model": "TFM",
+     "signed": "2026-12-07"
+    },
+    {
      "agency": "Scott County Sheriff's Office",
      "county": "Scott County",
      "model": "TFM",
@@ -6137,6 +6245,12 @@
      "county": "Simpson County",
      "model": "TFM",
      "signed": "2026-08-17"
+    },
+    {
+     "agency": "Spencer County Sheriff's Office",
+     "county": "Spencer County",
+     "model": "TFM",
+     "signed": "2026-12-14"
     },
     {
      "agency": "Tompkinsville Police Department",
@@ -6187,12 +6301,12 @@
      "signed": "2026-01-07"
     }
    ],
-   "distinct_agencies": 59
+   "distinct_agencies": 67
   },
   "Louisiana": {
-   "agreements": 116,
+   "agreements": 118,
    "models": {
-    "TFM": 100,
+    "TFM": 102,
     "JEM": 7,
     "WSO": 9
    },
@@ -6226,6 +6340,12 @@
      "county": "Rapides Parish",
      "model": "TFM",
      "signed": "2026-09-04"
+    },
+    {
+     "agency": "Baskin Police Department",
+     "county": "Franklin Parish",
+     "model": "TFM",
+     "signed": "2026-12-07"
     },
     {
      "agency": "Beauregard Parish Sheriff's Office",
@@ -6702,6 +6822,12 @@
      "signed": "2025-07-24"
     },
     {
+     "agency": "St. Francisville Police Department",
+     "county": "West Feliciana Parish",
+     "model": "TFM",
+     "signed": "2026-12-02"
+    },
+    {
      "agency": "St. Mary Parish Sheriff's Office",
      "county": "St. Mary Parish",
      "model": "JEM",
@@ -6894,7 +7020,7 @@
      "signed": "2026-10-27"
     }
    ],
-   "distinct_agencies": 106
+   "distinct_agencies": 108
   },
   "Massachusetts": {
    "agreements": 1,
@@ -7484,11 +7610,11 @@
    "distinct_agencies": 64
   },
   "Missouri": {
-   "agreements": 178,
+   "agreements": 180,
    "models": {
-    "TFM": 161,
-    "WSO": 13,
-    "JEM": 4
+    "TFM": 163,
+    "WSO": 12,
+    "JEM": 5
    },
    "agencies": [
     {
@@ -7822,10 +7948,22 @@
      "signed": "2026-11-15"
     },
     {
+     "agency": "Eureka Police Department",
+     "county": "St. Louis County",
+     "model": "TFM",
+     "signed": "2026-11-24"
+    },
+    {
      "agency": "Everton Police Department",
      "county": "Dade County",
      "model": "TFM",
      "signed": "2026-11-18"
+    },
+    {
+     "agency": "Foley Police Department",
+     "county": "Lincoln County",
+     "model": "TFM",
+     "signed": "2026-11-23"
     },
     {
      "agency": "Fordland Police Department",
@@ -8042,6 +8180,12 @@
      "county": "Texas County",
      "model": "TFM",
      "signed": "2026-04-21"
+    },
+    {
+     "agency": "Lincoln County Sheriff's Office",
+     "county": "Lincoln County",
+     "model": "JEM",
+     "signed": "2026-12-04"
     },
     {
      "agency": "Lincoln County Sheriff's Office",
@@ -8464,12 +8608,6 @@
      "signed": "2026-04-08"
     },
     {
-     "agency": "Texas County Sheriff's Office",
-     "county": "Texas County",
-     "model": "WSO",
-     "signed": "2026-04-08"
-    },
-    {
      "agency": "Troy Police Department",
      "county": "Lincoln County",
      "model": "TFM",
@@ -8560,7 +8698,7 @@
      "signed": "2026-05-26"
     }
    ],
-   "distinct_agencies": 163
+   "distinct_agencies": 165
   },
   "Montana": {
    "agreements": 8,
@@ -8792,9 +8930,9 @@
    "distinct_agencies": 5
   },
   "New Hampshire": {
-   "agreements": 31,
+   "agreements": 32,
    "models": {
-    "TFM": 31
+    "TFM": 32
    },
    "agencies": [
     {
@@ -8864,6 +9002,12 @@
      "signed": "2025-02-26"
     },
     {
+     "agency": "Hill Police Department",
+     "county": "Merrimack County",
+     "model": "TFM",
+     "signed": "2026-12-14"
+    },
+    {
      "agency": "Hillsboro Police Department",
      "county": "Hillsborough County",
      "model": "TFM",
@@ -8886,12 +9030,6 @@
      "county": "Rockingham County",
      "model": "TFM",
      "signed": "2026-05-09"
-    },
-    {
-     "agency": "Lancaster Police Department",
-     "county": "Coos County",
-     "model": "TFM",
-     "signed": "2026-11-03"
     },
     {
      "agency": "Middleton Police Department",
@@ -8918,6 +9056,12 @@
      "signed": "2026-06-22"
     },
     {
+     "agency": "New Hampshire Fish and Game Department",
+     "county": "N/A",
+     "model": "TFM",
+     "signed": "2026-12-02"
+    },
+    {
      "agency": "New Hampshire State Police Department",
      "county": "#N/A",
      "model": "TFM",
@@ -8936,7 +9080,7 @@
      "signed": "2025-03-03"
     },
     {
-     "agency": "Pittsburgh Police Department",
+     "agency": "Pittsburg Police Department",
      "county": "#N/A",
      "model": "TFM",
      "signed": "2025-03-03"
@@ -8984,7 +9128,7 @@
      "signed": "2026-03-25"
     }
    ],
-   "distinct_agencies": 31
+   "distinct_agencies": 32
   },
   "New Mexico": {
    "agreements": 2,
@@ -9023,19 +9167,13 @@
    "distinct_agencies": 1
   },
   "North Carolina": {
-   "agreements": 37,
+   "agreements": 38,
    "models": {
-    "TFM": 14,
     "WSO": 20,
+    "TFM": 15,
     "JEM": 3
    },
    "agencies": [
-    {
-     "agency": "North Carolina Department of Public Safety - Alcohol Law Enforcement Division",
-     "county": "Wake County",
-     "model": "TFM",
-     "signed": "2026-09-28"
-    },
     {
      "agency": "Alamance County Sheriff's Office",
      "county": "Alamance County",
@@ -9169,6 +9307,12 @@
      "signed": "2020-06-05"
     },
     {
+     "agency": "Middlesex Police Department",
+     "county": "Nash County",
+     "model": "TFM",
+     "signed": "2026-12-16"
+    },
+    {
      "agency": "Nash County Sheriff's Office",
      "county": "Nash County",
      "model": "WSO",
@@ -9185,6 +9329,12 @@
      "county": "Wake County",
      "model": "WSO",
      "signed": "2026-09-29"
+    },
+    {
+     "agency": "North Carolina Department of Public Safety - Alcohol Law Enforcement Division",
+     "county": "Wake County",
+     "model": "TFM",
+     "signed": "2026-09-28"
     },
     {
      "agency": "North Carolina State Bureau of Investigation",
@@ -9253,7 +9403,7 @@
      "signed": "2025-05-07"
     }
    ],
-   "distinct_agencies": 33
+   "distinct_agencies": 34
   },
   "North Dakota": {
    "agreements": 21,
@@ -9415,9 +9565,9 @@
    "distinct_agencies": 2
   },
   "Ohio": {
-   "agreements": 25,
+   "agreements": 26,
    "models": {
-    "TFM": 21,
+    "TFM": 22,
     "JEM": 1,
     "WSO": 3
    },
@@ -9451,6 +9601,12 @@
      "county": "Wayne County",
      "model": "TFM",
      "signed": "2026-04-17"
+    },
+    {
+     "agency": "Doylestown Police Department",
+     "county": "Wayne County",
+     "model": "TFM",
+     "signed": "2026-11-24"
     },
     {
      "agency": "Fayetteville Police Department",
@@ -9573,22 +9729,16 @@
      "signed": "2026-07-03"
     }
    ],
-   "distinct_agencies": 21
+   "distinct_agencies": 22
   },
   "Oklahoma": {
-   "agreements": 141,
+   "agreements": 145,
    "models": {
-    "TFM": 129,
-    "WSO": 7,
-    "JEM": 5
+    "TFM": 133,
+    "WSO": 6,
+    "JEM": 6
    },
    "agencies": [
-    {
-     "agency": "Office of The District Attorney - 22nd District",
-     "county": "#N/A",
-     "model": "TFM",
-     "signed": "2026-11-18"
-    },
     {
      "agency": "Achille Police Department",
      "county": "Bryan County",
@@ -9672,12 +9822,6 @@
      "county": "Blaine County",
      "model": "WSO",
      "signed": "2025-02-26"
-    },
-    {
-     "agency": "Boise City Police Department",
-     "county": "Cimarron County",
-     "model": "TFM",
-     "signed": "2026-03-31"
     },
     {
      "agency": "Bokchito Police Department",
@@ -9878,6 +10022,12 @@
      "signed": "2026-06-30"
     },
     {
+     "agency": "Haileyville Police Department",
+     "county": "Pittsburg County",
+     "model": "TFM",
+     "signed": "2026-11-05"
+    },
+    {
      "agency": "Haskell County Sheriff's Office",
      "county": "Haskell County",
      "model": "TFM",
@@ -9902,16 +10052,16 @@
      "signed": "2026-07-29"
     },
     {
-     "agency": "Howe Police Department",
-     "county": "Le Flore County",
-     "model": "TFM",
-     "signed": "2026-10-09"
-    },
-    {
      "agency": "Hughes County Sheriff's Office",
      "county": "Hughes County",
      "model": "TFM",
      "signed": "2026-05-12"
+    },
+    {
+     "agency": "Hulbert Police Department",
+     "county": "Cherokee County",
+     "model": "TFM",
+     "signed": "2026-12-16"
     },
     {
      "agency": "Jay Police Department",
@@ -9966,6 +10116,12 @@
      "county": "Latimer County",
      "model": "TFM",
      "signed": "2026-08-18"
+    },
+    {
+     "agency": "LeFlore County Detention Center",
+     "county": "LeFlore County",
+     "model": "JEM",
+     "signed": "2026-11-24"
     },
     {
      "agency": "LeFlore County Sheriff's Office",
@@ -10076,6 +10232,18 @@
      "signed": "2026-04-30"
     },
     {
+     "agency": "Office of The District Attorney - 22nd District",
+     "county": "#N/A",
+     "model": "TFM",
+     "signed": "2026-11-18"
+    },
+    {
+     "agency": "Office of the District Attorney - 23rd District",
+     "county": "Lincoln County",
+     "model": "TFM",
+     "signed": "2026-12-02"
+    },
+    {
      "agency": "Office of The District Attorney - Eighth District",
      "county": "Kay County",
      "model": "TFM",
@@ -10164,6 +10332,18 @@
      "county": "Le Flore County",
      "model": "TFM",
      "signed": "2026-09-23"
+    },
+    {
+     "agency": "Pauls Valley Police Department",
+     "county": "Garvin County",
+     "model": "TFM",
+     "signed": "2026-12-11"
+    },
+    {
+     "agency": "Pawnee County Sheriff's Office",
+     "county": "Pawnee County",
+     "model": "TFM",
+     "signed": "2026-11-23"
     },
     {
      "agency": "Piedmont Police Department",
@@ -10292,12 +10472,6 @@
      "signed": "2026-03-28"
     },
     {
-     "agency": "Texas County Sheriff's Office",
-     "county": "Texas County",
-     "model": "WSO",
-     "signed": "2025-07-23"
-    },
-    {
      "agency": "Tillman County Sheriff's Office",
      "county": "Tillman County",
      "model": "TFM",
@@ -10412,6 +10586,12 @@
      "signed": "2026-08-24"
     },
     {
+     "agency": "Wewoka Police Department",
+     "county": "Seminole County",
+     "model": "TFM",
+     "signed": "2026-11-24"
+    },
+    {
      "agency": "Woodward County Sheriff's Office",
      "county": "Woodward County",
      "model": "TFM",
@@ -10430,12 +10610,12 @@
      "signed": "2026-05-21"
     }
    ],
-   "distinct_agencies": 132
+   "distinct_agencies": 137
   },
   "Pennsylvania": {
-   "agreements": 149,
+   "agreements": 154,
    "models": {
-    "TFM": 146,
+    "TFM": 151,
     "WSO": 3
    },
    "agencies": [
@@ -10608,6 +10788,12 @@
      "signed": "2026-02-23"
     },
     {
+     "agency": "Coudersport Borough Police Department",
+     "county": "Potter County",
+     "model": "TFM",
+     "signed": "2026-12-03"
+    },
+    {
      "agency": "County of Franklin / Franklin County Jail",
      "county": "Franklin County",
      "model": "WSO",
@@ -10680,7 +10866,7 @@
      "signed": "2026-03-17"
     },
     {
-     "agency": "Franklin County Sheriffs Office",
+     "agency": "Franklin County Sheriff's Office",
      "county": "Franklin County",
      "model": "TFM",
      "signed": "2025-03-10"
@@ -10926,6 +11112,12 @@
      "signed": "2026-09-10"
     },
     {
+     "agency": "Millcreek Township Police Department",
+     "county": "Lebanon County",
+     "model": "TFM",
+     "signed": "2026-11-20"
+    },
+    {
      "agency": "Milton Borough Police Department",
      "county": "Northumberland County",
      "model": "TFM",
@@ -10972,6 +11164,12 @@
      "county": "Cumberland County",
      "model": "TFM",
      "signed": "2026-02-14"
+    },
+    {
+     "agency": "Mount Pleasant Township Police Department",
+     "county": "Washington County",
+     "model": "TFM",
+     "signed": "2026-11-23"
     },
     {
      "agency": "Muncy Borough Police Department",
@@ -11100,6 +11298,12 @@
      "signed": "2026-02-25"
     },
     {
+     "agency": "Resa Regional Police Department",
+     "county": "Washington County",
+     "model": "TFM",
+     "signed": "2026-11-23"
+    },
+    {
      "agency": "Reynoldsville Borough Police Department",
      "county": "Jefferson County",
      "model": "TFM",
@@ -11200,6 +11404,12 @@
      "county": "McKean County",
      "model": "TFM",
      "signed": "2026-09-30"
+    },
+    {
+     "agency": "Smith Township Police Department",
+     "county": "Washington County",
+     "model": "TFM",
+     "signed": "2026-12-10"
     },
     {
      "agency": "Somerset County District Attorney's Office",
@@ -11334,22 +11544,16 @@
      "signed": "2026-03-21"
     }
    ],
-   "distinct_agencies": 149
+   "distinct_agencies": 154
   },
   "South Carolina": {
-   "agreements": 75,
+   "agreements": 79,
    "models": {
-    "TFM": 56,
     "WSO": 16,
+    "TFM": 60,
     "JEM": 3
    },
    "agencies": [
-    {
-     "agency": "Williston Police Department",
-     "county": "Barnwell County",
-     "model": "TFM",
-     "signed": "2026-09-23"
-    },
     {
      "agency": "Anderson County Sheriff's Office",
      "county": "Anderson County",
@@ -11501,6 +11705,12 @@
      "signed": "2026-09-23"
     },
     {
+     "agency": "Florence Regional Aiport Police Department",
+     "county": "Florence County",
+     "model": "TFM",
+     "signed": "2026-12-08"
+    },
+    {
      "agency": "Fort Lawn Police Department",
      "county": "Chester County",
      "model": "TFM",
@@ -11615,6 +11825,12 @@
      "signed": "2025-04-02"
     },
     {
+     "agency": "Landrum Police Department",
+     "county": "Spartanburg County",
+     "model": "TFM",
+     "signed": "2026-12-10"
+    },
+    {
      "agency": "Lexington County Sheriff's Department",
      "county": "Lexington County",
      "model": "JEM",
@@ -11643,6 +11859,12 @@
      "county": "Orangeburg County",
      "model": "TFM",
      "signed": "2026-02-18"
+    },
+    {
+     "agency": "Oconee County Sheriff's Office",
+     "county": "Oconee County",
+     "model": "TFM",
+     "signed": "2026-12-02"
     },
     {
      "agency": "Oconee County Sheriff's Office",
@@ -11697,6 +11919,12 @@
      "county": "Fairfield County",
      "model": "TFM",
      "signed": "2026-02-23"
+    },
+    {
+     "agency": "Saint George Police Department",
+     "county": "Dorchester County",
+     "model": "TFM",
+     "signed": "2026-12-14"
     },
     {
      "agency": "Salley Police Department",
@@ -11783,6 +12011,12 @@
      "signed": "2026-10-06"
     },
     {
+     "agency": "Williston Police Department",
+     "county": "Barnwell County",
+     "model": "TFM",
+     "signed": "2026-09-23"
+    },
+    {
      "agency": "Yemassee Police Department",
      "county": "Hampton County",
      "model": "TFM",
@@ -11795,14 +12029,14 @@
      "signed": "2020-06-09"
     }
    ],
-   "distinct_agencies": 68
+   "distinct_agencies": 71
   },
   "South Dakota": {
-   "agreements": 18,
+   "agreements": 20,
    "models": {
-    "TFM": 12,
-    "JEM": 2,
-    "WSO": 4
+    "TFM": 15,
+    "WSO": 4,
+    "JEM": 1
    },
    "agencies": [
     {
@@ -11832,14 +12066,14 @@
     {
      "agency": "Grant County Sheriff's Office",
      "county": "Grant County",
-     "model": "JEM",
+     "model": "TFM",
      "signed": "2026-07-20"
     },
     {
-     "agency": "Grant County Sheriff's Office",
-     "county": "Grant County",
+     "agency": "Hamlin County Sheriff's Office",
+     "county": "Hamlin County",
      "model": "TFM",
-     "signed": "2026-07-20"
+     "signed": "2026-12-01"
     },
     {
      "agency": "Hand County Sheriff's Office",
@@ -11852,6 +12086,12 @@
      "county": "Hughes County",
      "model": "WSO",
      "signed": "2025-03-07"
+    },
+    {
+     "agency": "Kingsbury County Sheriff's Office",
+     "county": "Kingsbury County",
+     "model": "TFM",
+     "signed": "2026-12-16"
     },
     {
      "agency": "Lake Norden Police Department",
@@ -11870,6 +12110,12 @@
      "county": "Minnehaha County",
      "model": "WSO",
      "signed": "2025-03-17"
+    },
+    {
+     "agency": "Moody County Sheriff's Office",
+     "county": "Moody County",
+     "model": "TFM",
+     "signed": "2026-11-19"
     },
     {
      "agency": "Pennington County Sheriff's Office",
@@ -11914,21 +12160,33 @@
      "signed": "2026-03-28"
     }
    ],
-   "distinct_agencies": 16
+   "distinct_agencies": 19
   },
   "Tennessee": {
-   "agreements": 173,
+   "agreements": 180,
    "models": {
-    "TFM": 79,
+    "TFM": 86,
     "WSO": 85,
     "JEM": 9
    },
    "agencies": [
     {
+     "agency": "22nd Judicial District Drug Task Force",
+     "county": "Columbia",
+     "model": "TFM",
+     "signed": "2026-12-07"
+    },
+    {
      "agency": "23rd Judicial District Attorney's Office",
      "county": "Cheatham County",
      "model": "TFM",
      "signed": "2026-08-27"
+    },
+    {
+     "agency": "24th Judicial District Drug Task Force",
+     "county": "Benton County",
+     "model": "TFM",
+     "signed": "2026-12-10"
     },
     {
      "agency": "25th Judicial District Drug Task Force",
@@ -12131,13 +12389,13 @@
     {
      "agency": "Crockett County Sheriff's Office",
      "county": "Crockett County",
-     "model": "TFM",
+     "model": "WSO",
      "signed": "2026-07-09"
     },
     {
      "agency": "Crockett County Sheriff's Office",
      "county": "Crockett County",
-     "model": "WSO",
+     "model": "TFM",
      "signed": "2026-07-09"
     },
     {
@@ -12145,6 +12403,12 @@
      "county": "Cumberland County",
      "model": "WSO",
      "signed": "2025-06-25"
+    },
+    {
+     "agency": "Dandridge Police Department",
+     "county": "Jeffeerson County",
+     "model": "TFM",
+     "signed": "2026-12-10"
     },
     {
      "agency": "Decatur County Sheriff's Office",
@@ -12277,6 +12541,18 @@
      "county": "Grundy County",
      "model": "WSO",
      "signed": "2025-07-07"
+    },
+    {
+     "agency": "Hamblen County Constable District 9 and 10",
+     "county": "Hamblen",
+     "model": "TFM",
+     "signed": "2026-11-29"
+    },
+    {
+     "agency": "Hamblen County Sheriff's Office",
+     "county": "Hamblen County",
+     "model": "TFM",
+     "signed": "2026-12-10"
     },
     {
      "agency": "Hamblen County Sheriff's Office",
@@ -12561,6 +12837,12 @@
      "signed": "2026-09-21"
     },
     {
+     "agency": "McEwen Police Department",
+     "county": "Humphreys County",
+     "model": "TFM",
+     "signed": "2026-12-16"
+    },
+    {
      "agency": "McKenzie Police Department",
      "county": "Carroll County",
      "model": "TFM",
@@ -12611,8 +12893,8 @@
     {
      "agency": "Monroe County Sheriff's Office",
      "county": "Monroe County",
-     "model": "JEM",
-     "signed": "2025-08-28"
+     "model": "TFM",
+     "signed": "2026-11-16"
     },
     {
      "agency": "Monroe County Sheriff's Office",
@@ -12623,8 +12905,8 @@
     {
      "agency": "Monroe County Sheriff's Office",
      "county": "Monroe County",
-     "model": "TFM",
-     "signed": "2026-11-16"
+     "model": "JEM",
+     "signed": "2025-08-28"
     },
     {
      "agency": "Montgomery County Sheriff's Office",
@@ -12773,13 +13055,13 @@
     {
      "agency": "Scott County Sheriff's Office",
      "county": "Scott County",
-     "model": "TFM",
+     "model": "WSO",
      "signed": "2026-09-25"
     },
     {
      "agency": "Scott County Sheriff's Office",
      "county": "Scott County",
-     "model": "WSO",
+     "model": "TFM",
      "signed": "2026-09-25"
     },
     {
@@ -12939,6 +13221,12 @@
      "signed": "2026-01-26"
     },
     {
+     "agency": "Westmoreland Police Department",
+     "county": "Sumner County",
+     "model": "TFM",
+     "signed": "2026-12-07"
+    },
+    {
      "agency": "White County Sheriff's Office",
      "county": "White County",
      "model": "WSO",
@@ -12963,14 +13251,14 @@
      "signed": "2026-01-26"
     }
    ],
-   "distinct_agencies": 134
+   "distinct_agencies": 140
   },
   "Texas": {
-   "agreements": 578,
+   "agreements": 604,
    "models": {
-    "TFM": 366,
-    "WSO": 156,
-    "JEM": 56
+    "TFM": 385,
+    "WSO": 160,
+    "JEM": 59
    },
    "agencies": [
     {
@@ -13196,7 +13484,7 @@
      "signed": "2025-10-17"
     },
     {
-     "agency": "Big Sandy Police Departement",
+     "agency": "Big Sandy Police Department",
      "county": "Upshur County",
      "model": "TFM",
      "signed": "2025-11-06"
@@ -13570,6 +13858,12 @@
     {
      "agency": "Cooke County Sheriff's Office",
      "county": "Cooke County",
+     "model": "TFM",
+     "signed": "2026-12-04"
+    },
+    {
+     "agency": "Cooke County Sheriff's Office",
+     "county": "Cooke County",
      "model": "WSO",
      "signed": "2025-07-24"
     },
@@ -13616,6 +13910,12 @@
      "signed": "2025-12-10"
     },
     {
+     "agency": "Culberson County Sheriff's Office",
+     "county": "Culberson County",
+     "model": "JEM",
+     "signed": "2026-12-02"
+    },
+    {
      "agency": "Cumby Police Department",
      "county": "Hopkins County",
      "model": "TFM",
@@ -13644,6 +13944,12 @@
      "county": "Dallam County",
      "model": "WSO",
      "signed": "2025-07-31"
+    },
+    {
+     "agency": "Dallas County Sheriff's Office",
+     "county": "Dallas County",
+     "model": "JEM",
+     "signed": "2026-11-24"
     },
     {
      "agency": "Dalworthington Gardens Department of Public Safety",
@@ -13820,10 +14126,40 @@
      "signed": "2026-02-14"
     },
     {
+     "agency": "El Paso County Sheriff's Office",
+     "county": "El Paso",
+     "model": "WSO",
+     "signed": "2026-12-04"
+    },
+    {
      "agency": "Electra Police Department",
      "county": "Wichita County",
      "model": "TFM",
      "signed": "2026-05-21"
+    },
+    {
+     "agency": "Ellis County Constable Precinct 1",
+     "county": "Ellis County",
+     "model": "TFM",
+     "signed": "2026-11-20"
+    },
+    {
+     "agency": "Ellis County Constable Precinct 2",
+     "county": "Ellis County",
+     "model": "TFM",
+     "signed": "2026-11-20"
+    },
+    {
+     "agency": "Ellis County Constable Precinct 3",
+     "county": "Ellis County",
+     "model": "TFM",
+     "signed": "2026-11-20"
+    },
+    {
+     "agency": "Ellis County Constable Precinct 4",
+     "county": "Ellis County",
+     "model": "TFM",
+     "signed": "2026-11-20"
     },
     {
      "agency": "Ellis County Sheriff's Office",
@@ -14168,6 +14504,12 @@
      "signed": "2025-12-02"
     },
     {
+     "agency": "Gunter Police Department",
+     "county": "Grayson County",
+     "model": "TFM",
+     "signed": "2026-11-24"
+    },
+    {
      "agency": "Hale County Sheriff's Office",
      "county": "Hale County",
      "model": "WSO",
@@ -14184,6 +14526,12 @@
      "county": "Lavaca County",
      "model": "TFM",
      "signed": "2026-01-26"
+    },
+    {
+     "agency": "Hallsville Police Department",
+     "county": "Harrison County",
+     "model": "TFM",
+     "signed": "2026-11-20"
     },
     {
      "agency": "Hamilton County Sheriff's Office",
@@ -14370,6 +14718,12 @@
      "county": "Cass County",
      "model": "TFM",
      "signed": "2026-03-19"
+    },
+    {
+     "agency": "Hunt County Sheriff's Office",
+     "county": "Hunt County",
+     "model": "WSO",
+     "signed": "2026-12-10"
     },
     {
      "agency": "Huntington Police Department",
@@ -14588,6 +14942,12 @@
      "signed": "2026-02-10"
     },
     {
+     "agency": "Kerens Police Department",
+     "county": "Navarro County",
+     "model": "TFM",
+     "signed": "2026-12-01"
+    },
+    {
      "agency": "Kerr County Sheriff's Office",
      "county": "Kerr County",
      "model": "TFM",
@@ -14697,7 +15057,7 @@
     },
     {
      "agency": "Lampasas County Constable Precinct 1",
-     "county": "Lampasas",
+     "county": "Lampasas County",
      "model": "TFM",
      "signed": "2026-07-22"
     },
@@ -14754,6 +15114,12 @@
      "county": "Lee County",
      "model": "WSO",
      "signed": "2025-08-28"
+    },
+    {
+     "agency": "Leon County Sheriff's Office",
+     "county": "Leon County",
+     "model": "JEM",
+     "signed": "2026-12-01"
     },
     {
      "agency": "Leonard Police Department",
@@ -14836,20 +15202,44 @@
     {
      "agency": "Llano County Sheriff's Office",
      "county": "Llano County",
-     "model": "TFM",
+     "model": "JEM",
      "signed": "2026-11-18"
     },
     {
      "agency": "Llano County Sheriff's Office",
      "county": "Llano County",
-     "model": "JEM",
+     "model": "TFM",
      "signed": "2026-11-18"
+    },
+    {
+     "agency": "Lometa Police Department",
+     "county": "Lampasas County",
+     "model": "TFM",
+     "signed": "2026-11-24"
     },
     {
      "agency": "Lone Star Police Department",
      "county": "Morris County",
      "model": "TFM",
      "signed": "2026-03-08"
+    },
+    {
+     "agency": "Lubbock County Constable Precinct 1",
+     "county": "Lubbock County",
+     "model": "TFM",
+     "signed": "2026-12-02"
+    },
+    {
+     "agency": "Lubbock County Constable Precinct 2",
+     "county": "Lubbock County",
+     "model": "TFM",
+     "signed": "2026-12-02"
+    },
+    {
+     "agency": "Lubbock County Constable Precinct 4",
+     "county": "Lubbock County",
+     "model": "TFM",
+     "signed": "2026-12-02"
     },
     {
      "agency": "Lubbock County Sheriff's Office",
@@ -15072,6 +15462,12 @@
      "county": "Lavaca County",
      "model": "TFM",
      "signed": "2025-11-10"
+    },
+    {
+     "agency": "Mount Enterprise City Marshal",
+     "county": "Rusk County",
+     "model": "TFM",
+     "signed": "2026-11-23"
     },
     {
      "agency": "Muenster Police Department",
@@ -15386,6 +15782,12 @@
      "signed": "2026-07-20"
     },
     {
+     "agency": "Plum Grove Police Department",
+     "county": "Liberty County",
+     "model": "TFM",
+     "signed": "2026-11-23"
+    },
+    {
      "agency": "Point Comfort Police Department",
      "county": "Calhoun County",
      "model": "TFM",
@@ -15608,6 +16010,12 @@
      "signed": "2025-03-05"
     },
     {
+     "agency": "Rusk Police Department",
+     "county": "Rusk County",
+     "model": "TFM",
+     "signed": "2026-11-23"
+    },
+    {
      "agency": "Sabinal Police Department",
      "county": "Uvalde County",
      "model": "TFM",
@@ -15684,6 +16092,12 @@
      "county": "Galveston County",
      "model": "TFM",
      "signed": "2026-04-20"
+    },
+    {
+     "agency": "Savoy Police Department",
+     "county": "Grayson County",
+     "model": "TFM",
+     "signed": "2026-12-08"
     },
     {
      "agency": "Schleicher County Sheriff's Office",
@@ -15842,6 +16256,12 @@
      "signed": "2026-01-26"
     },
     {
+     "agency": "Starr County Sheriff's Office",
+     "county": "Starr County",
+     "model": "WSO",
+     "signed": "2026-11-29"
+    },
+    {
      "agency": "Stephens County Sheriff's Office",
      "county": "Stephens County",
      "model": "WSO",
@@ -15906,6 +16326,12 @@
      "county": "Tarrant County",
      "model": "JEM",
      "signed": "2020-06-16"
+    },
+    {
+     "agency": "Tatum Police Department",
+     "county": "Rusk County",
+     "model": "TFM",
+     "signed": "2026-12-04"
     },
     {
      "agency": "Taylor County Sheriff's Office",
@@ -16178,7 +16604,7 @@
      "signed": "2026-08-20"
     },
     {
-     "agency": "Von Ormy Police Departmentn",
+     "agency": "Von Ormy Police Department",
      "county": "Bexar County",
      "model": "TFM",
      "signed": "2026-07-07"
@@ -16220,6 +16646,12 @@
      "signed": "2026-06-23"
     },
     {
+     "agency": "Ward County Sheriff's Office",
+     "county": "Ward",
+     "model": "WSO",
+     "signed": "2026-12-02"
+    },
+    {
      "agency": "Washington County Sheriff's Office",
      "county": "Washington County",
      "model": "WSO",
@@ -16250,6 +16682,12 @@
      "signed": "2026-11-13"
     },
     {
+     "agency": "West Tawakoni Police Department",
+     "county": "Hunt County",
+     "model": "TFM",
+     "signed": "2026-12-02"
+    },
+    {
      "agency": "Wharton County Sheriff’s Office",
      "county": "Wharton County",
      "model": "JEM",
@@ -16260,6 +16698,12 @@
      "county": "Wharton County",
      "model": "WSO",
      "signed": "2025-04-02"
+    },
+    {
+     "agency": "Wharton Police Department",
+     "county": "Wharton County",
+     "model": "TFM",
+     "signed": "2026-11-23"
     },
     {
      "agency": "Wheeler County Sheriff's Office",
@@ -16396,12 +16840,6 @@
     {
      "agency": "Zavala County Sheriff's Office",
      "county": "Zavala Couny",
-     "model": "JEM",
-     "signed": "2026-06-23"
-    },
-    {
-     "agency": "Zavala County Sheriff's Office",
-     "county": "Zavala Couny",
      "model": "TFM",
      "signed": "2026-06-23"
     },
@@ -16409,6 +16847,12 @@
      "agency": "Zavala County Sheriff's Office",
      "county": "Zavala Couny",
      "model": "WSO",
+     "signed": "2026-06-23"
+    },
+    {
+     "agency": "Zavala County Sheriff's Office",
+     "county": "Zavala Couny",
+     "model": "JEM",
      "signed": "2026-06-23"
     },
     {
@@ -16442,7 +16886,7 @@
      "signed": "2026-06-17"
     }
    ],
-   "distinct_agencies": 474
+   "distinct_agencies": 499
   },
   "Utah": {
    "agreements": 20,
@@ -16576,10 +17020,10 @@
    "distinct_agencies": 15
   },
   "Virginia": {
-   "agreements": 21,
+   "agreements": 18,
    "models": {
     "WSO": 2,
-    "TFM": 19
+    "TFM": 16
    },
    "agencies": [
     {
@@ -16607,12 +17051,6 @@
      "signed": "2025-03-07"
     },
     {
-     "agency": "Buckingham County Sheriff's Office",
-     "county": "Buckingham County",
-     "model": "TFM",
-     "signed": "2025-05-16"
-    },
-    {
      "agency": "Campbell County Sheriff's Office",
      "county": "Campbell County",
      "model": "TFM",
@@ -16629,12 +17067,6 @@
      "county": "Frederick County",
      "model": "TFM",
      "signed": "2025-12-08"
-    },
-    {
-     "agency": "Gordonsville Department of Public Safety",
-     "county": "Orange County",
-     "model": "TFM",
-     "signed": "2026-05-17"
     },
     {
      "agency": "Grayson County Sheriff's Office",
@@ -16659,12 +17091,6 @@
      "county": "Loudoun County",
      "model": "WSO",
      "signed": "2025-03-26"
-    },
-    {
-     "agency": "Mecklenburg County Sheriff's Office",
-     "county": "Mecklenburg County",
-     "model": "TFM",
-     "signed": "2025-05-13"
     },
     {
      "agency": "Page County Sheriff's Office",
@@ -16709,7 +17135,7 @@
      "signed": "2025-07-23"
     }
    ],
-   "distinct_agencies": 21
+   "distinct_agencies": 18
   },
   "West Virginia": {
    "agreements": 44,
@@ -17098,7 +17524,7 @@
      "agency": "Walworth County Sheriff's Office",
      "county": "Walworth County",
      "model": "WSO",
-     "signed": "2026-02-17"
+     "signed": "2025-06-11"
     },
     {
      "agency": "Washington County Sheriff's Office",

@@ -9,329 +9,329 @@ overwrite it; this file keeps the change itself.
 [`scripts/refresh.py`](scripts/refresh.py). Canonical human-readable version, with
 full context on each entry: <https://migrantusa.com/updates/>
 
-Showing the 40 most recent of 311 recorded changes. Source data as of 2026-12-20.
+Showing the 40 most recent of 366 recorded changes. Source data as of 2026-12-21.
 
 ---
 
-### 2026-12-20 · DATA
+### 2026-12-22 · CORRECTION
 
-**ITIN banking state pages: FDIC branch counts refreshed; Bank of America now lists 5 branches in Wisconsin**
+**Newborns' Social Security numbers: new check when neither parent is a citizen**
 
-We re-read the FDIC BankFind branch data on December 20, 2026 and updated the Bank of America, Wells Fargo and Chase branch counts that had changed, on 40 of the 52 state ITIN banking pages and their Spanish twins. In Wisconsin, the FDIC data now lists 5 Bank of America branches (Milwaukee, Madison, Oak Creek, Sun Prairie and Greendale, established September 2026), so the Wisconsin page no longer says the bank has no branches there.
+Our page said a parent's immigration status plays no part in a newborn's Social Security number. SSA's September 2026 plan for Executive Order 14418 adds a check when it cannot confirm that a parent is a US citizen: it may write to the parents and ask questions under penalty of perjury. A September 2, 2026 court order blocks enforcement against members of a certified class. The child's citizenship is unchanged. We also rewrote four other Social Security pages, two of which gave steps for a different task.
 
-Primary source: <https://api.fdic.gov/banks/locations>
+Primary source: <https://www.ssa.gov/sites/default/files/2026-09/SSA%20Guidance%20Document%20for%20EO%2014418.pdf>
 
-### 2026-12-18 · PROCEDURES
+### 2026-12-22 · CORRECTION
 
-**USCIS applies Matter of Delcarmen-Lara to advance parole on any basis and to TPS travel**
+**IRS office access data: virtual points are no longer counted as in-person offices**
 
-USCIS Policy Alert PA-2026-21 (December 18, 2026) adds a Policy Manual chapter (8 USCIS-PM O.5) on the unlawful-presence bars. It says the BIA's reasoning in Matter of Delcarmen-Lara applies equally to advance parole documents issued on any basis and to the 3-year bar as well, and that USCIS also applies the decision to TPS-authorized travel. As USCIS applies it, a departure before August 14, 2026 after first obtaining an advance parole document or TPS travel authorization document is not a departure for these bars; a departure on or after August 14, 2026 is. Our Form I-131, DACA and TPS-travel guides now carry the guidance.
+Our state comparison counted 371 in-person IRS offices. That included virtual points, where IRS staff help from another office by computer. The corrected count for the 50 states and DC is 350 staffed offices, 33 of them shown as closed for more than two weeks or with no reopening date on December 22, 2026. All the ratios changed: California now has one office for every 407,627 foreign-born residents, and Texas replaces New Jersey in the top five.
 
-Primary source: <https://www.uscis.gov/sites/default/files/document/policy-manual-updates/20261218-UnlawfulPresence.pdf>
+Primary source: <https://apps.irs.gov/app/office-locator/>
 
-### 2026-12-17 · TPS
+### 2026-12-22 · CORRECTION
 
-**Sudan TPS: DHS publishes a termination notice, effective February 16, 2027**
+**IRS office pages compared with the IRS locator: 34 offices closed for weeks or longer now marked**
 
-On December 17, 2026 DHS published a Federal Register notice terminating Sudan's TPS designation (FR Doc. 2026-25758, 91 FR 83270), effective at 11:59 p.m. local time on February 16, 2027. The notice sets a 60-day transition period during which beneficiaries "continue to be employment authorized" and automatically extends A-12/C-19 EADs with the "Card Expires" dates it lists through February 16, 2027; E-Verify's December 17, 2026 release says no other document is needed. It opens no re-registration period. The USCIS Sudan page (last updated December 17, 2026) replaced the alert, in place since October 19, 2026, that said holders retain protection pending an announcement. Our TPS pages and work-permit table no longer describe Sudan as announcement pending; they show the termination and its effective date. Read December 20, 2026.
+Some of our tables showed normal hours for IRS offices that are closed for weeks or months, and our free tax help pages wrongly said that every IRS office checks ITIN documents. We compared every office with the IRS locator on December 22, 2026. The pages now show closures and their end dates, show where ITIN help is not on the IRS service list, and include six newly listed offices and service points, among them Gary, Indiana. The Visalia, California office closed permanently on November 13, 2026.
 
-Primary source: <https://www.federalregister.gov/documents/2026/12/17/2026-25758/termination-of-the-designation-of-sudan-for-temporary-protected-status>
+Primary source: <https://apps.irs.gov/app/office-locator/>
 
-### 2026-12-16 · PROCEDURES
+### 2026-12-22 · CORRECTION
 
-**Court postpones the 10-day immigration-appeal deadline, waiver rule and default summary dismissal one day before the final rule's effective date**
+**Immigration court pages rechecked: where to go, entrances, missed hearings and address changes; new Winton page**
 
-On December 16, 2026 Judge Randolph D. Moss (D.D.C., Amica Center v. EOIR, No. 1:26-cv-00696) postponed the effective date of the Justice Department final rule's amendments to 8 CFR 1003.1(d)(2)(ii), 1003.38(b) and 1003.106(c) "pending further consideration of the case on the merits and further order of the Court." Those sections carry default summary dismissal, the 10-day deadline to appeal to the Board of Immigration Appeals with the waiver of issues not raised in the Notice of Appeal, and the 10-day deadline in practitioner discipline cases. The rest of the final rule (FR Doc 2026-23320) took effect December 17, 2026. The court's opinion describes the currently applicable regulations as requiring the Notice of Appeal "within 30 calendar days of the underlying decision." Our pages that said the 10-day deadline would return on December 17 now reflect the order.
+We compared the court pages with EOIR's on December 22, 2026. Detained cases from Maine, New Hampshire, Rhode Island and Vermont go to Chelmsford, not Boston, and Montana's page now gives Portland's address, not Seattle's. The Imperial court is not at the detention center. Pages now show entrance and ID instructions, explain the deadlines to reopen a case after a missed hearing, and say that an appeal must be received within 30 days. There is a new page for the Winton ICE Processing Center in North Carolina.
+
+Primary source: <https://www.justice.gov/eoir/immigration-court-administrative-control-list>
+
+### 2026-12-22 · CORRECTION
+
+**ICE detention and border crossing pages rechecked: offices, facilities, old removal orders, walking crossings**
+
+State and field office pages now match ICE's directory, including nine facilities missing from the St. Paul page. They explain which circuits allow a bond hearing, that a person with a final removal order cannot get bond from an immigration judge, and that telling ICE about a new address does not tell the court. Border pages wrongly said nobody could cross on foot at five crossings. They now warn that leaving with a removal order, even an old one, is treated as a deportation. The 3- and 10-year bar page adds the August 14, 2026 travel rule.
+
+Primary source: <https://www.ice.gov/contact/field-offices>
+
+### 2026-12-22 · CORRECTION
+
+**Legal help pages rechecked: who takes cases, who is turned away, ended programs and hotlines**
+
+The state pages now say which groups are closed to new clients, which do not go to immigration court, and what they charge, where the group publishes it. We had listed ICE's own detention line as a source of help; the pages now say whose line it is. Programs the Justice Department stopped in 2025 are shown as ended, and a contract that paid for many children's lawyers expired July 31, 2026. The rules on which immigrants federally funded legal aid can serve are corrected. The list of recognized organizations is the December 13, 2026 edition. Listings we could not reread say so.
+
+Primary source: <https://www.justice.gov/eoir/recognition-accreditation-roster-reports>
+
+### 2026-12-22 · CORRECTION
+
+**Bond hearings: rulings from the 1st, 3rd, 4th and 7th Circuits added; nine circuits now allow a hearing**
+
+Our pages listed five federal appeals courts that allow a bond hearing for people who entered without inspection and were arrested inside the country. They missed four rulings: the 7th Circuit (July 30, 2026), 1st (August 13), 3rd (August 28) and 4th (September 10). The case page now has a table by state. Nine circuits allow a hearing (the 11th's ruling is not final) and two, the 5th and 8th, do not. A hearing is a chance to ask for release, not a release. The Supreme Court has agreed to decide the question.
+
+Primary source: <https://www.ca4.uscourts.gov/opinions/257044.P.pdf>
+
+### 2026-12-22 · CORRECTION
+
+**Know-your-rights guides: 38 points corrected after a second outside review; Charlotte asylum office added to Carolina pages**
+
+California law bars local police and sheriffs from holding a person past release on an ICE request; our page had described it otherwise. A judge's arrest warrant lets officers into the home where the named person lives, not any home. ICE's online locator does cover people held by CBP for more than 48 hours. Bond, hospital, recording and workplace answers now include conditions they left out. Office pages for North and South Carolina now name the Charlotte Asylum Office, in use since October 13, 2026.
+
+Primary source: <https://www.uscis.gov/newsroom/alerts/uscis-opens-asylum-office-in-charlotte>
+
+### 2026-12-22 · CORRECTION
+
+**Tenant rights guide rewritten: state laws are named, with their exceptions**
+
+The guide presented some state rules as if they applied everywhere. It now names the state and the law for lockouts, threats to call ICE, repairs, retaliation and deposits, and says who is not covered, such as some hotel guests. It explains that these laws punish the landlord but do not stop ICE from acting on a report. A new section covers evictions from public housing and vouchers. The page on HUD's postponed rule now says that a letter asking about status can come from a separate check that is still running.
+
+Primary source: <https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.290>
+
+### 2026-12-22 · CORRECTION
+
+**Housing and HUD office pages rechecked: who qualifies, reports to DHS, shelters, renting rules and 2027 rents**
+
+The state pages now say what housing agencies check, when they must report a person to the Department of Homeland Security, and that HUD has compared tenant records with DHS data since January 2026. They now list people with a VAWA self-petition as eligible and explain that trafficking survivors are treated like refugees. A 2001 order keeps short-term shelter open regardless of status when it does not depend on income. Rent levels are HUD's for fiscal year 2027, federal emergency rent aid is shown as ended, and office addresses and closures are updated.
+
+Primary source: <https://www.hud.gov/sites/default/files/PIH/documents/PHA-Letter-on-Citizenship-and-Immigration-Status-Verification.pdf>
+
+### 2026-12-22 · CORRECTION
+
+**State minimum wage pages now show 2027 rates; English class pages now state immigration-status checks**
+
+Each state wage page shows the rate today and the next scheduled rate, with tipped, youth, farm and regional differences. Ohio and Montana had shown wrong figures. The pages now explain what complaints to labor agencies keep confidential, what those agencies do not say about immigration authorities, and what the law does not give a worker without authorization. English class pages said no status is required; public programs in Arizona, Florida, Georgia and Texas have status rules, explained on those pages.
+
+Primary source: <https://www.dol.gov/agencies/whd/minimum-wage/state>
+
+### 2026-12-22 · CORRECTION
+
+**Honduras, El Salvador and Dominican Republic guides: 37 conditions added after an outside review**
+
+The new guides on civil records, divorce, custody and child support left out conditions that change what a person must do. Among them: Honduras corrects a record free when the registry made the error; in the Dominican Republic the limit on leaving the country also applies to people bound by a voluntary support agreement; and recognition of a divorce in El Salvador is filed through a lawyer. Two statements were wrong and are fixed: when evidence is due in a Honduran record correction, and when El Salvador's ten-day ruling applies.
+
+Primary source: <https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/1990-1999/1994/09/88A4E.PDF>
+
+### 2026-12-22 · CORRECTION
+
+**USCIS form guides, TPS and parole pages rechecked: DACA renewal limit, work permit extensions, fees and Family Reunification Parole**
+
+DACA can be renewed up to 1 year after it expires; after that, USCIS treats the filing as a new request, which a court order bars it from granting. The pages now say that refugees and people granted asylum may work without waiting for a card, that a family petition does not stop removal, that TPS re-registration has a $30 biometrics fee, and that Family Reunification Parole ended on December 11, 2026. The guide comparing adjustment of status with consular processing was rewritten from the May 2026 USCIS memo. Fees cite the schedule dated 11/30/26, which changed only EB-5 investor fees.
+
+Primary source: <https://www.uscis.gov/g-1055>
+
+### 2026-12-22 · CORRECTION
+
+**Know-your-rights, immigration medical exam and asylum office pages rechecked: detainers, papers to carry, translations and a 14th office**
+
+An ICE detainer is only a request under federal law, but some states, such as Florida, require jails to comply; one page had left that out. The home-visit page now says that many noncitizens must carry their registration papers. The medical exam pages now say that vaccine records in another language need a translation, and who does not need the exam. USCIS opened an asylum office in Charlotte, so the count is 14. We removed claims that phone and internet companies accept an ITIN, because we found no source.
+
+Primary source: <https://www.uscis.gov/policy-manual/volume-8-part-b-chapter-3>
+
+### 2026-12-22 · CORRECTION
+
+**Public charge: SNAP and Medicaid pages now say that applications and approvals can be weighed too**
+
+Our pages said benefits received on or after September 18, 2026 can be weighed in a green card case that includes the public charge test. The USCIS Policy Manual says officers also consider the applicant's own application for a means-tested benefit, or an approval to receive it, from that date on, unless there is evidence that the person withdrew or left the program. The pages now say so.
+
+Primary source: <https://www.uscis.gov/policy-manual/volume-8-part-g-chapter-7>
+
+### 2026-12-22 · CORRECTION
+
+**Health center, child care and hospital care pages rechecked: who sees your records, status rules and 2027 changes**
+
+Pages now say what a clinic, child care office or hospital asks, who can see the records, and that the federal limits on immigration arrests at those places ended in January 2025. They explain that emergency rooms must screen and stabilize patients but the care is not free, add North Carolina's reporting law, correct Illinois and New York hospital rules, and mark the Head Start status rule as proposed only. The Medicare, pregnancy, energy bill, refugee aid and public charge guides were rechecked too.
+
+Primary source: <https://www.cms.gov/medicare/regulations-guidance/legislation/emergency-medical-treatment-labor-act>
+
+### 2026-12-22 · CONSULATES
+
+**New guide: child support between the US and El Salvador, under the treaty in force since February 7, 2026**
+
+The 2007 Hague Child Support Convention has applied between the United States and El Salvador since February 7, 2026. The guide names the office that takes the application in each country, how Salvadoran law sets support, and what can happen when it is not paid. The child support guides for Cuba, Honduras, Nicaragua, the Dominican Republic and Venezuela now also explain the consequences in the US, including passport denial above $2,500 in arrears.
+
+Primary source: <https://www.hcch.net/en/instruments/conventions/status-table/?cid=131>
+
+### 2026-12-22 · CORRECTION
+
+**Medicaid and CHIP pages rechecked: states with immigration reporting rules, data sharing with ICE, and who qualifies**
+
+Seven states have rules that send some names to immigration authorities or make staff report violations: Arizona, Indiana, Louisiana, North Carolina, Oklahoma, Tennessee and, from January 1, 2027, Wyoming. The pages now say so before the application steps. They also explain the May 26, 2026 court order that limits data sharing in 22 states, and correct the five-year wait for children with green cards in Missouri, North Dakota, Oklahoma and Wyoming.
+
+Primary source: <https://www.azleg.gov/ars/1/00501.htm>
+
+### 2026-12-22 · CORRECTION
+
+**SNAP (food stamps) pages rechecked: green card holders, sponsors' income, data sharing and state income limits**
+
+Green card holders who were refugees, asylees or trafficking victims have no five-year wait, which our pages had left out. If a sponsor signed Form I-864, the state counts part of the sponsor's income, with exceptions. The pages now list which state agencies gave applicant data to USDA, explain when a state reports a person to immigration, and show each state's own income limit.
+
+Primary source: <https://www.ecfr.gov/current/title-7/section-273.4>
+
+### 2026-12-22 · CORRECTION
+
+**Appeal deadline, travel risks and paths to status rechecked: a BIA appeal must be received within 30 days**
+
+The Board of Immigration Appeals must receive an appeal, with the fee or a fee waiver request, within 30 calendar days of the judge's decision; a court postponed the 10-day rule on December 16, 2026. Travel pages now state the 3- and 10-year bars first and say a refugee travel document does not avoid them. We also corrected a page that said a pending VAWA petition gives a work permit.
 
 Primary source: <https://storage.courtlistener.com/recap/gov.uscourts.dcd.289845/gov.uscourts.dcd.289845.68.0.pdf>
 
-### 2026-12-14 · TPS
+### 2026-12-22 · CORRECTION
 
-**Lebanon TPS: DHS publishes a termination notice, effective February 12, 2027**
+**Consulate pages for Peru, the Dominican Republic, Nicaragua and Venezuela rechecked: addresses, closed offices and passport routes**
 
-On December 14, 2026 DHS published a Federal Register notice terminating Lebanon's TPS designation (FR Doc. 2026-25329, 91 FR 82262), effective at 11:59 p.m. local time on February 12, 2027. The notice sets a 60-day transition period during which beneficiaries "continue to be employment authorized" and automatically extends A-12/C-19 EADs with a "Card Expires" date of May 27, 2026, or November 27, 2026 through February 12, 2027; E-Verify's December 14, 2026 release says no other document is needed. It opens no re-registration period. The USCIS Lebanon page (last updated December 14, 2026) replaced the December 1, 2026 alert that said holders retain protection pending an announcement; its EAD list names only the May 27, 2026 card date. Our TPS pages and work-permit table no longer describe Lebanon as announcement pending; they show the termination and its effective date. Read December 20, 2026.
+The Dominican consulate in Boston is at 891 Centre Street, Jamaica Plain. Our pages showed closed Nicaraguan offices as open: Los Angeles, Houston and New Orleans closed in January 2024, and San Francisco does not serve the public. We found no Venezuelan consulate open to the public in the United States. State pages no longer count those offices, and Washington State now lists Peru's consulate in Seattle.
 
-Primary source: <https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status>
+Primary source: <https://www.vozdeamerica.com/a/cierre-de-varios-consulados-de-nicaragua-en-eeuu-mexico-y-guatemala-impacta-a-la-diaspora-del-pais-centroamericano/7485761.html>
 
-### 2026-12-11 · TPS
+### 2026-12-22 · CORRECTION
 
-**Venezuela TPS: Ninth Circuit again upholds the order against the termination; Justice Kagan stays that order**
+**Honduran, Ecuadorian, Argentine and Colombian consulate pages rechecked: appointments, hours, payment and open offices**
 
-On December 8, 2026 the Ninth Circuit, on remand from the Supreme Court, again affirmed Judge Edward M. Chen's September 5, 2025 order setting aside the termination of Venezuela's 2023 TPS designation (National TPS Alliance v. Mullin, Nos. 25-5724 and 26-187). The government applied to the Supreme Court on December 10 (No. 26A841), and on December 11, 2026 Justice Kagan ordered Judge Chen's order "stayed pending further order of the undersigned or of the Court." The plaintiffs filed their response on December 18. Venezuela's 2023 designation remains terminated and USCIS's Venezuela TPS page remains archived (checked December 20, 2026).
+Ecuador's New York office takes walk-ins for some services, while Newark and New Haven require an appointment. New Haven accepts only cash or a money order for the exact amount. Argentina has 7 offices that serve the public. We could not open the Colombian consulates' websites in December, so those pages now say their hours and fees were last read in October 2026 or earlier.
 
-Primary source: <https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a841.html>
+Primary source: <https://www.cancilleria.gob.ec/connecticut/2021/02/25/tramites-y-requisitos-2/>
 
-### 2026-12-11 · COURTS
+### 2026-12-22 · CORRECTION
 
-**HUD mixed-status housing rule: federal court postpones its December 14, 2026 effective date**
+**Mexican consulate pages rechecked: Denver and Raleigh addresses, the CIAM phone line, hours, emergency numbers and the office count**
 
-On December 11, 2026, the US District Court for the District of Massachusetts granted the tenants' motion in Massachusetts Union of Public Housing Tenants v. Turner (No. 1:26-cv-15176) and postponed the effective date of HUD's final rule Verification of Eligible Status (FR Doc. 2026-23003, 91 FR 72978) under 5 U.S.C. 705, pending a summary judgment decision by that court. The rule, which would require evidence of citizenship or eligible immigration status from every household member and make prorated assistance for mixed-status families temporary, had been set to take effect December 14, 2026; as of December 20, 2026 it is not in effect, and we found no notice of appeal on the docket. On December 16, 2026, the same court denied a separate motion by San Francisco and other cities, counties and housing authorities without prejudice, because the rule had already been stayed.
+The Denver consulate is now at 1873 S Bellaire Street and Raleigh at 431 Raleigh View Road. We had the wrong number for CIAM, the ministry's help center: it is 520-623-7874. Mexico has 53 consular offices in the United States, counting the Washington section. Where official sources disagree, as in Yuma and Boston, the page says so and gives the phone number to call first.
 
-Primary source: <https://storage.courtlistener.com/recap/gov.uscourts.mad.309447/gov.uscourts.mad.309447.80.0.pdf>
+Primary source: <https://portales.sre.gob.mx/directorio/index.php/consulados-de-mexico-en-el-exterior>
 
-### 2026-12-11 · COURTS
+### 2026-12-22 · CORRECTION
 
-**Family Reunification Parole: DHS replaces the court-blocked 2025 termination notice with a new one**
+**Driver's license pages, Montana to Wyoming, rechecked: voter registration, citizenship checks, fees and who qualifies**
 
-FR Doc 2026-25224, published December 11, 2026, replaces and supersedes the December 15, 2025 notice (90 FR 58032), whose parole and work-permit terminations a federal court in Massachusetts enjoined on January 24, 2026. The new notice ends the FRP programs for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans and Salvadorans and their immediate family members as of December 11, 2026. USCIS will send new individual notices to parolees whose initial parole period has not expired; parole ends 60 days from each notice's date, except for parolees whose properly filed Form I-485 was received by USCIS on or before December 11, 2026 and still pending on that date. DHS says it will revoke parole-based work permits under 8 CFR 274a.14(b). We updated our FRP and CHNV case pages on December 20, 2026.
+The pages now say when a license application also registers a person to vote, how to decline, and which states compare license records with voter lists. Texas compares them every month, and a registered voter flagged as a non-citizen has 30 days to prove citizenship. We also removed a parole document wrongly listed as proof of legal presence in Wisconsin, corrected fees, and rechecked state ID, car registration and insurance pages.
 
-Primary source: <https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans>
+Primary source: <https://statutes.capitol.texas.gov/Docs/EL/htm/EL.16.htm>
 
-### 2026-12-09 · LITIGATION
+### 2026-12-22 · CORRECTION
 
-**Third-country removals: Supreme Court hears argument in DHS v. D.V.D. (No. 26-426); decision pending**
+**State business pages rechecked: LLC fees and deadlines, work authorization, and New York's December 31, 2026 filing for foreign-formed LLCs**
 
-The Supreme Court heard argument on December 9, 2026 in DHS v. D.V.D., No. 26-426, the case on DHS's third-country removal guidance. No decision appeared on the docket as of December 20, 2026. The Court's September 29, 2026 stay of the district court's judgment stays in place until the Court sends down its judgment, so DHS can keep carrying out third-country removals under its guidance in the meantime.
+Foreign-formed LLCs authorized in New York before 2026 must file an ownership statement or an attestation of exemption by December 31, 2026. We also corrected pages that said a person can work in their own LLC with an ITIN: an ITIN does not authorize work. Fees we could not confirm at an official source were removed.
 
-Primary source: <https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-426.html>
+Primary source: <https://dos.ny.gov/beneficial-ownership-disclosure-frequently-asked-questions>
 
-### 2026-12-08 · COURTS
+### 2026-12-22 · CORRECTION
 
-**Texas DACA case: states ask Judge Hanen for a final judgment; responses due January 8, 2027**
+**SBA office pages rechecked in every state: who can get a loan, disaster-loan rules, and office addresses**
 
-On December 8, 2026 Texas and eight other plaintiff states filed a Motion for Final Judgment or Trial in Texas v. United States (S.D. Tex. 1:18-cv-00068, ECF 829), asking the court to enter a final judgment that includes injunctive, vacatur and declaratory relief. On December 14, 2026 Judge Hanen extended the intervening DACA recipients' deadline to respond to January 8, 2027 (ECF 833). No implementing order or final judgment has issued as of December 20, 2026, and USCIS's DACA litigation page still says renewals are accepted and processed.
+SBA loans require owners who are US citizens or nationals. For disaster loans, SBA's 2018 manual lists some immigrants, such as green card holders, but a March 2026 SBA release does not, so the pages now show both. We corrected our earlier statement that people with DACA can get disaster loans, and updated office addresses, phones and fiscal year 2027 fees.
 
-Primary source: <https://storage.courtlistener.com/recap/gov.uscourts.txsd.1501682/gov.uscourts.txsd.1501682.833.0.pdf>
+Primary source: <https://www.sba.gov/document/sop-50-10-lender-development-company-loan-programs>
 
-### 2026-12-07 · CONSULATES
+### 2026-12-22 · CORRECTION
 
-**New Cuba guides: Cubans abroad as small-business partners, self-employment from abroad, private elder-care residences**
+**Driver's license pages, Alabama to Missouri, rechecked: voter registration, noncitizen lists, fees and who qualifies**
 
-Three new guides read from Cuba's Gaceta Oficial on December 7, 2026. Decree-Law 133/2026 (Gaceta No. 71 Ordinaria, September 2, 2026) lets Cubans who live abroad be partners in private small and medium businesses (mipymes), which the 2024 text limited to effective residents, and lets them work on their own account when the activity does not require their presence in Cuba; cooperatives still require residence in Cuba. A third guide covers private day and live-in care residences for older adults under Acuerdo 10249 (Gaceta No. 23 Ordinaria, February 26, 2026) and MINSAP Resolution 247/2025.
+The pages now explain, state by state, when a license application also registers a person to vote and how to decline, and which records go to election officials. Florida sends weekly data on people who showed proof of non-US citizenship, and says some states' non-REAL ID licenses may be invalid there. Illinois stopped issuing its visitor license (TVDL) on July 1, 2024. We also corrected fees in several states.
 
-Primary source: <https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o71_0.pdf>
+Primary source: <https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0098/Sections/0098.093.html>
 
-### 2026-12-07 · CORRECTION
+### 2026-12-22 · CORRECTION
 
-**Housing state pages: unsourced income-limit range removed; tenant-rights claims sourced or cut; fee-form edition labels updated**
+**Homestead property tax pages rechecked in every state: legal-status questions, what is signed under oath, 2027 amounts and deadlines**
 
-On 52 state housing pages (and their Spanish twins) we removed the claim that public housing and Housing Choice Vouchers are "typically under 30-50% of Area Median Income"; the pages now say both programs have federal income limits measured against HUD's area median income in different categories, and link to the hub section sourced to 24 CFR 5.603, 960.201, 960.202 and 982.201. The tenant-rights page no longer says "most states" for self-help eviction, retaliation or deposits; those lines now cite Washington's RCW 59.18.290 and 59.18.300 as a labelled example and 42 U.S.C. 3604 and 3617. Fee labels on the TPS travel and permission-to-return pages, and in our H.R. 1 fee data, now cite Form G-1055 edition 11/30/26, read December 7, 2026; the amounts did not change.
+The pages now say what each form asks about citizenship or immigration status, and Florida's page covers the court rulings on who qualifies. We also corrected amounts or deadlines in Florida, Montana, New Jersey, Maryland, Indiana, Arizona, Utah and Colorado.
 
-Primary source: <https://www.ecfr.gov/current/title-24/subtitle-A/part-5/subpart-F/section-5.603>
+Primary source: <https://floridarevenue.com/property/Documents/dr501.pdf>
 
-### 2026-12-07 · CORRECTION
+### 2026-12-22 · CONSULATES
 
-**Cuba consulate pages: payment rules credited to the official page that states them; Resolución 37/2026 note corrected**
+**Guatemala's San Bernardino consulate is closed; new offices in Glen Allen, Virginia and Escondido, California**
 
-The Cuban Consular Office in Washington has two service pages that disagree on payment. Its servicios-consulares page says personal procedures are paid only with USPS Postal Money Orders; older service sections on its servicios-consulares1 page still say cash, certified (bank) payment or bank transfer. Seven page pairs now say which page says what, checked December 7, 2026, instead of merging the two. Thirteen pairs no longer call Resolución 38/2023 the schedule that Resolución 37/2026 replaced: Resolución 37/2026 repealed Resolución 116 of October 15, 2025. The conditions of the Resolución 38/2023 death-services exemption were restored on the death-registration and consular-fees pages.
+Our San Bernardino page still showed the office as open; the consulate announced it would serve the public only until September 25, 2026. We also updated the Houston address, noted that Guatemala's consular ID card (TICG) was suspended in January 2026, and rechecked Salvadoran offices and fees against the ministry's directory.
 
-Primary source: <https://misiones.cubaminrex.cu/es/eeuu/servicios-consulares>
+Primary source: <https://nuestrodiario.com/chapines-usa/20260925/67319025/anuncian-el-cierre-del-consulado-de-guatemala-en-san-bernardino>
 
-### 2026-12-07 · CORRECTION
+### 2026-12-22 · CORRECTION
 
-**Consulate office pages no longer show a generic services list**
+**Workplace discrimination pages rechecked in every state: Georgia and North Carolina filing deadlines, and what the EEOC may share**
 
-On 184 consulate office pages we removed a list of services that was the same for every office of a country and had not been checked against each office. Facts each office publishes on its own site stay on the page. Where we could open the office's official website on December 7, 2026, the page now links to it. Spanish pages also now say a consulate's jurisdiction is the counties or states it covers, and 369 Spanish pages now say "SSN" where they said "SSN migratorio", as the IRS page on ITINs says.
+Our Georgia page said 300 days to file a charge; federal courts there apply 180. North Carolina, Minnesota and Tennessee now carry safer dates too. The pages also say that the employer is told about the charge within 10 days, and that EEOC notices allow some disclosure to other federal agencies. Two offices, New Orleans and Mobile, are temporarily closed to visitors.
 
-Primary source: <https://www.irs.gov/tin/itin/individual-taxpayer-identification-number-itin>
+Primary source: <https://www.govinfo.gov/content/pkg/USCOURTS-ca11-25-14203/pdf/USCOURTS-ca11-25-14203-0.pdf>
 
-### 2026-12-07 · CONSULATES
+### 2026-12-22 · CORRECTION
 
-**New Nicaragua guides: entering and leaving Nicaragua, foreign-spouse residence, Law 535 return exemptions, Law 694 repeal, repatriation of remains**
+**Scholarship and in-state tuition pages for Dreamers rechecked in every state, with the full FAFSA privacy notice**
 
-Five new guides for Nicaraguans in the US, read from Nicaragua's National Assembly legislation database on December 7, 2026: entry and exit documents under Law 761 as amended by Law 1228; residence for a foreign spouse; the household-goods and vehicle exemptions of Law 535 for returning nationals; the repeal of Law 694 (pensioners and rentiers) by Article 38 of Law 1210 (La Gaceta No. 141, August 2, 2024), though the database still labels Law 694's text as the latest published version; and the consular legalization of documents to transport remains (Decree 128-2000, Articles 123-126).
+We rechecked tuition laws, state aid and scholarship rules. The pages now say that the FAFSA privacy notice allows sharing with enforcement agencies when a form indicates a violation or potential violation of law, and that the form also collects data from parents or a spouse. We also corrected Nevada deadlines, Florida's two-step proof of status and the scholarships that require a four-year school.
 
-Primary source: <http://legislacion.asamblea.gob.ni/Normaweb.nsf/b92aaea87dac762406257265005d21f7/6f02417066bc2c9a06258b6d00684b12?OpenDocument>
+Primary source: <https://studentaid.gov/notices/privacy>
 
-### 2026-12-07 · CONSULATES
+### 2026-12-22 · TAXES
 
-**New Venezuela guides: migratory movements record, lost or stolen passport, cédula renewal, civil-status update, IVSS pension abroad**
+**State income tax pages rechecked: new top rates, credits that require an SSN, and child credits that accept an ITIN**
 
-Five new guides for Venezuelans in the US, from SAIME's rebuilt website and the IVSS pages read December 7, 2026. The passport-renewal and travel-document pages were also updated: SAIME's passport page now lists its youngest age band as "0 meses a 2 años y 11 meses" (our pages and fee data said 3 months), the embassy in France now accepts debit cards and calls prepaid cards "not recommended", and the emergency travel document is processed in five days according to that embassy's page. Quotes from a SAIME page that now returns 404 were replaced on the renunciation and single-status pages.
+We rechecked rates, filing rules and credits against state revenue agencies and statutes. Changes include Maine's 2% surcharge on taxable income over $1 million (lower for married people filing separately), Kansas credits that require a Social Security number, and North Carolina's 3.49% rate from 2027. Each state now shows the date we checked it.
 
-Primary source: <https://www.saime.gob.ve/pasaporte/>
+Primary source: <https://legislature.maine.gov/statutes/36/title36sec5111.html>
 
-### 2026-12-07 · CONSULATES
+### 2026-12-22 · CORRECTION
 
-**New Cuba guides from the Gaceta Oficial: 2026 Housing Law, customs law for travelers, online purchases paid from abroad**
+**Guides by immigration status, unemployment, visa lottery and scam pages rechecked**
 
-Three new guides read Cuban law as published in the Gaceta Oficial: the 2026 Housing Law (Ley 187/2026) and the Decree-Law 130/2026 changes to the Civil Code, as they touch Cubans living abroad; Decree-Law 108 on customs and Decree 134's procedures for travelers; and Acuerdo 10216 on online purchases in Cuba paid from abroad. Official PDFs were read through archived copies because the Gaceta site refused automated requests on December 7, 2026; each page says so.
+We rechecked these pages against federal law and agency guidance. Corrections include: Medicare is now limited to certain statuses, with a January 4, 2027 date for some people already enrolled; FHA home loans no longer accept refugees or asylees who are not yet permanent residents; and the official Diversity Visa entry fee is $1, not free.
 
-Primary source: <https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-o86.pdf>
+Primary source: <https://www.law.cornell.edu/uscode/text/42/1395mmm>
 
-### 2026-12-07 · CORRECTION
+### 2026-12-22 · CONSULATES
 
-**Cuba customs page: the consolidated customs tariff law was published October 5, 2026, not pending**
+**Cuba consular pages rechecked: extended hours, agency list, current fees and where appeals are filed**
 
-Our Cuba customs allowances page said the updated, consolidated text of Decree-Law 22 (Cuba's customs tariff for non-commercial imports) ordered by Decree-Law 132 was still pending. It was published in the Gaceta Oficial Special Edition No. 21 of October 5, 2026, whose note says it fulfils Decree-Law 132's First Final Provision. Earlier checks read only ordinary and extraordinary issues and missed the special edition. The page now cites it.
+We compared our most-read Cuba pages with the consulate's current pages, its August 2026 agency list and the official gazette. The consular office in Washington, DC now has extended hours on Mondays, Wednesdays and Fridays. We corrected where a recurso de Alzada is filed: with the same authority that decided the first appeal, which sends it to its superior.
 
-Primary source: <https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-es21.pdf>
+Primary source: <https://misiones.cubaminrex.cu/es/ee.uu/servicios-consulares>
 
-### 2026-12-07 · PROCEDURES
+### 2026-12-22 · ENFORCEMENT
 
-**New Cuba guides: gift parcels, luggage and cash, Social Security in Cuba, and OFAC unblocked status**
+**Most-read ICE detention pages rechecked: money, mail, calls, visits and legal help**
 
-Four new guides explain the US government rules a Cuban in the US runs into, from the regulations read on eCFR and the agencies' own pages on December 7, 2026: gift parcels to Cuba under 15 CFR 740.12 (one parcel per month per eligible recipient and an $800 retail-value cap per parcel, neither limit applying to donated food); what travelers may carry in luggage and the FinCEN 105 report for more than $10,000; how Treasury's restricted-country rule affects Social Security payments to people living in Cuba; and OFAC's unblocked-national status for Cuban nationals in the US (31 CFR 515.505).
+We compared our most-read ICE facility pages with ICE's own pages, detention standards and provider sites. Before sending money, check which ID number the facility asks for: not every facility uses the A-number. The Folkston pages now say to call before mailing money, because ICE's page also says mailed money is returned. The legal group Amica takes no new referrals until January 4, 2027.
 
-Primary source: <https://www.ecfr.gov/current/title-15/section-740.12>
+Primary source: <https://www.ice.gov/detention-facilities>
 
-### 2026-12-07 · CORRECTION
+### 2026-12-22 · CORRECTION
 
-**USCIS field-office pages: bring every biometrics appointment notice if you received more than one**
+**State ID and driver's license pages for 25 states rechecked: voter registration, data sharing and card markings added**
 
-On 72 more USCIS field-office pages, the biometrics answer said to bring "the appointment notice" and left out USCIS's condition. It now says to bring all of them if you received more than one, as USCIS's Application Support Centers page says ("or notices if you have more than one"), read December 7, 2026.
+We compared our pages with state laws, DMV pages and forms. They now say where an application also works as a voter registration application unless the person declines, such as in Vermont, Georgia, Maryland, Massachusetts and West Virginia. Only U.S. citizens can register to vote. The Utah page now says state law requires notice to ICE of criminal records or warrants found through driving privilege card fingerprints.
 
-Primary source: <https://www.uscis.gov/about-us/find-a-uscis-office/application-support-centers>
+Primary source: <https://le.utah.gov/xcode/Title53/Chapter3/53-3-S205.5.html>
 
-### 2026-12-07 · CORRECTION
+### 2026-12-22 · PROCEDURES
 
-**Banking hub: ID-verification text now follows the federal rule's own words**
+**Birth, marriage, divorce and death records: every state office page rechecked**
 
-The banking hub's explanation of what a bank must collect to open an account was rewritten from 31 CFR 1020.220 and 1010.100 (read on eCFR December 7, 2026), including the rule's exceptions for a non-U.S. person and for an applicant whose taxpayer ID is pending. A general list of what "most institutions ask for", an opening-deposit range and several FAQ sentences had no source and were removed.
+We reread the state vital records pages and order forms on December 21, 2026 and rewrote our pages for all 50 states, Washington, DC and Puerto Rico. They now show the current fees, who may order, which ID each office accepts, including foreign passports and consular IDs where the state lists them, and mail and in-person routes. The birth certificate cost changed in 14 states in our table.
 
-Primary source: <https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1020/subpart-B/section-1020.220>
+Primary source: <https://www.cdc.gov/nchs/w2w/index.htm>
 
-### 2026-12-07 · BENEFITS
+### 2026-12-22 · CONSULATES
 
-**HUD mixed-status rule lawsuits: hearing held December 7, request to block the rule taken under advisement**
+**Consulate directory corrected: Nicaragua, Venezuela, Peru and the Dominican Republic**
 
-The lawsuit section on the housing-by-state and tenant-rights pages now reads as of December 7, 2026. In the Massachusetts federal court, Judge Brian E. Murphy heard argument on December 7 on the tenants' motion for a temporary restraining order and preliminary injunction; the clerk's notes record "Motion for TRO taken under advisement." The government filed its opposition December 4 and the plaintiffs replied December 6. In the Los Angeles case, the preliminary-injunction hearing is set for December 14, 2026 at 10:00 a.m., the day the rule takes effect. We found no order blocking the rule; its December 14 effective date stands unless a court orders otherwise.
+We rechecked consulates of five countries on December 21, 2026. The US State Department's list (archived copy of April 30, 2026) names three Nicaraguan offices, not the seven we counted. We found no announcement that any Venezuelan consulate in the US is open for services. Peru has an office in Seattle that our directory was missing.
 
-Primary source: <https://www.courtlistener.com/docket/75144548/x/>
+Primary source: <https://www.gob.pe/consulado-del-peru-en-seattle>
 
-### 2026-12-07 · CONSULATES
+### 2026-12-22 · CONSULATES
 
-**New Cuba guides: seven certificates requested from the US through the consulate**
+**New guides: civil records, divorce, custody and inheritance for Honduras, El Salvador, Nicaragua and the Dominican Republic**
 
-Seven new guides explain how a Cuban living in the US requests, through the Cuban Consular Office in Washington, academic transcripts and degree certificates, a single-status certificate, marriage, divorce and death certificates, last-will and heirs certificates, and the certificate of legal capacity to marry. Each lists the request form the consular page links to and the fees in Resolución 37/2026 (Gaceta Oficial No. 80), as read on December 7, 2026.
+Fifteen new guides explain, from each country's own laws, how people in the US can handle family and civil-record matters back home, such as correcting a birth record, having a US divorce recognized, or claiming an inheritance.
 
-Primary source: <https://misiones.cubaminrex.cu/es/eeuu/servicios-consulares>
+Primary source: <https://www.tsc.gob.hn/web/leyes/LEY-RNP-CON-REFORMAS.pdf>
 
-### 2026-12-07 · PROCEDURES
+### 2026-12-21 · CORRECTION
 
-**USCIS field-office pages: biometrics centers, transit and parking re-read for the 20 most-visited offices**
+**Tax pages by country and Social Security agreement pages rechecked against treaties and IRS publications**
 
-On 20 USCIS field-office pages (including Raleigh-Durham, Sacramento, Boston, Houston, Columbus and Louisville), the list of Application Support Centers that take biometrics for the office's ZIP codes was re-checked or added from USCIS's own center pages read December 7, 2026: address, weekday hours and military walk-in hours, plus transit, parking and accessibility notes with the source link. The biometrics answer now says to bring every appointment notice if you received more than one, as USCIS says. USCIS no longer publishes a separate page for each field office on uscis.gov; the old addresses redirect to its general field-office page.
+Pages on taxes for people from 13 countries, and on Social Security agreements, were compared with the treaty texts, IRS publications and SSA pages. Of the Latin American countries we cover, only Chile, Mexico and Venezuela have an income tax treaty with the United States in force.
 
-Primary source: <https://www.uscis.gov/about-us/find-a-uscis-office/application-support-centers>
-
-### 2026-12-07 · ENFORCEMENT
-
-**ICE facility pages: newest federal inspection findings added for 8 facilities**
-
-Eight facility pages now carry the newest report of ICE's Office of Detention Oversight (ODO), read December 7, 2026. North Lake Processing Center (Baldwin, Michigan) previously said no report was posted; ODO's September 22-24, 2026 inspection cited 1 deficiency and rated it Superior. Polk County Jail (Iowa) was rated Superior in its September-October 2026 inspection; the report's comparison table rates its previous rated inspection as Failure. California City Detention Facility's August 25-27, 2026 report: 18 deficiencies in 10 standards, rated Acceptable/Adequate. Madison County Jail (Mississippi), Lincoln County (Nebraska), Elizabeth (New Jersey), Ward County (North Dakota) and the Folkston Annex (Georgia) were updated from their reports too.
-
-Primary source: <https://www.ice.gov/doclib/foia/odo-compliance-inspections/NorthLakeCorrFac_BaldwinMI_Sep22-24_2026.pdf>
-
-### 2026-12-04 · TPS
-
-**Lebanon TPS: USCIS now says holders retain protection pending an announcement**
-
-Re-read December 4, 2026: the USCIS Lebanon TPS page (last updated December 1, 2026) now says an announcement on Lebanon's TPS "will be made at the appropriate time" and that until then Lebanese individuals under TPS "retain protection including work authorization"; on November 28, 2026 it carried no such alert. E-Verify's Lebanon release dated December 1, 2026 carries the same alert, but its body still names Nov. 27, 2026 as the automatically extended EAD date and tells employers to reverify on Form I-9 before Nov. 28, 2026. No Federal Register notice for Lebanon has been published since the May 29, 2026 extension. Our TPS pages and work-permit table now show Lebanon as announcement pending, like El Salvador, Sudan and Ukraine, and state no new end date.
-
-Primary source: <https://www.uscis.gov/humanitarian/temporary-protected-status/temporary-protected-status-designated-country-lebanon>
-
-### 2026-12-03 · EDUCATION
-
-**DOJ appeals Virginia's in-state tuition win to the Fourth Circuit**
-
-DOJ filed a notice of appeal on December 3, 2026 from the October 5, 2026 judgment that dismissed its suit against Virginia's in-state tuition law (E.D. Va. 3:25-cv-01067, ECF 124); the Fourth Circuit docketed it as No. 26-2771. Separately, the University of Delaware moved to dismiss DOJ's suit on December 4, 2026 (D. Del. 1:26-cv-01266).
-
-Primary source: <https://www.courtlistener.com/docket/72085714/united-states-v-commonwealth-of-virginia/>
-
-### 2026-12-01 (month precision) · BENEFITS
-
-**Medicare status limit: CMS December 2026 notice and SSA phone line, evidence and appeal steps added**
-
-CMS posted on Medicare.gov a sample of its notice to people whose Medicare depends on confirming immigration status (CMS Product No. 12238, marked PINK, dated December 2026). It says: "If you don't confirm your eligibility status, your Medicare coverage will end February 1, 2027," and tells readers to check their mail for a letter from Social Security. SSA's page on the change lists 1-844-507-7131 (TTY 1-800-325-0778), upload through a my Social Security account or a local office for evidence, coverage that "will generally remain in effect through January 31, 2027," and a written appeal "within 60 days of receiving your decision letter" (online Non-Medical Appeal form or SSA-561-U2). Our Medicare guide now quotes both, as checked December 20, 2026.
-
-Primary source: <https://www.medicare.gov/publications/12238-cms-disenrollment-warning-notice.pdf>
-
-### 2026-11-30 · COURTS
-
-**D.C. Circuit denies rehearing en banc in the nationwide expedited-removal case; mandate issued December 7**
-
-On November 30, 2026 the full D.C. Circuit denied Make the Road New York's petition for rehearing en banc in No. 25-5320, and it issued its mandate on December 7, 2026. The June 23, 2026 panel decision stands and the January 2025 nationwide expedited-removal expansion remains in effect. Judge Pan, joined by three judges, concurred in the denial, writing that the panel's preliminary ruling has been overtaken by events and that the district court remains free to apply the proper legal standard to the changed facts. The merits case continues in the district court (D.D.C. 1:25-cv-00190).
-
-Primary source: <https://storage.courtlistener.com/recap/gov.uscourts.cadc.42359/gov.uscourts.cadc.42359.1208913004.0.pdf>
-
-### 2026-11-28 · CORRECTION
-
-**Correction: the Special Immigrant Juvenile page said the petition was free; an H.R.1 fee of $250 applies**
-
-The Special Immigrant Juvenile page described the petition as free. Public Law 119-21 (H.R.1) added a separate "I-360 Special Immigrant Juvenile (SIJ) Fee," listed at $250 for fiscal year 2027 in the Federal Register's fee table (document 2026-20187). The page now shows that fee from our fee dataset. An unsourced line about an annual cap was removed.
-
-Primary source: <https://www.federalregister.gov/documents/2026/10/01/2026-20187/fiscal-year-2027-inflation-adjustment-to-hr-1-immigration-fees>
-
-### 2026-11-28 · PROCEDURES
-
-**Form I-131: from December 21, 2026 USCIS accepts only the 04/22/26 edition**
-
-The I-131 page now quotes USCIS's edition notice: "Starting Dec. 21, 2026, we will accept only the 04/22/26 edition. Until that date, we will continue to accept the 01/20/25 edition."
-
-Primary source: <https://www.uscis.gov/i-131>
-
-### 2026-11-28 · DATA
-
-**Visa interview wait times updated to the State Department's November 24, 2026 edition**
-
-The wait-time table for the 22 Latin American posts we track now matches the State Department page marked "Last updated: 24-NOV-2026" (16 values changed from the October 21 edition).
-
-Primary source: <https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html>
-
-### 2026-11-28 · DATA
-
-**Visa Bulletin for December 2026 loaded: 12 cut-off dates advanced, none moved back**
-
-The visa bulletin tables and the movement dataset now carry the State Department's December 2026 bulletin. Compared with November, 12 cut-off dates advanced, 91 held and none retrogressed; 47 cells are current.
-
-Primary source: <https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html>
-
-### 2026-11-27 · TPS
-
-**Lebanon TPS: the listed date, November 27, 2026, passed with no notice published**
-
-Lebanon's listed TPS date, November 27, 2026, has passed. As read on November 28, 2026, no Federal Register notice for Lebanon has been published since the six-month automatic extension of May 29, 2026, and the USCIS Lebanon page (last updated May 29, 2026) still lists "TPS Designated Through: Nov. 27, 2026". Unlike the El Salvador, Sudan and Ukraine pages, it carried no alert about a coming announcement that day. Our TPS pages and work-permit table now show Lebanon as "listed date passed" and state no new end date.
-
-Primary source: <https://www.uscis.gov/humanitarian/temporary-protected-status/temporary-protected-status-designated-country-lebanon>
-
-### 2026-11-23 · RULE-CHANGE
-
-**Employee or independent contractor: Labor Department final rule published, in effect January 22, 2027**
-
-The Department of Labor published its final rule on employee or independent contractor status under the Fair Labor Standards Act on November 23, 2026 (91 FR 75646). The workplace rights page now states the test that applies before January 22, 2027 and the test that starts January 22, 2027, quoting the rule.
-
-Primary source: <https://www.federalregister.gov/documents/2026/11/23/2026-23777/employee-or-independent-contractor-status-under-the-fair-labor-standards-act-family-and-medical>
-
-### 2026-11-23 · COURTS
-
-**HUD mixed-status housing rule: four lawsuits filed between November 16 and 23, 2026**
-
-Four lawsuits now challenge the HUD final rule at 91 FR 72978: M.P. v. Turner (C.D. Cal., filed November 16), Massachusetts Union of Public Housing Tenants v. Turner (D. Mass., November 19), and California v. HUD and City of San Francisco v. HUD (D. Mass., both November 23). The housing hub lists each case with its docket; the state housing and HUD-office pages point to that list. On CourtListener's copies of the four dockets, read November 28, 2026, we found no order blocking the rule.
-
-Primary source: <https://www.courtlistener.com/docket/75127902/mp-v-scott-turner/>
-
-### 2026-11-23 · COURTS
-
-**Immigration courts: new EOIR memo replaces some first hearings with written deadlines for people who have a lawyer**
-
-EOIR Policy Memorandum 27-02, effective November 23, 2026, cancels PM 21-18 and sets a revised case-flow model for certain represented cases. The Notice to Appear page now quotes the memo's own deadlines and its warning that a hearing stays on the calendar unless the court sends a notice saying otherwise.
-
-Primary source: <https://www.justice.gov/eoir/media/1474016/dl?inline>
-
-### 2026-11-23 · TAXES
-
-**DC lowers its Earned Income Tax Credit to 85% of the federal credit for tax years 2026-2028**
-
-DC's Office of Tax and Revenue notice (Nov 23, 2026) says that for tax years 2026 through 2028, eligible taxpayers with a qualifying child may receive a DC Earned Income Tax Credit equal to 85% of the federal credit. The same notice says the DC sales tax rate rises to 7.0% on October 1, 2027.
-
-Primary source: <https://otr.cfo.dc.gov/release/notice-oct-1-2026-tax-changes>
-
-### 2026-11-21 · PROCEDURES
-
-**New page: Nicaragua's January 2026 constitutional reforms on nationality, article by article**
-
-New page recording, with the text before and after, what Law No. 1268 (La Gaceta No. 09, January 16, 2026) changed in Articles 23 and 25 of Nicaragua's Constitution, and its entry into force on publication. It also records that the other reform laws of that week (Nos. 1269 to 1271) do not mention nationality, and that the 2026 gazette summaries read on November 21, 2026 (editions No. 1 to No. 214, except No. 205) list no other law amending the Constitution.
-
-Primary source: <https://www.lagaceta.gob.ni/la-gaceta-no-09-viernes-16-de-enero-de-2026/>
-
-### 2026-11-21 · PROCEDURES
-
-**New page: loss of Nicaraguan nationality under Law 1145, what the text says**
-
-New page reproducing the four articles of Nicaragua's Law No. 1145 (La Gaceta No. 25, February 10, 2023), which says persons sentenced under Law No. 1055 shall lose Nicaraguan nationality and gives its application to the judicial authority. It also quotes Law No. 1055 and lists the later constitutional texts on the same subject, and sets out the points the text does not address. Read in the official gazette on November 21, 2026.
-
-Primary source: <https://www.lagaceta.gob.ni/la-gaceta-n%C2%BA-25-viernes-10-de-febrero-de-2023/>
+Primary source: <https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z>
 
 ---
 

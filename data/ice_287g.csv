@@ -87,6 +87,7 @@ Alabama,Piedmont Police Department,Calhoun County,TFM,2026-04-20
 Alabama,Pine Hill Police Department,Wilcox County,TFM,2026-07-02
 Alabama,Reform Police Department,Pickens County,TFM,2026-06-29
 Alabama,Robertsdale Police Department,Baldwin County,TFM,2025-12-17
+Alabama,Saraland Police Department,Mobile County,TFM,2026-12-11
 Alabama,Sardis Police Department,Etowah County,TFM,2026-08-13
 Alabama,Sheffield Police Department,Colbert County,TFM,2026-11-04
 Alabama,Silverhill Police Department,Baldwin County,TFM,2025-10-17
@@ -94,11 +95,13 @@ Alabama,Southside Police Department,Etowah County,TFM,2026-01-08
 Alabama,Springville Police Department,St. Clair County,TFM,2026-08-01
 Alabama,Summerdale Police Department,Baldwin County,TFM,2025-12-10
 Alabama,Tallassee Police Department,Elmore County,TFM,2026-08-20
+Alabama,Taylor Police Department,Houston County,TFM,2026-12-02
 Alabama,Thomasville Police Department,Clarke County,TFM,2026-02-25
 Alabama,Tuscaloosa County Sheriff's Office,Tuscaloosa County,WSO,2026-10-31
 Alabama,Tuscaloosa County Sheriff's Office,Tuscaloosa County,TFM,2026-10-30
 Alabama,Tuscumbia Police Department,Colbert County,TFM,2026-08-21
 Alabama,Union Springs Police Department,Bullock County,TFM,2026-11-17
+Alabama,Vance Police Department,Tuscaloosa County,TFM,2026-12-07
 Alabama,Washington County Sheriff's Office,Washington County,TFM,2025-10-17
 Alabama,Webb Police Department,Houston County,TFM,2026-09-15
 Alabama,Wetumpka Police Department,Elmore County,TFM,2026-07-29
@@ -115,7 +118,7 @@ Arizona,Pinal County Attorney's Office,Pinal County,TFM,2025-08-28
 Arizona,Pinal County Sheriff's Office,Pinal County,JEM,2020-06-09
 Arizona,Yavapai County Sheriff's Office,Yavapai County,JEM,2020-06-09
 Arizona,Yuma County Sheriff's Office,Yuma County,WSO,2025-06-03
-Arkansas,16th Judicial Distric Drug Task Force,Independence County,TFM,2025-09-22
+Arkansas,16th Judicial District Drug Task Force,Independence County,TFM,2025-09-22
 Arkansas,6th Judicial District Prosecuting Attorney's Office,Pulaski County,TFM,2026-09-02
 Arkansas,8th Judicial District South,Miller County,TFM,2026-07-23
 Arkansas,9th West Judicial District,Little River County,TFM,2026-09-02
@@ -126,6 +129,7 @@ Arkansas,Arkansas Department of Corrections,Pulaksi County,WSO,2025-12-02
 Arkansas,Arkansas Department of Public Safety,Pulaski County,TFM,2026-02-23
 Arkansas,Arkansas Department of Public Safety-Crime Information Center,Pulaski County,TFM,2026-02-14
 Arkansas,Arkansas Division of Law Enforcement Standards and Training,Pulaski County,TFM,2026-02-10
+Arkansas,Arkansas Highway Police,N/A,TFM,2026-12-02
 Arkansas,Arkansas National Guard,#N/A,TFM,2025-11-04
 Arkansas,Arkansas State Police Department,#N/A,TFM,2025-07-07
 Arkansas,Ashdown City Police Department,Little River County,TFM,2026-04-17
@@ -224,6 +228,7 @@ Arkansas,Kensett Police Department,White County,TFM,2026-08-04
 Arkansas,Lafayette County Sheriff's Office,Lafayette County,TFM,2025-08-06
 Arkansas,Lafayette County Sheriff's Office,Lafayette County,WSO,2025-07-11
 Arkansas,Lake City Police Department,Craighead County,TFM,2026-08-13
+Arkansas,Lakeview Police Department,Phillips County,TFM,2026-11-24
 Arkansas,Lewisville Police Department,Lafayette County,TFM,2026-05-26
 Arkansas,Lincoln County Sheriff's Office,Lincoln County,TFM,2026-07-07
 Arkansas,Lincoln County Sheriff's Office,Lincoln County,WSO,2026-07-07
@@ -259,9 +264,9 @@ Arkansas,Paragould Police Department,Greene County,TFM,2026-10-08
 Arkansas,Paris Police Department,Logan County,TFM,2026-09-21
 Arkansas,Perry County Sheriff's Office,Perry County,JEM,2026-03-28
 Arkansas,Pike County Sheriff's Office,Pike County,JEM,2026-04-15
+Arkansas,Poinsett County Sheriff's Office,Poinsett County,WSO,2026-03-23
 Arkansas,Poinsett County Sheriff's Office,Poinsett County,JEM,2026-03-23
 Arkansas,Poinsett County Sheriff's Office,Poinsett County,TFM,2026-03-23
-Arkansas,Poinsett County Sheriff's Office,Poinsett County,WSO,2026-03-23
 Arkansas,Polk County Sheriff's Office,Polk County,JEM,2026-03-23
 Arkansas,Pope County Sheriff's Office,Pop County,WSO,2025-12-17
 Arkansas,Pottsville Police Department,Pope County,TFM,2026-07-09
@@ -357,7 +362,7 @@ Florida,Dade City Police Department,Pasco County,TFM,2025-11-04
 Florida,Davenport Police Department,#N/A,TFM,2025-04-25
 Florida,Davie Police Department,#N/A,TFM,2025-03-07
 Florida,Daytona Beach Police Department,#N/A,TFM,2025-04-29
-Florida,Daytona Beach Shores Public Safety,#N/A,TFM,2025-03-10
+Florida,Daytona Beach Shores Department Of Public Safety,#N/A,TFM,2025-03-10
 Florida,Deland Police Department,#N/A,TFM,2025-03-05
 Florida,Delray Beach Police Department,Palm Beach County,TFM,2025-11-04
 Florida,DeSoto County Sheriff's Office,DeSoto County,TFM,2025-02-26
@@ -408,6 +413,7 @@ Florida,Glades County Sheriff's Office,Glades County,TFM,2025-02-26
 Florida,Glades County Sheriff's Office,Glades County,WSO,2025-02-26
 Florida,Green Cove Springs Police Department,#N/A,TFM,2025-04-10
 Florida,Gretna Police Department,Gadsden County,TFM,2025-12-08
+Florida,Groveland Police Department,Lake County,TFM,2026-12-14
 Florida,Gulf Breeze Police Department,#N/A,TFM,2025-04-24
 Florida,Gulf County Board of County Commissioners /Detention Facility,Gulf County,WSO,2025-02-26
 Florida,Gulf County Sheriff's Office,Gulf County,TFM,2025-02-26
@@ -687,8 +693,8 @@ Georgia,Chatsworth Police Department,Murray County,TFM,2026-10-31
 Georgia,Chattahoochee County Sheriff's Office,Chattahoochee County,TFM,2026-08-20
 Georgia,City of Morrow Police Department,Clayton County,TFM,2025-09-22
 Georgia,Claxton Police Department,Evans County,TFM,2026-09-16
-Georgia,Clay County Sheriff' Department,Clay County,TFM,2026-07-07
-Georgia,Clay County Sheriff' Department,Clay County,WSO,2026-07-07
+Georgia,Clay County Sheriff's Department,Clay County,TFM,2026-07-07
+Georgia,Clay County Sheriff's Department,Clay County,WSO,2026-07-07
 Georgia,Cleveland Police Department,White County,TFM,2026-05-31
 Georgia,Colquitt Police Department,Miller County,TFM,2026-08-20
 Georgia,Columbia County Sheriff's Office,Columbia County,JEM,2025-02-26
@@ -701,6 +707,7 @@ Georgia,Danielsville Police Department,Madison County,TFM,2026-06-25
 Georgia,Dawson County Sheriff's Office,Dawson County,TFM,2026-08-17
 Georgia,Dawson County Sheriff's Office,Dawson County,WSO,2025-05-22
 Georgia,Decatur County Sheriff's Office,Decatur County,WSO,2025-03-26
+Georgia,Effingham County Sheriff's Office,Effingham County,TFM,2026-11-23
 Georgia,Eton Police Department,Murray County,TFM,2026-10-27
 Georgia,Euharlee Police Department,Bartow County,TFM,2025-05-16
 Georgia,Fayette County Sheriff's Office,Fayette County,WSO,2025-09-09
@@ -719,7 +726,6 @@ Georgia,Grady County Sheriff's Office,Grady County,TFM,2025-11-04
 Georgia,Grantville Police Department,Coweta County,TFM,2026-11-05
 Georgia,Greensboro Police Department,Greene County,TFM,2026-10-11
 Georgia,Hahira Police Department,Lowndes County,TFM,2026-04-25
-Georgia,Haileyville Police Department,Pittsburg County,TFM,2026-11-05
 Georgia,Hall County Sheriff's Office,Hall County,JEM,2020-06-09
 Georgia,Haralson County Sheriff's Office,Haralson County,TFM,2026-08-21
 Georgia,Harris County Sheriff's Office,Harris County,TFM,2026-04-20
@@ -740,6 +746,7 @@ Georgia,Lavonia Police Department,Franklin County,TFM,2026-07-29
 Georgia,Lenox Police Department,Cook County,TFM,2026-07-29
 Georgia,Lincoln County Sheriff's Office,Lincoln County,TFM,2026-08-26
 Georgia,Long County Sheriff's Office,Long County,TFM,2026-09-10
+Georgia,Lowndes County Sheriff's Office,Lowndes County,TFM,2026-12-07
 Georgia,Ludowici Police Department,Long County,TFM,2026-08-19
 Georgia,Lumpkin County Sheriff's Office,Lumpkin County,WSO,2025-03-27
 Georgia,Lumpkin Police Department,Stewart County,TFM,2026-09-08
@@ -760,6 +767,7 @@ Georgia,Morven Police Department,Brooks County,TFM,2025-08-28
 Georgia,Moultrie Police Department,Colquitt County,TFM,2026-08-06
 Georgia,Murray County Sheriff's Office,Murray County,TFM,2026-11-08
 Georgia,Muscogee County Sheriff's Office,Muscogee County,TFM,2026-07-07
+Georgia,Norman Park Police Department,Colquitt County,TFM,2026-11-30
 Georgia,Northern Judicial Circuit Probation Office,Elbert County,TFM,2026-08-02
 Georgia,Oakwood Police Department,Hall County,TFM,2026-07-20
 Georgia,Oconee County Sheriff's Office,Oconee County,WSO,2019-12-31
@@ -782,10 +790,11 @@ Georgia,Rossville Police Department,Walker County,TFM,2026-10-02
 Georgia,Screven County Sheriff's Office,Screven County,TFM,2026-10-16
 Georgia,Social Circle Police Department,Walton County,TFM,2025-10-17
 Georgia,Sparks Police Department,Cook County,TFM,2026-08-12
+Georgia,St. Marys Parish Police Department,St. Marys Parish,TFM,2026-12-16
+Georgia,Stapleton Police Department,Jefferson County,TFM,2026-11-23
 Georgia,Statesboro Police Department,Bulloch County,TFM,2026-02-27
 Georgia,Stewart County Sheriff's Department,Stewart County,TFM,2026-06-02
 Georgia,Sylvester Police Department,Worth County,TFM,2026-07-20
-Georgia,Telfair County Sheriff's Department,Telfair County,JEM,2026-07-20
 Georgia,Telfair County Sheriff's Department,Telfair County,TFM,2026-07-20
 Georgia,Thomas County Sheriff's Office,Thomas County,JEM,2026-02-25
 Georgia,Thomas County Sheriff's Office,Thomas County,TFM,2026-02-25
@@ -802,6 +811,7 @@ Georgia,Turner County Sheriff's Office,Turner County,TFM,2025-12-16
 Georgia,Turner County Sheriff's Office,Turner County,WSO,2025-12-16
 Georgia,Varnell Police Department,Whitfield County,TFM,2026-10-06
 Georgia,Walker County Sheriff's Office,Walker County,JEM,2025-02-24
+Georgia,Warm Springs Police Department,Meriwether County,TFM,2026-12-01
 Georgia,Waycross Police Department,Ware County,TFM,2026-07-20
 Georgia,Wayne County Sheriff's Office,Wayne County,TFM,2026-01-30
 Georgia,Webster County Sheriff's Office,Webster County,TFM,2026-05-28
@@ -838,11 +848,14 @@ Indiana,Brooklyn Police Department,Morgan County,TFM,2026-06-12
 Indiana,Cadiz Police Department,Henry County,TFM,2026-01-07
 Indiana,Carthage Police Department,Rush County,TFM,2026-03-23
 Indiana,Cloverdale Police Department,Putnam County,TFM,2026-06-12
+Indiana,Colfax Police Department,Clinton County,TFM,2026-12-12
 Indiana,Corydon Police Department,Harrison County,TFM,2025-09-09
 Indiana,Crothersville Police Department,Jackson County,TFM,2026-10-08
+Indiana,Dearborn County Sheriff's Department,Dearborn County,TFM,2026-11-29
 Indiana,Dearborn County Sheriff's Department,Dearborn County,JEM,2026-06-25
 Indiana,Dearborn County Sheriff's Department,Dearborn County,WSO,2026-06-25
 Indiana,Eaton Police Department,Delaware County,TFM,2026-08-26
+Indiana,Fairmount Police Department,Grant County,TFM,2026-12-12
 Indiana,Gentryville Police Department,Spencer County,TFM,2026-04-17
 Indiana,Greens Fork Police Department,#N/A,TFM,2025-04-10
 Indiana,Greensboro Police Department,Henry County,TFM,2025-12-09
@@ -879,9 +892,10 @@ Indiana,West Harrison Police Department,Dearborn County,TFM,2026-04-13
 Indiana,Wolcott Police Department,White County,TFM,2026-03-24
 Indiana,Worthington Police Department,Greene County,TFM,2026-04-13
 Iowa,Clarion Police Department,Wright County,TFM,2026-09-02
-Iowa,Hamilton County Sheriff's Office,Hamilton County,TFM,2026-09-18
 Iowa,Hamilton County Sheriff's Office,Hamilton County,WSO,2026-09-18
+Iowa,Hamilton County Sheriff's Office,Hamilton County,TFM,2026-09-18
 Iowa,Iowa Department of Public Safety,N/A,TFM,2025-03-26
+Iowa,Lyon County Sheriff's Office,Lyon County,WSO,2026-12-11
 Iowa,Marion County Sheriff's Office,Marion County,TFM,2025-11-06
 Iowa,Wright County Sheriff's Office,Wright County,TFM,2026-08-28
 Kansas,Anderson County Sheriff's Office,Anderson County,TFM,2026-06-09
@@ -904,7 +918,6 @@ Kansas,Cowley County Sheriff's Office,Cowley County,WSO,2025-03-05
 Kansas,Doniphan County Sheriff's Office,Doniphan County,TFM,2026-09-09
 Kansas,Ellis County Sheriff's Office,Ellis County,WSO,2025-07-07
 Kansas,Finney County Sheriff’s Office,Finney County,WSO,2020-03-17
-Kansas,Franklin County Sheriff's Office,Franklin County,WSO,2025-06-17
 Kansas,Garnett Police Department,Anderson County,TFM,2026-09-02
 Kansas,Geary County Sheriff's Department,Geary County,WSO,2026-07-07
 Kansas,Haskell County Sheriff's Office,Haskell County,WSO,2025-06-12
@@ -917,15 +930,14 @@ Kansas,Logan County Sheriff's Department,Logan County,WSO,2026-04-17
 Kansas,Lyon County Sheriff's Office,Lyon County,WSO,2025-12-02
 Kansas,Marshall County Sheriff's Department,Marshall County,TFM,2026-07-20
 Kansas,Osage County Sheriff's Office,Osage County,WSO,2025-12-08
-Kansas,Ottawa County Sheriff's Department,Ottawa County,JEM,2026-06-12
+Kansas,Osawatomie Police Department,Miami County,TFM,2026-12-03
 Kansas,Ottawa County Sheriff's Department,Ottawa County,TFM,2026-06-12
 Kansas,Ottawa County Sheriff's Department,Ottawa County,WSO,2026-06-12
 Kansas,Phillips County Sheriff's Department,Phillips County,WSO,2025-12-08
 Kansas,Pottawatomie County Sheriff's Office,Pottawatomie County,WSO,2026-02-10
-Kansas,Pratt County Sheriff's Department,Pratt County,JEM,2026-06-22
 Kansas,Pratt County Sheriff's Department,Pratt County,TFM,2026-06-22
 Kansas,Pratt County Sheriff's Department,Pratt County,WSO,2026-06-22
-Kansas,Reno County Sheriff's office,Reno County,WSO,2025-03-05
+Kansas,Reno County Sheriff's Office,Reno County,WSO,2025-03-05
 Kansas,Rice County Sheriff's Office,Rice County,WSO,2025-03-26
 Kansas,Rooks County Sheriff's Department,Rooks County,TFM,2026-06-23
 Kansas,Rooks County Sheriff's Department,Rooks County,WSO,2025-09-09
@@ -938,25 +950,29 @@ Kansas,Sedgwick County Sheriff's Office,Sedgwick County,WSO,2025-11-04
 Kansas,Shawnee County Sheriff's Office,Shawnee County,TFM,2025-07-02
 Kansas,Stafford Police Department,Stafford County,TFM,2026-08-31
 Kansas,Thomas County Sheriff's Office,Thomas County,TFM,2026-06-30
-Kansas,Trego County Sheriff's Office,Trego County,JEM,2026-04-20
 Kansas,Trego County Sheriff's Office,Trego County,TFM,2026-04-20
 Kansas,Trego County Sheriff's Office,Trego County,WSO,2026-04-20
 Kansas,Wabaunsee County Sheriff's Office,Wabaunsee County,WSO,2025-05-28
 Kansas,Wallace County Sheriff's Department,Wallace County,TFM,2026-06-14
 Kansas,Wathena Police Department,Doniphan County,TFM,2025-11-14
-Kentucky,Adair County Sheriff's Office,Adaitr County,TFM,2026-06-25
+Kentucky,Adair County Sheriff's Office,Adair County,TFM,2026-06-25
 Kentucky,Bracken County Sheriff's Office,Bracken County,TFM,2025-05-08
 Kentucky,Brodhead Police Department,Rockcastle County,TFM,2026-03-17
 Kentucky,Bullitt County Sheriff's Office,Bullitt County,TFM,2026-03-28
 Kentucky,Burkesville Police Department,Cumberland County,TFM,2026-06-23
 Kentucky,Butler County Sheriff's Office,Butler County,TFM,2025-09-09
+Kentucky,Caldwell County Sheriff's Office,Caldwell County,TFM,2026-12-16
 Kentucky,Campbellsville Police Department,Taylor County,TFM,2026-08-07
 Kentucky,Carlisle County Sheriff's Office,Carlisle County,TFM,2025-12-08
 Kentucky,Carroll County Sheriff's Office,Carroll County,TFM,2026-02-23
+Kentucky,Casey County Sheriff's Office,Casey County,TFM,2026-12-10
+Kentucky,Clark County Sheriff's Office,Clark County,TFM,2026-12-14
 Kentucky,Clay County Sheriff's Office,Clay County,TFM,2026-03-19
 Kentucky,Clinton County Sheriff's Office,Clinton County,TFM,2025-09-09
+Kentucky,Clinton Police Department,Hickman County,TFM,2026-12-04
 Kentucky,Crittenden County Sheriff's Office,Crittenden County,TFM,2026-09-14
 Kentucky,Daviess County Sheriff's Office,Daviess County,TFM,2025-03-10
+Kentucky,Edmonson County Sheriff's Office,Edmonson County,TFM,2026-12-14
 Kentucky,Falmouth Police Department,Pendleton County,TFM,2026-01-30
 Kentucky,Ferguson Police Department,Pulaski County,TFM,2026-06-09
 Kentucky,Floyd County Sheriff's Office,Floyd County,TFM,2026-07-26
@@ -977,6 +993,7 @@ Kentucky,Jackson County Sheriff's Office,Jackson County,TFM,2026-03-24
 Kentucky,Kenton County Sheriff's Office,Kenton County,JEM,2025-05-02
 Kentucky,Knox County Sheriff's Office,Knox County,TFM,2026-10-31
 Kentucky,Laurel County Sheriff's Office,Laurel County,TFM,2026-01-07
+Kentucky,Leslie County Sheriff's Office,Leslie County,TFM,2026-12-16
 Kentucky,Letcher County Sheriff's Office,Letcher County,TFM,2026-03-23
 Kentucky,Livingston Police Department,Rockcastle County,TFM,2026-04-05
 Kentucky,Lyon County Sheriff's Office,Lyon County,TFM,2025-05-08
@@ -994,9 +1011,11 @@ Kentucky,Oldham County Sheriff's Office,Oldham County,TFM,2026-05-05
 Kentucky,Pendleton County Sheriff's Office,Pendleton County,TFM,2026-01-26
 Kentucky,Rockcastle County Sheriff's Office,Rockcastle County,TFM,2026-03-06
 Kentucky,Rowan County Sheriff's Office,Rowan County,TFM,2026-02-18
+Kentucky,Russell Springs Police Department,Russell County,TFM,2026-12-07
 Kentucky,Scott County Sheriff's Office,Scott County,TFM,2025-07-02
 Kentucky,Shepherdsville Police Department,Bullitt County,TFM,2026-10-26
 Kentucky,Simpson County Sheriff's Office,Simpson County,TFM,2026-08-17
+Kentucky,Spencer County Sheriff's Office,Spencer County,TFM,2026-12-14
 Kentucky,Tompkinsville Police Department,Monroe County,TFM,2026-09-09
 Kentucky,Union County Sheriff's Office,Union County,TFM,2025-05-16
 Kentucky,Warsaw Police Department,Gallatin County,TFM,2026-06-23
@@ -1010,6 +1029,7 @@ Louisiana,Albany Police Department,Livingston Parish,TFM,2026-09-17
 Louisiana,Anacoco Police Department,Vernon Parish,TFM,2026-10-30
 Louisiana,Arnaudville Police Department,Saint Landry County,TFM,2025-07-11
 Louisiana,Ball Police Department,Rapides Parish,TFM,2026-09-04
+Louisiana,Baskin Police Department,Franklin Parish,TFM,2026-12-07
 Louisiana,Beauregard Parish Sheriff's Office,Beauregard Parish,TFM,2025-05-16
 Louisiana,Benton Police Department,Bossier Parish,TFM,2026-06-29
 Louisiana,Berwick Police Department,St. Mary Parish,TFM,2026-09-04
@@ -1089,6 +1109,7 @@ Louisiana,Sabine Parish Sheriff's Office,Sabine Parish,TFM,2026-07-10
 Louisiana,Simmesport Police Department,Avoyelles Parish,TFM,2026-09-11
 Louisiana,St. Bernard Parish Sheriff's Office,Chalmette Parish,JEM,2026-03-23
 Louisiana,St. Charles Parish Sheriff's Office,German Coast County,WSO,2025-07-24
+Louisiana,St. Francisville Police Department,West Feliciana Parish,TFM,2026-12-02
 Louisiana,St. Mary Parish Sheriff's Office,St. Mary Parish,JEM,2026-10-30
 Louisiana,St. Mary Parish Sheriff's Office,St. Mary Parish,TFM,2026-10-27
 Louisiana,Sterlington Police Department,Ouachita Parish,TFM,2026-09-02
@@ -1267,7 +1288,9 @@ Missouri,Ellington Police Department,Reynolds County,TFM,2026-02-18
 Missouri,Ellisville Police Department,St. Louis County,TFM,2026-04-22
 Missouri,Elsberry Police Department,Lincoln County,TFM,2026-02-23
 Missouri,Eminence Police Department,Shannon County,TFM,2026-11-15
+Missouri,Eureka Police Department,St. Louis County,TFM,2026-11-24
 Missouri,Everton Police Department,Dade County,TFM,2026-11-18
+Missouri,Foley Police Department,Lincoln County,TFM,2026-11-23
 Missouri,Fordland Police Department,Webster County,TFM,2026-08-07
 Missouri,Forsyth Police Department,Taney County,TFM,2026-05-21
 Missouri,Franklin County Sheriff's Office,Franklin County,TFM,2026-07-24
@@ -1304,6 +1327,7 @@ Missouri,Lawrence County Sheriff's Office,Lawrence County,TFM,2025-12-08
 Missouri,Leadington Police Department,St. Francois County,TFM,2026-06-25
 Missouri,Leadwood Police Department,St. Francois County,TFM,2026-05-05
 Missouri,Licking Police Department,Texas County,TFM,2026-04-21
+Missouri,Lincoln County Sheriff's Office,Lincoln County,JEM,2026-12-04
 Missouri,Lincoln County Sheriff's Office,Lincoln County,TFM,2026-02-10
 Missouri,Linn County Sheriff’s Office,Linn County,TFM,2026-08-31
 Missouri,Linn Creek Police Department,Camden County,TFM,2026-09-20
@@ -1374,7 +1398,6 @@ Missouri,Stone County Sheriff's Office,Stone County,TFM,2026-03-24
 Missouri,Strafford Police Department,Greene County,TFM,2026-07-20
 Missouri,Sullivan County Sheriff's Office,Sullivan County,TFM,2026-07-20
 Missouri,Texas County Sheriff's Office,Texas County,TFM,2026-04-08
-Missouri,Texas County Sheriff's Office,Texas County,WSO,2026-04-08
 Missouri,Troy Police Department,Lincoln County,TFM,2026-11-17
 Missouri,Vienna Police Department,Maries County,TFM,2026-08-27
 Missouri,Walnut Grove Police Department,Greene County,TFM,2025-12-02
@@ -1434,19 +1457,20 @@ New Hampshire,Colebrook Police Department,#N/A,TFM,2025-03-05
 New Hampshire,Danville Police Department,Rockingham County,TFM,2026-07-20
 New Hampshire,Epping Police Department,Rockingham County,TFM,2026-01-26
 New Hampshire,Gorham Police Department,#N/A,TFM,2025-02-26
+New Hampshire,Hill Police Department,Merrimack County,TFM,2026-12-14
 New Hampshire,Hillsboro Police Department,Hillsborough County,TFM,2026-05-31
 New Hampshire,Hillsborough County Sheriff's Office,Hillsborough County,TFM,2025-05-22
 New Hampshire,Hinsdale Police Department,Cheshire County,TFM,2026-10-27
 New Hampshire,Kingston Police Department,Rockingham County,TFM,2026-05-09
-New Hampshire,Lancaster Police Department,Coos County,TFM,2026-11-03
 New Hampshire,Middleton Police Department,Strafford County,TFM,2026-09-16
 New Hampshire,Milton Police Department,Strafford County,TFM,2026-05-12
 New Hampshire,New Boston Police Department,Hillsborough County,TFM,2026-06-09
 New Hampshire,New Durham Police Department,Strafford County,TFM,2026-06-22
+New Hampshire,New Hampshire Fish and Game Department,N/A,TFM,2026-12-02
 New Hampshire,New Hampshire State Police Department,#N/A,TFM,2025-04-25
 New Hampshire,Newton Police Department,Rockingham County,TFM,2026-05-14
 New Hampshire,Ossipee Police Department,#N/A,TFM,2025-03-03
-New Hampshire,Pittsburgh Police Department,#N/A,TFM,2025-03-03
+New Hampshire,Pittsburg Police Department,#N/A,TFM,2025-03-03
 New Hampshire,Pittsfield Police Department,Merrimack County,TFM,2026-05-12
 New Hampshire,Rindge Police Department,Cheshire County,TFM,2026-07-27
 New Hampshire,Rockingham County Sheriff's Office,Rockingham County,TFM,2025-04-24
@@ -1457,7 +1481,6 @@ New Hampshire,Whitefield Police Department,Coos County,TFM,2026-03-25
 New Mexico,Curry County Sheriff's Office,Curry County,WSO,2025-05-13
 New Mexico,Torrance County Sheriff's Office,Torrance County,WSO,2026-03-28
 New York,Rensselaer County Sheriff's Office,Rensselaer County,JEM,2020-06-10
-North Carolina,North Carolina Department of Public Safety - Alcohol Law Enforcement Division,Wake County,TFM,2026-09-28
 North Carolina,Alamance County Sheriff's Office,Alamance County,WSO,2020-05-21
 North Carolina,Alexander County Sheriff's Office,Alexander County,WSO,2026-10-31
 North Carolina,Avery County Sheriff's Office,Avery County,WSO,2020-07-23
@@ -1480,9 +1503,11 @@ North Carolina,Gaston County Sheriff's Office,Gaston County,JEM,2020-06-09
 North Carolina,Henderson County Sheriff's Office,Henderson County,JEM,2020-06-09
 North Carolina,Kenansville Police Department,Duplin County,TFM,2026-05-05
 North Carolina,Lincoln County Sheriff's Office,Lincoln County,WSO,2020-06-05
+North Carolina,Middlesex Police Department,Nash County,TFM,2026-12-16
 North Carolina,Nash County Sheriff's Office,Nash County,WSO,2020-01-29
 North Carolina,Newland Police Department,Avery County,TFM,2025-10-17
 North Carolina,North Carolina Department of Adult Correction,Wake County,WSO,2026-09-29
+North Carolina,North Carolina Department of Public Safety - Alcohol Law Enforcement Division,Wake County,TFM,2026-09-28
 North Carolina,North Carolina State Bureau of Investigation,Wake County,TFM,2026-10-01
 North Carolina,North Carolina State Highway Patrol,Wake County,TFM,2026-09-27
 North Carolina,Onslow County Sheriff's Office,Onslow County,TFM,2025-11-04
@@ -1522,6 +1547,7 @@ Ohio,Butler County Sheriff's Office,Butler County,TFM,2025-04-02
 Ohio,Butler County Sheriff's Office,Butler County,JEM,2025-02-24
 Ohio,Clermont County Sheriff's Office,Clermont County,TFM,2025-11-04
 Ohio,Dalton Police Department,Wayne County,TFM,2026-04-17
+Ohio,Doylestown Police Department,Wayne County,TFM,2026-11-24
 Ohio,Fayetteville Police Department,Brown County,TFM,2025-12-10
 Ohio,Gratis Police Department,Preble County,TFM,2025-11-04
 Ohio,Jamestown Police Department,Greene County,TFM,2026-03-13
@@ -1542,7 +1568,6 @@ Ohio,Tremont City Police Department,Clark County,TFM,2026-08-12
 Ohio,Village of Utica Police Department,Licking County,TFM,2026-07-20
 Ohio,Warren County Sheriff's Office,Warren County,TFM,2025-11-14
 Ohio,Geauga County Sheriff's Office,Geauga County,TFM,2026-07-03
-Oklahoma,Office of The District Attorney - 22nd District,#N/A,TFM,2026-11-18
 Oklahoma,Achille Police Department,Bryan County,TFM,2026-01-07
 Oklahoma,Adair Police Department,Adair County,TFM,2026-06-03
 Oklahoma,Afton Police Department,Ottawa County,TFM,2026-04-25
@@ -1557,7 +1582,6 @@ Oklahoma,Bernice Police Department,Delaware County,TFM,2026-08-06
 Oklahoma,Bixby Police Department,Tulsa County,TFM,2026-04-30
 Oklahoma,Blaine County Sheriff's Office,Blaine County,TFM,2025-09-09
 Oklahoma,Blaine County Sheriff's Office,Blaine County,WSO,2025-02-26
-Oklahoma,Boise City Police Department,Cimarron County,TFM,2026-03-31
 Oklahoma,Bokchito Police Department,Bryant County,TFM,2026-02-10
 Oklahoma,Bokoshe Police Department,Le Flore County,TFM,2026-10-16
 Oklahoma,Bristow Police Department,Creek County,TFM,2026-06-15
@@ -1591,12 +1615,13 @@ Oklahoma,Geary Police Department,Blaine County,TFM,2025-09-09
 Oklahoma,Glenpool Police Department,Tulsa County,TFM,2026-09-10
 Oklahoma,Grady County Sheriff's Office,Grady County,TFM,2026-04-05
 Oklahoma,Greer County Sheriff's Office,Greer County,TFM,2026-06-30
+Oklahoma,Haileyville Police Department,Pittsburg County,TFM,2026-11-05
 Oklahoma,Haskell County Sheriff's Office,Haskell County,TFM,2026-03-28
 Oklahoma,Hobart Police Department,Kiowa County,TFM,2026-01-07
 Oklahoma,Holdenville Police Department,Hughes County,TFM,2026-07-20
 Oklahoma,Hominy Police Department,Osage County,TFM,2026-07-29
-Oklahoma,Howe Police Department,Le Flore County,TFM,2026-10-09
 Oklahoma,Hughes County Sheriff's Office,Hughes County,TFM,2026-05-12
+Oklahoma,Hulbert Police Department,Cherokee County,TFM,2026-12-16
 Oklahoma,Jay Police Department,Delaware County,TFM,2026-08-18
 Oklahoma,Johnston County Sheriff's Office,Johnston County,TFM,2026-05-04
 Oklahoma,Kay County Sheriff's Office,Kay County,TFM,2026-11-09
@@ -1606,6 +1631,7 @@ Oklahoma,Kiowa County Sheriff's Office,Kiowa County,TFM,2026-09-23
 Oklahoma,Kiowa Police Department,Pittsburg County,TFM,2026-08-28
 Oklahoma,Langley Police Department,Mayes County,TFM,2026-10-05
 Oklahoma,Latimer County Sheriff's Office,Latimer County,TFM,2026-08-18
+Oklahoma,LeFlore County Detention Center,LeFlore County,JEM,2026-11-24
 Oklahoma,LeFlore County Sheriff's Office,LeFlore County,TFM,2026-09-04
 Oklahoma,Lincoln County Sheriff's Office,Lincoln County,TFM,2025-10-17
 Oklahoma,Lincoln County Sheriff's Office,Lincoln County,WSO,2025-05-13
@@ -1624,6 +1650,8 @@ Oklahoma,Muskogee County Sheriff's Office,Muskogee County,WSO,2025-04-16
 Oklahoma,Noble County Sheriff's Office,Noble County,TFM,2026-04-20
 Oklahoma,North Enid Police Department,Garfield County,TFM,2026-10-14
 Oklahoma,Nowata Police Department,Nowata County,TFM,2026-04-30
+Oklahoma,Office of The District Attorney - 22nd District,#N/A,TFM,2026-11-18
+Oklahoma,Office of the District Attorney - 23rd District,Lincoln County,TFM,2026-12-02
 Oklahoma,Office of The District Attorney - Eighth District,Kay County,TFM,2026-05-04
 Oklahoma,Okarche Police Department,Canadian/King Fisher Counties,TFM,2026-10-31
 Oklahoma,Okfuskee County Sheriff's Office,Okfuskee County,TFM,2026-04-22
@@ -1639,6 +1667,8 @@ Oklahoma,Oologah Police Department,Rogers County,TFM,2026-07-03
 Oklahoma,Ottawa County Sheriff's Office,Ottawa County,TFM,2025-02-23
 Oklahoma,Owasso Police Department,Tulsa County,TFM,2026-09-02
 Oklahoma,Panama Police Department,Le Flore County,TFM,2026-09-23
+Oklahoma,Pauls Valley Police Department,Garvin County,TFM,2026-12-11
+Oklahoma,Pawnee County Sheriff's Office,Pawnee County,TFM,2026-11-23
 Oklahoma,Piedmont Police Department,Canadian County,TFM,2026-05-26
 Oklahoma,Pocola Police Department,Le Flore County,TFM,2026-09-04
 Oklahoma,Porum Police Department,Muskogee County,TFM,2026-04-27
@@ -1660,7 +1690,6 @@ Oklahoma,Stratford Police Department,Garvin County,TFM,2026-02-10
 Oklahoma,Stringtown Police Department,Atoka County,TFM,2026-03-08
 Oklahoma,Talala Police Department,Rogers County,TFM,2026-04-27
 Oklahoma,Texas County Sheriff's Office,Texas County,TFM,2026-03-28
-Oklahoma,Texas County Sheriff's Office,Texas County,WSO,2025-07-23
 Oklahoma,Tillman County Sheriff's Office,Tillman County,TFM,2026-06-09
 Oklahoma,Tulsa County Sheriff's Office,Tulsa County,TFM,2026-07-07
 Oklahoma,Tulsa County Sheriff's Office,Tulsa County,JEM,2020-06-08
@@ -1680,6 +1709,7 @@ Oklahoma,Wellston Police Department,Lincoln County,TFM,2026-10-16
 Oklahoma,West Siloam Springs Police Department,Delaware County,TFM,2026-07-09
 Oklahoma,Westville Police Department,Adair County,TFM,2026-08-14
 Oklahoma,Wetumka Police Department,Hughes County,TFM,2026-08-24
+Oklahoma,Wewoka Police Department,Seminole County,TFM,2026-11-24
 Oklahoma,Woodward County Sheriff's Office,Woodward County,TFM,2026-08-06
 Oklahoma,Cherokee Police Department,Alfalfa County,TFM,2026-05-21
 Oklahoma,Colcord Police Department,Delaware County,TFM,2026-05-21
@@ -1711,6 +1741,7 @@ Pennsylvania,Coal Township Police Department,Northumberland County,TFM,2026-06-3
 Pennsylvania,Conneaut Lake Regional Police Department,Crawford County,TFM,2026-09-16
 Pennsylvania,Coolspring Township Constable's Office,Mercer County,TFM,2025-07-18
 Pennsylvania,Cornwall Borough Police Department,Lebanon County,TFM,2026-02-23
+Pennsylvania,Coudersport Borough Police Department,Potter County,TFM,2026-12-03
 Pennsylvania,County of Franklin / Franklin County Jail,Franklin County,WSO,2025-03-07
 Pennsylvania,Covington Township Police Department,Lackawanna County,TFM,2026-07-20
 Pennsylvania,Danville Borough Police Department,Montour County,TFM,2026-05-13
@@ -1723,7 +1754,7 @@ Pennsylvania,Eastern Pike Regional Police Department,Pike County,TFM,2026-05-12
 Pennsylvania,Everett Borough Police Department,Bedford County,TFM,2026-09-09
 Pennsylvania,Fannett Township Constables Office,Franklin County,TFM,2025-07-24
 Pennsylvania,Frackville Borough Police Department,Schuylkill County,TFM,2026-03-17
-Pennsylvania,Franklin County Sheriffs Office,Franklin County,TFM,2025-03-10
+Pennsylvania,Franklin County Sheriff's Office,Franklin County,TFM,2025-03-10
 Pennsylvania,Franklin Township Police Department,Beaver County,TFM,2026-03-01
 Pennsylvania,Gaines Township PA State Constable,Tioga County,TFM,2025-10-17
 Pennsylvania,Geistown Borough Police Department,Cambria County,TFM,2026-08-14
@@ -1764,6 +1795,7 @@ Pennsylvania,Marion Township Police Department,Beaver County,TFM,2026-06-09
 Pennsylvania,McAdoo Borough Police Department,Schuylkill County,TFM,2026-05-13
 Pennsylvania,McDonald Borough Police Department,Allegheny County,TFM,2026-10-26
 Pennsylvania,McKean County District Attorney's Office - Detectives’ Bureau,McKean County,TFM,2026-09-10
+Pennsylvania,Millcreek Township Police Department,Lebanon County,TFM,2026-11-20
 Pennsylvania,Milton Borough Police Department,Northumberland County,TFM,2026-05-09
 Pennsylvania,Minersville Borough Police Department,Schuylkill County,TFM,2026-05-17
 Pennsylvania,Montour County Sheriff's Office,Montour County,TFM,2025-06-12
@@ -1772,6 +1804,7 @@ Pennsylvania,Montoursville Borough Police Department,Lycoming County,TFM,2026-04
 Pennsylvania,Mount Carmel Borough Police Department,Northumberland County,TFM,2026-05-24
 Pennsylvania,Mount Carmel Township Police Department,Northumberland County,TFM,2026-03-17
 Pennsylvania,Mount Holly Springs Borough Police Department,Cumberland County,TFM,2026-02-14
+Pennsylvania,Mount Pleasant Township Police Department,Washington County,TFM,2026-11-23
 Pennsylvania,Muncy Borough Police Department,Lycoming County,TFM,2026-04-17
 Pennsylvania,Nesquehoning Borough Police Department,Carbon County,TFM,2026-07-07
 Pennsylvania,New Sewickley Township Police Department,#N/A,TFM,2025-07-02
@@ -1793,6 +1826,7 @@ Pennsylvania,Port Carbon Borough Police Department,Schuylkill County,TFM,2026-05
 Pennsylvania,Pottsville City Police Department,Schuylkill County,TFM,2026-05-14
 Pennsylvania,Preston Township Constable's Office,#N/A,TFM,2025-05-08
 Pennsylvania,Raccoon Township Police Department,Beaver County,TFM,2026-02-25
+Pennsylvania,Resa Regional Police Department,Washington County,TFM,2026-11-23
 Pennsylvania,Reynoldsville Borough Police Department,Jefferson County,TFM,2025-12-12
 Pennsylvania,Riverside Borough Police Department,Northumberland County,TFM,2026-05-18
 Pennsylvania,Rochester Borough Police Department,Beaver County,TFM,2026-05-14
@@ -1810,6 +1844,7 @@ Pennsylvania,Shamokin Dam Borough Police Department,Snyder County,TFM,2026-07-27
 Pennsylvania,Shenandoah Borough Police Department,Schuylkill County,TFM,2026-02-25
 Pennsylvania,Shohola Township Constable's Office,Pike County,TFM,2026-02-18
 Pennsylvania,Smethport Borough Police Department,McKean County,TFM,2026-09-30
+Pennsylvania,Smith Township Police Department,Washington County,TFM,2026-12-10
 Pennsylvania,Somerset County District Attorney's Office,Somerset County,TFM,2025-08-28
 Pennsylvania,South Centre Township Police Department,Columbia County,TFM,2026-05-13
 Pennsylvania,South Lebanon Township Police Department,Lebanon County,TFM,2026-02-10
@@ -1832,7 +1867,6 @@ Pennsylvania,West Manchester Township Police Department,York County,TFM,2026-07-
 Pennsylvania,West York Borough Police Department,York County,TFM,2025-08-04
 Pennsylvania,Wyoming County District Attorney's Office,Wyoming County,TFM,2026-04-13
 Pennsylvania,York County Regional Police Department,York County,TFM,2026-03-21
-South Carolina,Williston Police Department,Barnwell County,TFM,2026-09-23
 South Carolina,Anderson County Sheriff's Office,Anderson County,WSO,2025-06-12
 South Carolina,Andrews Police Department,Georgetown County,TFM,2026-08-31
 South Carolina,Barnwell Police Department,Barnwell County,TFM,2026-05-09
@@ -1858,6 +1892,7 @@ South Carolina,Elloree Police Department,Orangeburg County,TFM,2026-01-07
 South Carolina,Estill Police Department,Hampton County,TFM,2026-10-16
 South Carolina,Eutawville Police Department,Orangeburg County,TFM,2025-11-18
 South Carolina,Fairfax Police Department,Allendale County,TFM,2026-09-23
+South Carolina,Florence Regional Aiport Police Department,Florence County,TFM,2026-12-08
 South Carolina,Fort Lawn Police Department,Chester County,TFM,2026-11-16
 South Carolina,Gaston Police Department,Lexington County,TFM,2025-12-11
 South Carolina,Georgetown County Sheriff's Office,Georgetown County,TFM,2025-07-15
@@ -1877,11 +1912,13 @@ South Carolina,Johnston Police Department,Edgefield County,TFM,2026-10-13
 South Carolina,Kershaw County Sheriff's Office,Kershaw County,TFM,2025-04-10
 South Carolina,Lancaster County Sheriff's Office,Lancaster County,TFM,2026-07-27
 South Carolina,Lancaster County Sheriff's Office,Lancaster County,WSO,2025-04-02
+South Carolina,Landrum Police Department,Spartanburg County,TFM,2026-12-10
 South Carolina,Lexington County Sheriff's Department,Lexington County,JEM,2020-06-08
 South Carolina,Lyman Police Department,Spartanburg County,TFM,2026-08-21
 South Carolina,McCormick County Sheriff's Office,McCormick County,WSO,2025-06-25
 South Carolina,Newberry County Sheriff's Office,Newberry County,WSO,2025-06-25
 South Carolina,North Police Department,Orangeburg County,TFM,2026-02-18
+South Carolina,Oconee County Sheriff's Office,Oconee County,TFM,2026-12-02
 South Carolina,Oconee County Sheriff's Office,Oconee County,WSO,2025-03-27
 South Carolina,Olanta Police Department,Florence County,TFM,2025-09-22
 South Carolina,Pelion Police Department,Lexington County,TFM,2025-12-18
@@ -1891,6 +1928,7 @@ South Carolina,Pickens County Sheriff's Office,Pickens County,TFM,2025-05-16
 South Carolina,Pine Ridge Police Department,Lexington County,TFM,2026-04-20
 South Carolina,Ridge Spring Police Department,Saluda County,TFM,2026-04-30
 South Carolina,Ridgeway Police Department,Fairfield County,TFM,2026-02-23
+South Carolina,Saint George Police Department,Dorchester County,TFM,2026-12-14
 South Carolina,Salley Police Department,Aiken County,TFM,2026-03-25
 South Carolina,Santee Police Department,Orangeburg County,TFM,2025-12-16
 South Carolina,Scranton Police Department,Florence County,TFM,2025-07-31
@@ -1905,19 +1943,22 @@ South Carolina,Union County Sheriff's Office,Union County,WSO,2025-06-12
 South Carolina,Wagener Police Department,Aiken County,TFM,2026-06-18
 South Carolina,Wellford Police Department,Spartanburg County,TFM,2026-07-03
 South Carolina,West Union Police Department,Union County,TFM,2026-10-06
+South Carolina,Williston Police Department,Barnwell County,TFM,2026-09-23
 South Carolina,Yemassee Police Department,Hampton County,TFM,2026-06-12
 South Carolina,York County Sheriff's Office,York County,JEM,2020-06-09
 South Dakota,Butte County Sheriff's Office,Butte County,TFM,2026-10-05
 South Dakota,Centerville Police Department,Turner County,TFM,2026-01-26
 South Dakota,Corson County Sheriff's Office,Corson County,TFM,2026-09-04
 South Dakota,Edmunds County Sheriff's Office,Edmunds County,TFM,2026-09-17
-South Dakota,Grant County Sheriff's Office,Grant County,JEM,2026-07-20
 South Dakota,Grant County Sheriff's Office,Grant County,TFM,2026-07-20
+South Dakota,Hamlin County Sheriff's Office,Hamlin County,TFM,2026-12-01
 South Dakota,Hand County Sheriff's Office,Hand County,TFM,2026-10-08
 South Dakota,Hughes County Sheriff's Office,Hughes County,WSO,2025-03-07
+South Dakota,Kingsbury County Sheriff's Office,Kingsbury County,TFM,2026-12-16
 South Dakota,Lake Norden Police Department,Hamlin County,TFM,2026-11-04
 South Dakota,Miller Police Department,Hand County,TFM,2026-10-08
 South Dakota,Minnehaha County Sheriff's Office,Minnehaha County,WSO,2025-03-17
+South Dakota,Moody County Sheriff's Office,Moody County,TFM,2026-11-19
 South Dakota,Pennington County Sheriff's Office,Pennington County,WSO,2026-07-23
 South Dakota,Roberts County Sheriff's Office,Roberts County,TFM,2026-10-26
 South Dakota,South Dakota Department of Corrections,#NA,WSO,2025-08-28
@@ -1925,7 +1966,9 @@ South Dakota,South Dakota Department of Corrections,#NA,JEM,2025-07-25
 South Dakota,South Dakota Division of Criminal Investigation,#N/A,TFM,2025-06-11
 South Dakota,South Dakota Highway Patrol,#N/A,TFM,2025-05-22
 South Dakota,Viborg Police Department,Turner County,TFM,2026-03-28
+Tennessee,22nd Judicial District Drug Task Force,Columbia,TFM,2026-12-07
 Tennessee,23rd Judicial District Attorney's Office,Cheatham County,TFM,2026-08-27
+Tennessee,24th Judicial District Drug Task Force,Benton County,TFM,2026-12-10
 Tennessee,25th Judicial District Drug Task Force,Lauderdale County,TFM,2026-09-30
 Tennessee,Anderson County Sheriff's Office,Anderson County,WSO,2026-07-20
 Tennessee,Bean Station Police Department,Grainger County,TFM,2026-10-09
@@ -1959,9 +2002,10 @@ Tennessee,Cocke County Sheriff's Office,Cocke County,TFM,2026-08-06
 Tennessee,Cocke County Sheriff's Office,Cocke County,WSO,2025-12-12
 Tennessee,Coffee County Sheriff's Office,Coffee County,WSO,2025-07-02
 Tennessee,Coopertown Police Department,Robertson County,TFM,2026-07-20
-Tennessee,Crockett County Sheriff's Office,Crockett County,TFM,2026-07-09
 Tennessee,Crockett County Sheriff's Office,Crockett County,WSO,2026-07-09
+Tennessee,Crockett County Sheriff's Office,Crockett County,TFM,2026-07-09
 Tennessee,Cumberland County Sheriff's Office,Cumberland County,WSO,2025-06-25
+Tennessee,Dandridge Police Department,Jeffeerson County,TFM,2026-12-10
 Tennessee,Decatur County Sheriff's Office,Decatur County,TFM,2026-10-31
 Tennessee,Decatur County Sheriff's Office,Decatur County,WSO,2026-07-29
 Tennessee,Dekalb County Sheriff's Office,Dekalb County,WSO,2025-11-06
@@ -1984,6 +2028,8 @@ Tennessee,Greenbrier Police Department,Robertson County,TFM,2026-05-04
 Tennessee,Greene County Sheriff’s Office,Greene County,JEM,2020-06-09
 Tennessee,Grundy County Constable District 3,Grundy County,TFM,2026-01-07
 Tennessee,Grundy County Sheriff's Office,Grundy County,WSO,2025-07-07
+Tennessee,Hamblen County Constable District 9 and 10,Hamblen,TFM,2026-11-29
+Tennessee,Hamblen County Sheriff's Office,Hamblen County,TFM,2026-12-10
 Tennessee,Hamblen County Sheriff's Office,Hamblen County,WSO,2026-05-09
 Tennessee,Hamilton County Sheriff's Office,Hamilton County,JEM,2025-03-17
 Tennessee,Hancock County Sheriff's Office,Hancock County,WSO,2025-11-24
@@ -2031,6 +2077,7 @@ Tennessee,Madison County Sheriff's Office,Madison County,WSO,2025-07-02
 Tennessee,Marion County Sheriff's Office,Marion County,WSO,2025-11-21
 Tennessee,Marshall County Sheriff's Office,Marshall County,WSO,2026-09-21
 Tennessee,Maury County Sheriff's Office,Maury County,WSO,2026-09-21
+Tennessee,McEwen Police Department,Humphreys County,TFM,2026-12-16
 Tennessee,McKenzie Police Department,Carroll County,TFM,2026-10-26
 Tennessee,McMinn County Sheriff's Office,McMinn County,WSO,2025-07-18
 Tennessee,McNairy County Sheriff's Office,McNairy County,WSO,2026-05-31
@@ -2039,9 +2086,9 @@ Tennessee,Metropolitan Moore County Sheriff's Office,Moore County,WSO,2025-11-06
 Tennessee,Monroe County Constable District 1,Monroe County,TFM,2026-10-05
 Tennessee,Monroe County Constable District 2,Monroe County,TFM,2025-09-22
 Tennessee,Monroe County Constable District 3,Monroe County,TFM,2026-11-03
-Tennessee,Monroe County Sheriff's Office,Monroe County,JEM,2025-08-28
-Tennessee,Monroe County Sheriff's Office,Monroe County,WSO,2026-11-16
 Tennessee,Monroe County Sheriff's Office,Monroe County,TFM,2026-11-16
+Tennessee,Monroe County Sheriff's Office,Monroe County,WSO,2026-11-16
+Tennessee,Monroe County Sheriff's Office,Monroe County,JEM,2025-08-28
 Tennessee,Montgomery County Sheriff's Office,Montgomery County,WSO,2025-10-17
 Tennessee,Morgan County Sheriff's Office,Morgan County,JEM,2025-06-12
 Tennessee,Mosheim Police Department,Greene County,TFM,2025-09-09
@@ -2066,8 +2113,8 @@ Tennessee,Rhea County Sheriff's Office,Rhea County,WSO,2026-09-11
 Tennessee,Roane County Sheriff's Office,Roane County,WSO,2026-09-10
 Tennessee,Robertson County Sheriff's Office,Robertson County,WSO,2025-07-07
 Tennessee,Rutherford County Sheriff's Office,Rutherford County,WSO,2025-08-28
-Tennessee,Scott County Sheriff's Office,Scott County,TFM,2026-09-25
 Tennessee,Scott County Sheriff's Office,Scott County,WSO,2026-09-25
+Tennessee,Scott County Sheriff's Office,Scott County,TFM,2026-09-25
 Tennessee,Scotts Hill Police Department,Henderson County,TFM,2026-09-21
 Tennessee,Sequatchie County Sheriff's Office,Sequatchie County,WSO,2026-01-26
 Tennessee,Sevier County Constable District 5,Sevier County,TFM,2026-03-06
@@ -2094,6 +2141,7 @@ Tennessee,Washington County Sheriff's Office,Washington County,WSO,2025-11-05
 Tennessee,Wayne County Sheriff's Office,Wayne County,WSO,2026-08-19
 Tennessee,Weakley County Sheriff's Office,Wayne County,TFM,2026-09-28
 Tennessee,Weakley County Sheriff's Office,Weakley County,WSO,2026-01-26
+Tennessee,Westmoreland Police Department,Sumner County,TFM,2026-12-07
 Tennessee,White County Sheriff's Office,White County,WSO,2026-08-31
 Tennessee,White Pine Police Department,Jefferson County,TFM,2026-10-07
 Tennessee,Williamson County Sheriff's Office,Williamson County,WSO,2026-06-30
@@ -2135,7 +2183,7 @@ Texas,Benavides Police Department,Duval County,TFM,2026-06-03
 Texas,Bertram Police Department,Burnet County,TFM,2026-03-28
 Texas,Bexar County Constable Precinct 3,Bexar County,TFM,2025-12-12
 Texas,Bexar County Sheriff's Office,Bexar County,WSO,2025-10-17
-Texas,Big Sandy Police Departement,Upshur County,TFM,2025-11-06
+Texas,Big Sandy Police Department,Upshur County,TFM,2025-11-06
 Texas,Bishop Police Department,Nueces County,TFM,2026-06-29
 Texas,Blanco County Constable Precinct 4,Blanco County,TFM,2026-04-07
 Texas,Blanco County Sheriff's Office,Blanco County,JEM,2026-02-23
@@ -2197,6 +2245,7 @@ Texas,Comanche County Sheriff's Office,Comanche County,WSO,2025-11-04
 Texas,Comanche Police Department,Comanche County,TFM,2026-04-20
 Texas,Commerce Police Department,Hunt County,TFM,2026-03-24
 Texas,Concho County Sheriff's Office,Concho County,TFM,2026-05-28
+Texas,Cooke County Sheriff's Office,Cooke County,TFM,2026-12-04
 Texas,Cooke County Sheriff's Office,Cooke County,WSO,2025-07-24
 Texas,Coolidge Police Department,Limestone County,TFM,2026-07-22
 Texas,Corrigan Police Department,Polk County,TFM,2026-03-28
@@ -2205,11 +2254,13 @@ Texas,Crane County Sheriff's Office,Crane County,WSO,2026-10-31
 Texas,Crosby County Sheriff's Office,Crosby County,WSO,2025-08-28
 Texas,Crosbyton Police Department,Crosby County,TFM,2026-07-26
 Texas,Cuero Police Department,DeWitt County,TFM,2025-12-10
+Texas,Culberson County Sheriff's Office,Culberson County,JEM,2026-12-02
 Texas,Cumby Police Department,Hopkins County,TFM,2025-12-12
 Texas,Cuney Police Department,Cherokee County,TFM,2026-08-13
 Texas,"Cut ""N"" Shoot Police Department",Montgomery County,TFM,2026-03-19
 Texas,Dallam County Sheriff's Office,Dallam County,TFM,2025-11-04
 Texas,Dallam County Sheriff's Office,Dallam County,WSO,2025-07-31
+Texas,Dallas County Sheriff's Office,Dallas County,JEM,2026-11-24
 Texas,Dalworthington Gardens Department of Public Safety,Tarrant County,TFM,2026-05-28
 Texas,Dawson County Sheriff's Office,Dawson County,TFM,2026-07-20
 Texas,Dawson County Sheriff's Office,Dawson County,WSO,2026-05-31
@@ -2239,7 +2290,12 @@ Texas,Ector County Sheriff's Office,Ector County,WSO,2025-08-28
 Texas,Edna Police Department,Jackson County,TFM,2026-04-25
 Texas,Edwards County Constable Precinct 1,Edwards County,TFM,2026-05-21
 Texas,Edwards County Sheriff's Office,Edwards County,TFM,2026-02-14
+Texas,El Paso County Sheriff's Office,El Paso,WSO,2026-12-04
 Texas,Electra Police Department,Wichita County,TFM,2026-05-21
+Texas,Ellis County Constable Precinct 1,Ellis County,TFM,2026-11-20
+Texas,Ellis County Constable Precinct 2,Ellis County,TFM,2026-11-20
+Texas,Ellis County Constable Precinct 3,Ellis County,TFM,2026-11-20
+Texas,Ellis County Constable Precinct 4,Ellis County,TFM,2026-11-20
 Texas,Ellis County Sheriff's Office,Ellis County,TFM,2026-10-30
 Texas,Ellis County Sheriff's Office,Ellis County,JEM,2025-04-16
 Texas,Emory Police Department,Rains County,TFM,2026-11-13
@@ -2297,9 +2353,11 @@ Texas,Guadalupe County Constable Precinct 1,Guadalupe County,TFM,2026-04-15
 Texas,Guadalupe County Constable Precinct 4,Guadalupe County,TFM,2026-04-15
 Texas,Guadalupe County Sheriff's Office,Guadalupe County,TFM,2026-10-01
 Texas,Guadalupe County Sheriff's Office,Guadalupe County,JEM,2025-12-02
+Texas,Gunter Police Department,Grayson County,TFM,2026-11-24
 Texas,Hale County Sheriff's Office,Hale County,WSO,2025-08-04
 Texas,Hall County Sheriff's Office,Hall County,TFM,2026-08-11
 Texas,Hallettsville Police Department,Lavaca County,TFM,2026-01-26
+Texas,Hallsville Police Department,Harrison County,TFM,2026-11-20
 Texas,Hamilton County Sheriff's Office,Hamilton County,JEM,2026-06-23
 Texas,Hamilton County Sheriff's Office,Hansford County,WSO,2026-10-13
 Texas,Hamilton County Sheriff's Office,Hamilton County,TFM,2025-04-10
@@ -2331,6 +2389,7 @@ Texas,Howard County Adult Probation,Howard County,TFM,2026-09-30
 Texas,Howard County Sheriff's Office,Howard County,WSO,2025-10-17
 Texas,Howe Police Department,Grayson County,TFM,2026-08-21
 Texas,Hughes Springs Police Department,Cass County,TFM,2026-03-19
+Texas,Hunt County Sheriff's Office,Hunt County,WSO,2026-12-10
 Texas,Huntington Police Department,Angelina County,TFM,2026-02-25
 Texas,Huntsville Police Department,Walker County,TFM,2026-06-18
 Texas,Hutchinson County Sheriff's Office,Hutchinson County,WSO,2026-03-17
@@ -2367,6 +2426,7 @@ Texas,Kaufman County Sheriff's Office,Kaufman County,JEM,2026-01-26
 Texas,Keller Police Department,Tarrant County,WSO,2025-08-28
 Texas,Kendall County Sheriff's Office,Kendall County,WSO,2020-12-23
 Texas,Kenedy County Sheriff's Office,Kenedy County,TFM,2026-02-10
+Texas,Kerens Police Department,Navarro County,TFM,2026-12-01
 Texas,Kerr County Sheriff's Office,Kerr County,TFM,2025-05-08
 Texas,Kerr County Sheriff's Office,Kerr County,JEM,2025-05-02
 Texas,Kerr County Sheriff's Office,Kerr County,WSO,2025-05-02
@@ -2385,7 +2445,7 @@ Texas,La Vernia Police Department,Wilson County,TFM,2026-02-23
 Texas,Lamar County Sheriff's Office,Lamar County,WSO,2025-10-17
 Texas,Lamb County Sheriff's Office,Lamb County,WSO,2025-06-17
 Texas,Lamesa Police Department,Dawson County,TFM,2026-06-09
-Texas,Lampasas County Constable Precinct 1,Lampasas,TFM,2026-07-22
+Texas,Lampasas County Constable Precinct 1,Lampasas County,TFM,2026-07-22
 Texas,Lampasas County Sheriff's Office,Lampasas County,JEM,2026-07-20
 Texas,Lampasas County Sheriff's Office,Lampasas County,TFM,2025-11-18
 Texas,Lampasas County Sheriff's Office,Lampasas County,WSO,2025-07-15
@@ -2395,6 +2455,7 @@ Texas,Lavaca County Sheriff’s Office,Lavaca County,JEM,2020-06-08
 Texas,Lavaca County Sheriff's Office,Lavaca County,WSO,2025-02-24
 Texas,League City Police Department,Galveston County,TFM,2025-09-22
 Texas,Lee County Sheriff's Office,Lee County,WSO,2025-08-28
+Texas,Leon County Sheriff's Office,Leon County,JEM,2026-12-01
 Texas,Leonard Police Department,Fannin County,TFM,2026-02-25
 Texas,Levelland Police Department,Hockley County,TFM,2026-08-07
 Texas,Liberty County Constable Precinct 2,Liberty County,TFM,2026-03-19
@@ -2408,9 +2469,13 @@ Texas,Lindsay Police Department,Cooke County,TFM,2026-05-14
 Texas,Lipscomb County Sheriff's Office,Lipscomb County,WSO,2025-08-28
 Texas,Live Oak County Sheriff's Office,Live Oak County,TFM,2025-10-17
 Texas,Live Oak County Sheriff's Office,Live Oak County,WSO,2025-04-16
-Texas,Llano County Sheriff's Office,Llano County,TFM,2026-11-18
 Texas,Llano County Sheriff's Office,Llano County,JEM,2026-11-18
+Texas,Llano County Sheriff's Office,Llano County,TFM,2026-11-18
+Texas,Lometa Police Department,Lampasas County,TFM,2026-11-24
 Texas,Lone Star Police Department,Morris County,TFM,2026-03-08
+Texas,Lubbock County Constable Precinct 1,Lubbock County,TFM,2026-12-02
+Texas,Lubbock County Constable Precinct 2,Lubbock County,TFM,2026-12-02
+Texas,Lubbock County Constable Precinct 4,Lubbock County,TFM,2026-12-02
 Texas,Lubbock County Sheriff's Office,Lubbock County,JEM,2020-06-08
 Texas,Lynn County Sheriff's Office,Lynn County,TFM,2026-08-26
 Texas,Lynn County Sheriff's Office,Lynn County,WSO,2025-07-02
@@ -2448,6 +2513,7 @@ Texas,Morris County Sheriff's Office,Morris County,TFM,2025-12-02
 Texas,Morris County Sheriff's Office,Morris County,JEM,2025-08-28
 Texas,Motley County Sheriff's Office,Motley County,TFM,2025-08-28
 Texas,Moulton Police Department,Lavaca County,TFM,2025-11-10
+Texas,Mount Enterprise City Marshal,Rusk County,TFM,2026-11-23
 Texas,Muenster Police Department,Cooke County,TFM,2026-10-06
 Texas,Munday Police Department,Knox County,TFM,2026-10-04
 Texas,Mustang Ridge Police Department,Caldwell County,TFM,2026-04-22
@@ -2500,6 +2566,7 @@ Texas,Pearsall Police Department,Frio County,TFM,2026-08-26
 Texas,Pecos County Sheriff's Office,Pecos County,WSO,2025-08-28
 Texas,Pinehurst Police Department,Orange County,TFM,2026-04-15
 Texas,Pineland Police Department,Sabine County,TFM,2026-07-20
+Texas,Plum Grove Police Department,Liberty County,TFM,2026-11-23
 Texas,Point Comfort Police Department,Calhoun County,TFM,2025-11-19
 Texas,Polk County Sheriff's Office,Polk County,WSO,2025-05-06
 Texas,Port Lavaca Police Department,Calhoun County,TFM,2026-07-30
@@ -2537,6 +2604,7 @@ Texas,Rusk County Constable Precinct 4,Rusk County,TFM,2026-08-05
 Texas,Rusk County Constable Precinct 5,Rusk County,TFM,2026-08-01
 Texas,Rusk County Sheriff's Office,Rusk County,TFM,2025-08-28
 Texas,Rusk County Sheriff's Office,Rusk County,WSO,2025-03-05
+Texas,Rusk Police Department,Rusk County,TFM,2026-11-23
 Texas,Sabinal Police Department,Uvalde County,TFM,2026-05-21
 Texas,Sabine County Sheriff's Office,Sabine County,TFM,2025-09-09
 Texas,Sabine County Sheriff's Office,Sabine County,WSO,2025-09-09
@@ -2550,6 +2618,7 @@ Texas,San Saba County Sheriff's Office,San Saba County,TFM,2026-03-13
 Texas,Sandy Oaks City Police Department,Bexar County,TFM,2026-05-18
 Texas,Santa Anna Police Department,Coleman County,TFM,2026-04-05
 Texas,Santa Fe Police Department,Galveston County,TFM,2026-04-20
+Texas,Savoy Police Department,Grayson County,TFM,2026-12-08
 Texas,Schleicher County Sheriff's Office,Schleicher County,WSO,2025-04-02
 Texas,Schulenburg Police Department,Fayette County,TFM,2026-08-05
 Texas,Scurry County Sheriff's Office,Scurry County,WSO,2025-06-25
@@ -2576,6 +2645,7 @@ Texas,Southside Place Police Department,Harris County,TFM,2025-06-13
 Texas,Splendora Police Department,#N/A,TFM,2025-06-13
 Texas,Stagecoach Police Department,Montgomery County,TFM,2026-05-18
 Texas,Stamford Police Department,Jones County,TFM,2026-01-26
+Texas,Starr County Sheriff's Office,Starr County,WSO,2026-11-29
 Texas,Stephens County Sheriff's Office,Stephens County,WSO,2025-10-17
 Texas,Stephenville Police Department,Erath County,TFM,2026-04-25
 Texas,Sterling County Sheriff's Office,Sterling County,TFM,2025-07-23
@@ -2587,6 +2657,7 @@ Texas,Sutton County Sheriff's Office,Sutton County,WSO,2025-03-10
 Texas,Swisher County Sheriff's Office,Swisher County,TFM,2026-11-13
 Texas,Swisher County Sheriff's Office,Swisher County,WSO,2025-08-28
 Texas,Tarrant County Sheriff’s Office,Tarrant County,JEM,2020-06-16
+Texas,Tatum Police Department,Rusk County,TFM,2026-12-04
 Texas,Taylor County Sheriff's Office,Taylor County,WSO,2025-12-02
 Texas,Teague Police Department,Freestone County,TFM,2026-09-17
 Texas,Tenaha Police Department,Shelby County,TFM,2026-01-07
@@ -2632,20 +2703,23 @@ Texas,Victoria County Sheriff’s Office,Victoria County,TFM,2025-07-07
 Texas,Victoria County Sheriff’s Office,Victoria County,WSO,2025-02-26
 Texas,Victoria County Sheriff’s Office,Victoria County,JEM,2020-06-08
 Texas,Vidor Police Department,Orange County,TFM,2026-08-20
-Texas,Von Ormy Police Departmentn,Bexar County,TFM,2026-07-07
+Texas,Von Ormy Police Department,Bexar County,TFM,2026-07-07
 Texas,Wake Village Police Department,Bowie County,TFM,2026-10-31
 Texas,Walker County Constable Pct 3,Walker County,TFM,2025-09-09
 Texas,Walker County Sheriff’s Department,Walker County,JEM,2020-06-09
 Texas,Walker County Sheriff's Office,Walker County,WSO,2025-04-02
 Texas,Waller County Sheriff’s Office,Waller County,WSO,2020-02-12
 Texas,Wallis Police Department,Austin County,TFM,2026-06-23
+Texas,Ward County Sheriff's Office,Ward,WSO,2026-12-02
 Texas,Washington County Sheriff's Office,Washington County,WSO,2025-09-09
 Texas,Weatherford Police Department,Parker County,TFM,2026-09-24
 Texas,Webb County Sheriff's Office,Webb County,JEM,2025-12-02
 Texas,West Orange Police Department,Orange County,TFM,2026-09-15
 Texas,West Police Department,McLennan County,TFM,2026-11-13
+Texas,West Tawakoni Police Department,Hunt County,TFM,2026-12-02
 Texas,Wharton County Sheriff’s Office,Wharton County,JEM,2020-06-09
 Texas,Wharton County Sheriff's Office,Wharton County,WSO,2025-04-02
+Texas,Wharton Police Department,Wharton County,TFM,2026-11-23
 Texas,Wheeler County Sheriff's Office,Wheeler County,WSO,2025-09-09
 Texas,Wichita County Sheriff's Office,Wichita County,TFM,2025-11-04
 Texas,Wichita County Sheriff's Office,Wichita County,WSO,2025-04-16
@@ -2668,9 +2742,9 @@ Texas,Yoakum Police Department,Yoakum County,TFM,2025-11-24
 Texas,Young County Sheriff's Office,Young County,TFM,2026-01-26
 Texas,Zapata County Sheriff's Office,Zapata County,JEM,2025-11-06
 Texas,Zapata County Sheriff's Office,Zapata County,TFM,2025-11-06
-Texas,Zavala County Sheriff's Office,Zavala Couny,JEM,2026-06-23
 Texas,Zavala County Sheriff's Office,Zavala Couny,TFM,2026-06-23
 Texas,Zavala County Sheriff's Office,Zavala Couny,WSO,2026-06-23
+Texas,Zavala County Sheriff's Office,Zavala Couny,JEM,2026-06-23
 Texas,Angelina County Sheriff's Office,Angelina County,TFM,2026-06-17
 Texas,Crosby County Sheriff's Office,Crosby County,TFM,2026-06-17
 Texas,Escobares Police Department,Starr County,TFM,2026-06-17
@@ -2700,16 +2774,13 @@ Virginia,Alleghany County Sheriff's Office,Alleghany County,WSO,2025-06-03
 Virginia,Amherst County Sheriff's Office,Amherst County,TFM,2025-07-29
 Virginia,Appomattox County Sheriff's Office,Appomattox County,TFM,2025-05-13
 Virginia,Bedford County Sheriff's Office,Bedford County,TFM,2025-03-07
-Virginia,Buckingham County Sheriff's Office,Buckingham County,TFM,2025-05-16
 Virginia,Campbell County Sheriff's Office,Campbell County,TFM,2025-05-08
 Virginia,Franklin County Sheriff's Office,Franklin County,TFM,2025-04-23
 Virginia,Frederick County Sheriff's Office,Frederick County,TFM,2025-12-08
-Virginia,Gordonsville Department of Public Safety,Orange County,TFM,2026-05-17
 Virginia,Grayson County Sheriff's Office,Grayson County,TFM,2025-05-08
 Virginia,Greene County Sheriff's Office,Greene County,TFM,2025-05-08
 Virginia,Hopewell County Sheriff's Office,Hopewell County,TFM,2025-06-30
 Virginia,Loudoun County Sheriff's Office,Loudoun County,WSO,2025-03-26
-Virginia,Mecklenburg County Sheriff's Office,Mecklenburg County,TFM,2025-05-13
 Virginia,Page County Sheriff's Office,Page County,TFM,2026-03-19
 Virginia,Richmond County Sheriff's Office,Richmond County,TFM,2025-06-12
 Virginia,Scott County Sheriff's Office,Scott County,TFM,2025-06-11
@@ -2778,7 +2849,7 @@ Wisconsin,Outagamie County Sheriff's Office,Outagamie County,WSO,2025-05-08
 Wisconsin,Sauk County Sheriff's Office,Sauk County,JEM,2026-02-10
 Wisconsin,Sauk County Sheriff's Office,Sauk County,WSO,2025-12-18
 Wisconsin,Sheboygan County Sheriff's Office,Sheboygan County,WSO,2020-02-27
-Wisconsin,Walworth County Sheriff's Office,Walworth County,WSO,2026-02-17
+Wisconsin,Walworth County Sheriff's Office,Walworth County,WSO,2025-06-11
 Wisconsin,Washington County Sheriff's Office,Washington County,WSO,2026-09-26
 Wisconsin,Waukesha County Sheriff's Department,Waukesha County,JEM,2020-06-10
 Wisconsin,Waukesha County Sheriff's Office,Waukesha County,WSO,2025-05-13

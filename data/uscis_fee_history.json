@@ -3,13 +3,14 @@
     "dataset": "USCIS filing-fee history (Federal Register final rules)",
     "source": "U.S. Federal Register (federalregister.gov) -- binding regulatory text",
     "source_url": "https://www.federalregister.gov/",
-    "built": "2026-07-11",
+    "built": "2026-12-22",
     "method": "Fees are read from each final rule's REGULATORY TEXT (8 CFR 103.7(b)(1) for 2004-2016, 8 CFR 106.2 for 2020+), not from preamble prose or tables. Every amount carries the sentence it came from. Forms with per-classification tiers (e.g. I-129) are marked tiered with amount=null -- no base fee is invented.",
     "CRITICAL_2020_rule_never_took_effect": "85 FR 46788 (published 2020-08-03) was enjoined nationwide before its 2020-10-02 effective date and its amounts were NEVER lawful fees. It is listed in rules[] with in_effect=false and is EXCLUDED from every fee timeline. Never present a 2020 amount as a historical USCIS fee.",
+    "court_order_2025": "On 2025-11-12 a federal court (Moody v. Noem, D. Colo.) stayed the investor (EB-5) fees of the 2024 rule and USCIS went back to the pre-April-2024 amounts until the 2026 rule took effect on 2026-11-30. Those four rows carry kind=court_order and cite the USCIS notice, not a Federal Register rule.",
     "validation": "The 2024 extraction reproduces all 15 comparable hand-verified fees in data/uscis_fees_canonical.json exactly, with zero mismatches. Same extractor, same anchors, applied to 2004-2016. Every emitted amount is additionally asserted to appear verbatim in its own source_sentence.",
     "coverage_caveat": "The 2004 and 2007 rules yield far fewer forms (~13) than 2010+ (~50) because their regulatory text lists fewer entries in the form we can read with certainty. This is UNDER-coverage, not error: a form absent from an early snapshot means we did not read a trustworthy amount for it, NOT that it was free or did not exist. Never describe a timeline as that form's complete fee history.",
-    "rules_parsed": 6,
-    "forms_with_a_timeline": 40
+    "rules_parsed": 7,
+    "forms_with_a_timeline": 42
   },
   "rules": [
     {
@@ -72,6 +73,16 @@
       "extraction": "ok",
       "title": "U.S. Citizenship and Immigration Services Fee Schedule and Changes to Certain Other Immigration Benefit Request Requirements",
       "url": "https://www.federalregister.gov/documents/2024/01/31/2024-01427/us-citizenship-and-immigration-services-fee-schedule-and-changes-to-certain-other-immigration"
+    },
+    {
+      "doc": "2026-20016",
+      "published": "2026-09-30",
+      "effective": "2026-11-30",
+      "cite": "91 FR 61940",
+      "in_effect": true,
+      "extraction": "ok",
+      "title": "U.S. Citizenship and Immigration Services Employment-Based Immigrant Visa, Fifth Preference (EB-5) Fee Rule",
+      "url": "https://www.federalregister.gov/documents/2026/09/30/2026-20016/us-citizenship-and-immigration-services-employment-based-immigrant-visa-fifth-preference-eb-5-fee"
     }
   ],
   "fee_snapshots": {
@@ -744,11 +755,6 @@
         "tiered": true,
         "source_sentence": "(8) Fee Remittance for F, J, and M Nonimmigrants (Form I-901). The fee for Form I-901 is:"
       },
-      "I-290B": {
-        "amount": 675,
-        "tiered": false,
-        "source_sentence": "(15) Notice of Appeal or Motion (Form I-290B) filed with ICE SEVP. For a Form I-290B filed with the Student and Exchange Visitor Program (SEVP): $675."
-      },
       "I-90": {
         "amount": 415,
         "tiered": false,
@@ -823,6 +829,11 @@
         "amount": 1050,
         "tiered": false,
         "source_sentence": "(13) Application for Permission to Reapply for Admission into the United States After Deportation or Removal, Form I-212. For filing an application fo [...] s an alien enemy, or an alien who has been removed at government expense: $1,050."
+      },
+      "I-290B": {
+        "amount": 700,
+        "tiered": false,
+        "source_sentence": "(14) Notice of Appeal or Motion, Form I-290B. For appealing a decision under the immigration laws in any type of proceeding over which the Board of Immigration Appeals does not have appellate jurisdiction: $700."
       },
       "I-356": {
         "amount": 25,
@@ -1061,11 +1072,6 @@
         "tiered": true,
         "source_sentence": "(8) Fee Remittance for F, J, and M Nonimmigrants (Form I-901). The fee for Form I-901 is:"
       },
-      "I-290B": {
-        "amount": 675,
-        "tiered": false,
-        "source_sentence": "(15) Notice of Appeal or Motion (Form I-290B) filed with ICE SEVP. For a Form I-290B filed with the Student and Exchange Visitor Program (SEVP): $675."
-      },
       "I-90": {
         "amount": 465,
         "tiered": false,
@@ -1140,6 +1146,11 @@
         "amount": 1175,
         "tiered": false,
         "source_sentence": "(15) Application for Permission to Reapply for Admission into the United States After Deportation or Removal, Form I-212. For filing an application fo [...] s an alien enemy; or an alien who has been removed at Government expense: $1,175."
+      },
+      "I-290B": {
+        "amount": 800,
+        "tiered": false,
+        "source_sentence": "(16) Notice of Appeal or Motion, Form I-290B. For appealing a decision under the immigration laws in any type of proceeding over which the Board of Im [...] sdiction, and for filing a motion to reopen or reconsider a USCIS decision: $800."
       },
       "I-360": {
         "amount": 515,
@@ -1430,6 +1441,43 @@
         "amount": 80,
         "tiered": false,
         "source_sentence": "(2) Genealogy Records Request, Form G-1041A. USCIS will refund the records request fee when it cannot find any file previously identified in response to the index search request. $80."
+      }
+    },
+    "2026-20016": {
+      "I-829": {
+        "amount": 5000,
+        "tiered": false,
+        "source_sentence": "(4) Immigrant Petition by Investor to Remove Conditions on Permanent Resident Status, Form I-829. For a conditional permanent resident who obtained status through qualified investment to remove the conditions on their residence. $5,000."
+      },
+      "I-956": {
+        "amount": null,
+        "tiered": true,
+        "source_sentence": "(66) Application for Regional Center Designation, Form I-956. To request designation as a regional center or to request an amendment to an approved regional center. The fee for this request is provided in paragraph (d) of this section."
+      },
+      "I-956F": {
+        "amount": 42675,
+        "tiered": false,
+        "source_sentence": "(6) Application for Approval of Investment in a Commercial Enterprise, Form I-956F. To request approval or an amendment to each particular investment offering through an associated new commercial enterprise. $42,675."
+      },
+      "I-956G": {
+        "amount": 2165,
+        "tiered": false,
+        "source_sentence": "(7) Regional Center Annual Statement, Form I-956G. To provide updated information and certify that a Regional Center under the Immigrant Investor Prog [...] ained its [[Page 61985]] eligibility, amend or supplement a prior filing. $2,165."
+      },
+      "I-956H": {
+        "amount": null,
+        "tiered": true,
+        "source_sentence": "(69) Bona Fides of Persons Involved with Regional Center Program, Form I-956H. For each person involved with a regional center to attest to their compliance with section 203(b)(5)"
+      },
+      "I-526": {
+        "amount": 7615,
+        "tiered": false,
+        "source_sentence": "(i) Immigrant Petition by Standalone Investor, Form I-526: $7,615."
+      },
+      "I-956K": {
+        "amount": 2165,
+        "tiered": false,
+        "source_sentence": "(9) Registration for Direct and Third-Party Promoters, Form I-956K. For each person acting as a direct or third-party promoter (including migration ag [...] ant investors in connection with a particular capital investment project. $2,165."
       }
     }
   },
@@ -1804,16 +1852,16 @@
         {
           "effective": "2024-04-01",
           "published": "2024-01-31",
-          "amount": 675,
+          "amount": 800,
           "citation": "89 FR 6194",
           "fr_document": "2024-01427",
           "url": "https://www.federalregister.gov/documents/2024/01/31/2024-01427/us-citizenship-and-immigration-services-fee-schedule-and-changes-to-certain-other-immigration",
-          "source_sentence": "(15) Notice of Appeal or Motion (Form I-290B) filed with ICE SEVP. For a Form I-290B filed with the Student and Exchange Visitor Program (SEVP): $675."
+          "source_sentence": "(16) Notice of Appeal or Motion, Form I-290B. For appealing a decision under the immigration laws in any type of proceeding over which the Board of Im [...] sdiction, and for filing a motion to reopen or reconsider a USCIS decision: $800."
         }
       ],
       "first_seen": "2010-11-23",
-      "latest": 675,
-      "pct_change_since_first": 7.1
+      "latest": 800,
+      "pct_change_since_first": 27.0
     },
     "I-360": {
       "changes": [
@@ -1877,11 +1925,30 @@
           "fr_document": "2024-01427",
           "url": "https://www.federalregister.gov/documents/2024/01/31/2024-01427/us-citizenship-and-immigration-services-fee-schedule-and-changes-to-certain-other-immigration",
           "source_sentence": "(i) Immigrant Petition by Standalone Investor, Form I-526: $11,160."
+        },
+        {
+          "effective": "2025-11-12",
+          "published": "2025-11-18",
+          "kind": "court_order",
+          "citation": "Court order, Moody v. Noem (USCIS notice)",
+          "fr_document": null,
+          "url": "https://www.uscis.gov/newsroom/alerts/court-order-on-partial-stay-of-dhs-2024-uscis-fee-rule",
+          "source_sentence": "Current Fee (based on 03/31/24 Fee): Form I-526 $3,675; Form I-829 $3,750; Form I-956F $17,795; Form I-956G $3,035.",
+          "amount": 3675
+        },
+        {
+          "effective": "2026-11-30",
+          "published": "2026-09-30",
+          "amount": 7615,
+          "citation": "91 FR 61940",
+          "fr_document": "2026-20016",
+          "url": "https://www.federalregister.gov/documents/2026/09/30/2026-20016/us-citizenship-and-immigration-services-employment-based-immigrant-visa-fifth-preference-eb-5-fee",
+          "source_sentence": "(i) Immigrant Petition by Standalone Investor, Form I-526: $7,615."
         }
       ],
       "first_seen": "2010-11-23",
-      "latest": 11160,
-      "pct_change_since_first": 644.0
+      "latest": 7615,
+      "pct_change_since_first": 407.7
     },
     "I-539": {
       "changes": [
@@ -2319,11 +2386,30 @@
           "fr_document": "2024-01427",
           "url": "https://www.federalregister.gov/documents/2024/01/31/2024-01427/us-citizenship-and-immigration-services-fee-schedule-and-changes-to-certain-other-immigration",
           "source_sentence": "(53) Petition by Investor to Remove Conditions on Permanent Resident Status, Form I-829. For a conditional permanent resident who obtained status through qualified investment to remove the conditions on their residence. $9,525."
+        },
+        {
+          "effective": "2025-11-12",
+          "published": "2025-11-18",
+          "kind": "court_order",
+          "citation": "Court order, Moody v. Noem (USCIS notice)",
+          "fr_document": null,
+          "url": "https://www.uscis.gov/newsroom/alerts/court-order-on-partial-stay-of-dhs-2024-uscis-fee-rule",
+          "source_sentence": "Current Fee (based on 03/31/24 Fee): Form I-526 $3,675; Form I-829 $3,750; Form I-956F $17,795; Form I-956G $3,035.",
+          "amount": 3750
+        },
+        {
+          "effective": "2026-11-30",
+          "published": "2026-09-30",
+          "amount": 5000,
+          "citation": "91 FR 61940",
+          "fr_document": "2026-20016",
+          "url": "https://www.federalregister.gov/documents/2026/09/30/2026-20016/us-citizenship-and-immigration-services-employment-based-immigrant-visa-fifth-preference-eb-5-fee",
+          "source_sentence": "(4) Immigrant Petition by Investor to Remove Conditions on Permanent Resident Status, Form I-829. For a conditional permanent resident who obtained status through qualified investment to remove the conditions on their residence. $5,000."
         }
       ],
       "first_seen": "2010-11-23",
-      "latest": 9525,
-      "pct_change_since_first": 154.0
+      "latest": 5000,
+      "pct_change_since_first": 33.3
     },
     "I-90": {
       "changes": [
@@ -2560,6 +2646,76 @@
       "first_seen": "2010-11-23",
       "latest": 6,
       "pct_change_since_first": 0.0
+    },
+    "I-956F": {
+      "changes": [
+        {
+          "effective": "2024-04-01",
+          "published": "2024-01-31",
+          "amount": 47695,
+          "citation": "89 FR 6194",
+          "fr_document": "2024-01427",
+          "url": "https://www.federalregister.gov/documents/2024/01/31/2024-01427/us-citizenship-and-immigration-services-fee-schedule-and-changes-to-certain-other-immigration",
+          "source_sentence": "(66) Application for Approval of Investment in a Commercial Enterprise, Form I-956F. To request approval of each particular investment offering through an associated new commercial enterprise. $47,695."
+        },
+        {
+          "effective": "2025-11-12",
+          "published": "2025-11-18",
+          "kind": "court_order",
+          "citation": "Court order, Moody v. Noem (USCIS notice)",
+          "fr_document": null,
+          "url": "https://www.uscis.gov/newsroom/alerts/court-order-on-partial-stay-of-dhs-2024-uscis-fee-rule",
+          "source_sentence": "Current Fee (based on 03/31/24 Fee): Form I-526 $3,675; Form I-829 $3,750; Form I-956F $17,795; Form I-956G $3,035.",
+          "amount": 17795
+        },
+        {
+          "effective": "2026-11-30",
+          "published": "2026-09-30",
+          "amount": 42675,
+          "citation": "91 FR 61940",
+          "fr_document": "2026-20016",
+          "url": "https://www.federalregister.gov/documents/2026/09/30/2026-20016/us-citizenship-and-immigration-services-employment-based-immigrant-visa-fifth-preference-eb-5-fee",
+          "source_sentence": "(6) Application for Approval of Investment in a Commercial Enterprise, Form I-956F. To request approval or an amendment to each particular investment offering through an associated new commercial enterprise. $42,675."
+        }
+      ],
+      "first_seen": "2024-04-01",
+      "latest": 42675,
+      "pct_change_since_first": -10.5
+    },
+    "I-956G": {
+      "changes": [
+        {
+          "effective": "2024-04-01",
+          "published": "2024-01-31",
+          "amount": 4470,
+          "citation": "89 FR 6194",
+          "fr_document": "2024-01427",
+          "url": "https://www.federalregister.gov/documents/2024/01/31/2024-01427/us-citizenship-and-immigration-services-fee-schedule-and-changes-to-certain-other-immigration",
+          "source_sentence": "(67) Regional Center Annual Statement, Form I-956G. To provide updated information and certify that a Regional Center under the Immigrant Investor Program has maintained its eligibility. $4,470."
+        },
+        {
+          "effective": "2025-11-12",
+          "published": "2025-11-18",
+          "kind": "court_order",
+          "citation": "Court order, Moody v. Noem (USCIS notice)",
+          "fr_document": null,
+          "url": "https://www.uscis.gov/newsroom/alerts/court-order-on-partial-stay-of-dhs-2024-uscis-fee-rule",
+          "source_sentence": "Current Fee (based on 03/31/24 Fee): Form I-526 $3,675; Form I-829 $3,750; Form I-956F $17,795; Form I-956G $3,035.",
+          "amount": 3035
+        },
+        {
+          "effective": "2026-11-30",
+          "published": "2026-09-30",
+          "amount": 2165,
+          "citation": "91 FR 61940",
+          "fr_document": "2026-20016",
+          "url": "https://www.federalregister.gov/documents/2026/09/30/2026-20016/us-citizenship-and-immigration-services-employment-based-immigrant-visa-fifth-preference-eb-5-fee",
+          "source_sentence": "(7) Regional Center Annual Statement, Form I-956G. To provide updated information and certify that a Regional Center under the Immigrant Investor Prog [...] ained its [[Page 61985]] eligibility, amend or supplement a prior filing. $2,165."
+        }
+      ],
+      "first_seen": "2024-04-01",
+      "latest": 2165,
+      "pct_change_since_first": -51.6
     },
     "N-300": {
       "changes": [

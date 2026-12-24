@@ -1,35 +1,134 @@
 {
  "_meta": {
-  "title_en": "Immigration litigation tracker — 63 cases, status and dated movement",
-  "title_es": "Rastreador de litigios migratorios — 63 casos, estado y movimiento fechado",
+  "title_en": "Immigration litigation tracker — 66 cases, status and dated movement",
+  "title_es": "Rastreador de litigios migratorios — 66 casos, estado y movimiento fechado",
   "as_of": "2026-12-22",
   "source": "MigrantUSA's own case tracker, maintained from the primary record for each case: the court's order or opinion, the Federal Register document, and the agency's own alert page. Each case entry carries its docket number and court so any row can be checked at the source.",
   "source_url": "https://migrantusa.com/immigration-cases/",
-  "case_count": 63,
-  "event_count": 493,
-  "dated_event_count": 489,
+  "case_count": 66,
+  "event_count": 515,
+  "dated_event_count": 511,
   "anchor_event_count": 4,
   "upcoming_event_count": 0,
   "next_scheduled_date": null,
   "earliest_event": "1997-01-28",
-  "latest_event": "2026-12-21",
-  "months_covered": 36,
+  "latest_event": "2026-12-22",
+  "months_covered": 37,
   "busiest_month": "2026-08",
-  "busiest_month_events": 45,
-  "busiest_month_cases": 22,
+  "busiest_month_events": 46,
+  "busiest_month_cases": 23,
   "quantified_case_count": 6,
   "people_affected_total": 3229724,
   "status_counts": {
-   "in_effect": 21,
-   "active_litigation": 11,
    "injunction_in_effect": 8,
+   "active_litigation": 11,
+   "in_effect": 23,
+   "decided": 11,
    "partially_blocked": 7,
-   "awaiting_decision": 6,
-   "decided": 10
+   "awaiting_decision": 6
   },
   "notes": "Counts describe the cases we track, not the universe of immigration litigation. 'Status' is the case's posture at last check, not a prediction and not legal advice about any individual's situation."
  },
  "cases": [
+  {
+   "id": "hud-section-214-verification-rule",
+   "title_en": "HUD Section 214 verification rule for mixed-status families (final rule — effective date postponed by court order)",
+   "title_es": "Regla de HUD de verificación de la Sección 214 para familias de estatus mixto (regla final — fecha de vigencia aplazada por orden judicial)",
+   "case_name": "Massachusetts Union of Public Housing Tenants v. Turner (and related cases), challenging HUD's final rule Housing and Community Development Act of 1980: Verification of Eligible Status",
+   "docket": "D. Mass. No. 1:26-cv-15176 (related: D. Mass. Nos. 1:26-cv-15218 and 1:26-cv-15223; C.D. Cal. No. 2:26-cv-13392) — challenging HUD final rule FR Doc. 2026-23003, 91 FR 72978 (November 12, 2026); RIN 2501-AE16; HUD Docket No. FR-6524-F-02",
+   "court_en": "U.S. District Court for the District of Massachusetts (Judge Brian E. Murphy); a related case is pending in the U.S. District Court for the Central District of California (Judge Michael W. Fitzgerald)",
+   "court_es": "Tribunal de Distrito de EE. UU. para el Distrito de Massachusetts (juez Brian E. Murphy); un caso relacionado está pendiente en el Tribunal de Distrito de EE. UU. para el Distrito Central de California (juez Michael W. Fitzgerald)",
+   "status": "injunction_in_effect",
+   "status_label_en": "Blocked by injunction",
+   "status_label_es": "Bloqueada por medida cautelar",
+   "what_it_affects_en": "Families in public housing, the Section 8 housing assistance programs, Section 236 (tenants paying below market rent only) and Housing Development Grant low-income units (24 CFR 5.500(a)), especially mixed-status families, in which some members have U.S. citizenship or eligible immigration status and others do not. Under the current rule, a mixed-status family receives prorated assistance based on the number of members whose eligibility has been established. If the final rule takes effect, every household member, regardless of age, would have to submit evidence of citizenship or eligible immigration status, verified through DHS's SAVE system; prorated assistance would last only while the other members' status is pending final verification, unless the family qualifies for continued assistance or a temporary deferral of termination (at most 18 months in total, a limit that does not apply to a family that includes a refugee or an asylum seeker). The rule text set a January 11, 2027 deadline for the required tenant notice and gave tenants in mixed families 90 days from December 14, 2026 (March 14, 2027) to submit evidence; those dates are tied to the postponed effective date.",
+   "what_it_affects_es": "Familias en vivienda pública, los programas de asistencia de vivienda de la Sección 8, la Sección 236 (solo inquilinos que pagan menos que la renta de mercado) y las unidades de bajos ingresos de los Housing Development Grants (24 CFR 5.500(a)), en especial las familias de estatus mixto, en las que algunos miembros tienen ciudadanía estadounidense o estatus migratorio elegible y otros no. Con la regla actual, una familia de estatus mixto recibe asistencia prorrateada según el número de miembros cuya elegibilidad quedó establecida. Si la regla final entra en vigor, cada miembro del hogar, sin importar la edad, tendría que entregar pruebas de ciudadanía o de estatus migratorio elegible, verificadas por el sistema SAVE del DHS; la asistencia prorrateada duraría solo mientras el estatus de los demás miembros está pendiente de verificación final, salvo que la familia califique para asistencia continuada o para un aplazamiento temporal de la terminación (como máximo 18 meses en total, un límite que no aplica a una familia que incluye a un refugiado o a un solicitante de asilo). El texto de la regla fijaba el 11 de enero de 2027 como plazo para el aviso a los inquilinos y daba a los inquilinos de familias mixtas 90 días desde el 14 de diciembre de 2026 (el 14 de marzo de 2027) para entregar pruebas; esas fechas están ligadas a la fecha de vigencia aplazada.",
+   "people_affected": null,
+   "timeline_events": 8,
+   "first_event": "2026-02-20",
+   "latest_event": "2026-12-22",
+   "last_checked": "2026-12-22",
+   "topics": [
+    "benefits",
+    "kyr"
+   ],
+   "url_en": "/immigration-cases/hud-mixed-status-families-verification-rule/",
+   "url_es": "/es/casos-de-inmigracion/regla-hud-verificacion-familias-estatus-mixto/"
+  },
+  {
+   "id": "detention-bond-hearings",
+   "title_en": "Prolonged immigration detention & bond hearings",
+   "title_es": "Detención migratoria prolongada y audiencias de fianza",
+   "case_name": "Genalo v. Black (dismissed); Genalo v. D.C.",
+   "docket": "No. 25-886 (dismissed Sept. 11, 2026, Rule 46); No. 26-379 (petition for certiorari before judgment, filed Sept. 21, 2026)",
+   "court_en": "U.S. Supreme Court (on certiorari to the U.S. Court of Appeals for the Second Circuit)",
+   "court_es": "Corte Suprema de EE.UU. (certiorari del Segundo Circuito)",
+   "status": "active_litigation",
+   "status_label_en": "Active litigation",
+   "status_label_es": "Litigio activo",
+   "what_it_affects_en": "Noncitizens, including lawful permanent residents, who are already physically in the United States and held in mandatory ICE custody under 8 U.S.C. Section 1226(c) for prolonged periods (months to years) while their removal proceedings are pending. This case was meant to decide whether such prolonged detention triggers a constitutional right to an individualized bond hearing and, if so, whether the government must justify continued detention by clear and convincing evidence. Because it was dismissed without a ruling, the Second Circuit decision under review (covering immigration detention in New York, Connecticut, and Vermont) was not disturbed — the government said it would not seek vacatur of it — and the same question is now back before the Supreme Court in a new petition.",
+   "what_it_affects_es": "No ciudadanos, incluidos residentes permanentes legales, que ya están físicamente en EE.UU. y están bajo custodia obligatoria de ICE conforme a 8 U.S.C. § 1226(c) por periodos prolongados (meses o años) mientras se resuelve su proceso de deportación. Este caso iba a decidir si esa detención prolongada genera un derecho constitucional a una audiencia individual de fianza y, de ser así, si el gobierno debe justificar la detención continua con prueba clara y convincente. Como fue desestimado sin un fallo, la decisión del Segundo Circuito que se revisaba (que cubre la detención migratoria en Nueva York, Connecticut y Vermont) no se alteró — el gobierno dijo que no pediría su anulación — y la misma pregunta vuelve a estar ante la Corte Suprema en una nueva petición.",
+   "people_affected": null,
+   "timeline_events": 11,
+   "first_event": "2024",
+   "latest_event": "2026-12-22",
+   "last_checked": "2026-12-22",
+   "topics": [
+    "detention",
+    "kyr"
+   ],
+   "url_en": "/immigration-cases/immigration-detention-bond-hearings/",
+   "url_es": "/es/casos-de-inmigracion/audiencias-fianza-detencion-inmigratoria/"
+  },
+  {
+   "id": "chnv-parole",
+   "title_en": "CHNV humanitarian parole termination",
+   "title_es": "Terminación del parole humanitario CHNV",
+   "case_name": "Svitlana Doe v. Noem (CHNV / humanitarian parole termination)",
+   "docket": "1:25-cv-10495 (D. Mass.); SCOTUS application 24A1079 (Noem v. Doe); 1st Cir. Nos. 26-1314 and 26-1628 (Doe v. Mullin, government appeals of the FRP preliminary injunction, consolidated July 28, 2026)",
+   "court_en": "U.S. District Court for the District of Massachusetts (Judge Indira Talwani); U.S. Supreme Court (emergency stay, No. 24A1079); U.S. Court of Appeals for the First Circuit",
+   "court_es": "Tribunal Federal del Distrito de Massachusetts (jueza Talwani); Corte Suprema (suspensión); Primer Circuito",
+   "status": "in_effect",
+   "status_label_en": "Policy in effect",
+   "status_label_es": "Política en vigor",
+   "what_it_affects_en": "People already in the United States who hold or held humanitarian parole — primarily Cuban, Haitian, Nicaraguan, and Venezuelan (CHNV) parolees, plus beneficiaries of Family Reunification Parole (FRP), Uniting for Ukraine (U4U), Operation Allies Welcome (OAW), Central American Minors (CAM), and military parole-in-place — whose parole and associated work authorization the federal government moved to terminate categorically. CHNV terminations are currently in effect. FRP parole terminations under the December 2025 notice were enjoined; DHS replaced that notice on December 11, 2026, and USCIS will send new 60-day termination notices to parolees whose initial parole period has not expired, except those whose properly filed Form I-485 was received on or before December 11, 2026 and still pending on that date. The government also uses expedited removal, with no hearing before an immigration judge, for people who were paroled at a port of entry, including after the parole ends.",
+   "what_it_affects_es": "Personas que ya están en EE.UU. y tienen o tuvieron parole humanitario — principalmente parolados cubanos, haitianos, nicaragüenses y venezolanos (CHNV), más beneficiarios del Parole de Reunificación Familiar (FRP), Uniting for Ukraine, Operation Allies Welcome, Central American Minors y parole militar — cuyo parole y autorización de empleo el gobierno buscó terminar de forma categórica. Las terminaciones CHNV están en vigor. Las terminaciones del parole FRP del aviso de diciembre de 2025 quedaron suspendidas por orden judicial; el DHS reemplazó ese aviso el 11 de diciembre de 2026, y USCIS enviará nuevos avisos de terminación con plazo de 60 días a quienes no hayan llegado al final de su período inicial de parole, salvo a quienes tengan un Formulario I-485 presentado correctamente, recibido a más tardar el 11 de diciembre de 2026 y pendiente en esa fecha. El gobierno también usa la expulsión acelerada, sin audiencia ante un juez de inmigración, con personas que recibieron parole en un puerto de entrada, incluso después de que el parole termina.",
+   "people_affected": 500000,
+   "timeline_events": 17,
+   "first_event": "2025-03-25",
+   "latest_event": "2026-12-22",
+   "last_checked": "2026-12-22",
+   "topics": [
+    "enforcement",
+    "work-permit"
+   ],
+   "url_en": "/immigration-cases/chnv-humanitarian-parole-termination/",
+   "url_es": "/es/casos-de-inmigracion/terminacion-parole-humanitario-chnv/"
+  },
+  {
+   "id": "adjustment-of-status-memo",
+   "title_en": "Adjustment-of-status discretion memo (PM-602-0199)",
+   "title_es": "Memorando sobre la discreción en el ajuste de estatus (PM-602-0199)",
+   "case_name": "USCIS Policy Memorandum PM-602-0199",
+   "docket": "PM-602-0199; challenged in AAUP v. Mullin, D. Mass. No. 1:26-cv-14527 (filed Oct. 5, 2026)",
+   "court_en": "USCIS policy; challenged in the U.S. District Court for the District of Massachusetts (AAUP v. Mullin)",
+   "court_es": "Política de USCIS; impugnada en el Tribunal Federal del Distrito de Massachusetts (AAUP v. Mullin)",
+   "status": "in_effect",
+   "status_label_en": "Policy in effect",
+   "status_label_es": "Política en vigor",
+   "what_it_affects_en": "Noncitizens physically in the U.S. seeking a green card through adjustment of status (Form I-485) under INA § 245(a) — especially students, temporary workers, tourists and parolees. The memo tells officers to treat adjustment as administrative grace and to decide case by case, weighing all positive and negative factors. It counts as negative factors staying after the purpose of a temporary admission or parole has ended and trying to avoid the ordinary consular process. It recognizes exceptions, including visa categories with dual intent and green card categories where adjustment is the only path. Keeping lawful status in a dual-intent category is not enough by itself to win approval, and neither is having no negative factors. It does not change statutory eligibility.",
+   "what_it_affects_es": "No ciudadanos físicamente en EE.UU. que buscan la green card mediante el ajuste de estatus (Formulario I-485) bajo INA § 245(a) — especialmente estudiantes, trabajadores temporales, turistas y personas con parole. El memorando indica a los oficiales tratar el ajuste como una gracia administrativa y decidir caso por caso, tomando en cuenta todos los factores positivos y negativos. Cuenta como factores negativos quedarse después de que terminó el propósito de una admisión temporal o un parole y tratar de evitar el proceso consular ordinario. Reconoce excepciones, entre ellas las categorías de visa con doble intención (dual intent) y las categorías de green card en las que el ajuste es la única vía. Mantener un estatus legal en una categoría de doble intención no basta por sí solo para la aprobación, y tampoco basta no tener factores negativos. No cambia la elegibilidad establecida por ley.",
+   "people_affected": null,
+   "timeline_events": 6,
+   "first_event": "2026-05-21",
+   "latest_event": "2026-12-22",
+   "last_checked": "2026-12-22",
+   "topics": [
+    "green-card"
+   ],
+   "url_en": "/immigration-cases/adjustment-of-status-memo/",
+   "url_es": "/es/casos-de-inmigracion/memorando-ajuste-de-estatus/"
+  },
   {
    "id": "tps-terminations",
    "title_en": "TPS termination litigation",
@@ -56,6 +155,30 @@
    "url_es": "/es/casos-de-inmigracion/litigio-terminacion-tps/"
   },
   {
+   "id": "h2a-aewr-farmworker-wage-rule",
+   "title_en": "H-2A Farmworker Wage Rule Changes (AEWR) and United Farm Workers v. DOL",
+   "title_es": "Cambios en la regla salarial (AEWR) para trabajadores agrícolas H-2A y United Farm Workers contra el DOL",
+   "case_name": "United Farm Workers v. U.S. Department of Labor (H-2A Adverse Effect Wage Rate methodology rule)",
+   "docket": "No. 1:25-cv-01614 (E.D. Cal.); rule: FR Doc. 2025-19365, RIN 1205-AC24, DOL Docket No. ETA-2025-0008",
+   "court_en": "U.S. District Court for the Eastern District of California (rule issued by the U.S. Department of Labor)",
+   "court_es": "Tribunal de Distrito de EE.UU. para el Distrito Este de California (regla emitida por el Departamento de Trabajo de EE.UU.)",
+   "status": "decided",
+   "status_label_en": "Decided",
+   "status_label_es": "Resuelto",
+   "what_it_affects_en": "The Adverse Effect Wage Rate (AEWR) is the minimum hourly wage floor employers must pay H-2A temporary agricultural workers, and it also influences pay for many U.S. farmworkers who do the same jobs. This rule changes how that floor is calculated: it uses the Bureau of Labor Statistics' Occupational Employment and Wage Statistics (OEWS) survey by state and territory instead of the U.S. Department of Agriculture's Farm Labor Survey, sorts most field and livestock positions into five occupational codes and two skill levels (entry-level and higher-skill), and adds an adjustment factor that can lower the wage when the employer provides free housing. It affects H-2A crop and livestock workers nationwide and the domestic farmworkers whose pay tracks these rates.",
+   "what_it_affects_es": "El Salario de Efecto Adverso (AEWR, por sus siglas en inglés) es el salario mínimo por hora que los empleadores deben pagar a los trabajadores agrícolas temporales H-2A, y también influye en la paga de muchos trabajadores agrícolas de EE.UU. que realizan las mismas labores. Esta regla cambia cómo se calcula ese mínimo: usa la Encuesta de Empleo y Salarios por Ocupación (OEWS) de la Oficina de Estadísticas Laborales (BLS), por estado y territorio, en lugar de la Encuesta de Mano de Obra Agrícola del Departamento de Agricultura (USDA); agrupa la mayoría de los empleos de campo y ganadería en cinco códigos ocupacionales y dos niveles de habilidad (de nivel inicial y de mayor destreza); y añade un factor de ajuste que puede reducir el salario cuando el empleador proporciona vivienda gratuita. Afecta a los trabajadores H-2A de cosecha y ganadería en todo el país y a los trabajadores agrícolas nacionales cuya paga sigue estas tarifas.",
+   "people_affected": null,
+   "timeline_events": 8,
+   "first_event": "2025-10-02",
+   "latest_event": "2026-12-21",
+   "last_checked": "2026-12-22",
+   "topics": [
+    "work-permit"
+   ],
+   "url_en": "/immigration-cases/h2a-farmworker-wage-rule-changes/",
+   "url_es": "/es/casos-de-inmigracion/cambios-en-la-regla-de-salarios-de-trabajadores-agricolas-h2a/"
+  },
+  {
    "id": "ead-automatic-extension-ended",
    "title_en": "DHS Ends the Automatic Extension of Work Permits (EADs)",
    "title_es": "El DHS elimina la extensión automática de los permisos de trabajo (EAD)",
@@ -66,13 +189,13 @@
    "status": "in_effect",
    "status_label_en": "Policy in effect",
    "status_label_es": "Política en vigor",
-   "what_it_affects_en": "People who filed Form I-765 to renew a work permit on or after October 30, 2025 in a category that used to get the extension, such as asylum applicants (c)(8), green card applicants (c)(9) and H-4 spouses. If the new card does not arrive before the old one expires, the person must stop working until it does. Three groups are different: people whose permit was already extended automatically because they filed before that date, people with TPS whose extension comes from a Federal Register notice, and people whose right to work comes from their status, such as certain L-2 spouses with the right note on Form I-94.",
-   "what_it_affects_es": "Las personas que presentaron el Formulario I-765 para renovar un permiso de trabajo el 30 de octubre de 2025 o después en una categoría que antes recibía la extensión, como los solicitantes de asilo (c)(8), los solicitantes de la tarjeta verde (c)(9) y los cónyuges H-4. Si la tarjeta nueva no llega antes de que venza la anterior, la persona debe dejar de trabajar hasta que llegue. Tres grupos son distintos: quienes ya tenían la extensión automática porque presentaron la solicitud antes de esa fecha, las personas con TPS cuya extensión viene de un aviso del Registro Federal, y las personas cuyo derecho a trabajar viene de su estatus, como ciertos cónyuges L-2 con la anotación correcta en el Formulario I-94.",
+   "what_it_affects_en": "People who filed Form I-765 to renew a work permit on or after October 30, 2025 in a category that used to get the extension, such as asylum applicants (c)(8), green card applicants (c)(9) and H-4 spouses. If the new card does not arrive before the old one expires, the person must stop working until it does. Four groups are different: refugees and people already granted asylum, who DHS says may keep working while they keep that status, even after the card expires (this does not cover people whose asylum application is still pending), people whose permit was already extended automatically because they filed before that date, people with TPS whose extension comes from a Federal Register notice, and people whose right to work comes from their status, such as certain L-2 spouses with the right note on Form I-94.",
+   "what_it_affects_es": "Las personas que presentaron el Formulario I-765 para renovar un permiso de trabajo el 30 de octubre de 2025 o después en una categoría que antes recibía la extensión, como los solicitantes de asilo (c)(8), los solicitantes de la tarjeta verde (c)(9) y los cónyuges H-4. Si la tarjeta nueva no llega antes de que venza la anterior, la persona debe dejar de trabajar hasta que llegue. Cuatro grupos son distintos: los refugiados y las personas que ya ganaron el asilo, que según el DHS pueden seguir trabajando mientras conserven ese estatus, aunque venza la tarjeta (esto no cubre a quienes tienen una solicitud de asilo pendiente), quienes ya tenían la extensión automática porque presentaron la solicitud antes de esa fecha, las personas con TPS cuya extensión viene de un aviso del Registro Federal, y las personas cuyo derecho a trabajar viene de su estatus, como ciertos cónyuges L-2 con la anotación correcta en el Formulario I-94.",
    "people_affected": null,
    "timeline_events": 14,
    "first_event": "2025-10-30",
    "latest_event": "2026-12-21",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "work-permit"
    ],
@@ -96,7 +219,7 @@
    "timeline_events": 6,
    "first_event": "2025-03-25",
    "latest_event": "2026-12-18",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "citizenship",
     "naturalization",
@@ -122,7 +245,7 @@
    "timeline_events": 3,
    "first_event": "2025-03-05",
    "latest_event": "2026-12-17",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "enforcement",
     "students"
@@ -131,29 +254,28 @@
    "url_es": "/es/casos-de-inmigracion/uscis-usuarios-de-redes-sociales-en-formularios-de-inmigracion/"
   },
   {
-   "id": "hud-section-214-verification-rule",
-   "title_en": "HUD Section 214 verification rule for mixed-status families (final rule — effective date postponed by court order)",
-   "title_es": "Regla de HUD de verificación de la Sección 214 para familias de estatus mixto (regla final — fecha de vigencia aplazada por orden judicial)",
-   "case_name": "Massachusetts Union of Public Housing Tenants v. Turner (and related cases), challenging HUD's final rule Housing and Community Development Act of 1980: Verification of Eligible Status",
-   "docket": "D. Mass. No. 1:26-cv-15176 (related: D. Mass. Nos. 1:26-cv-15218 and 1:26-cv-15223; C.D. Cal. No. 2:26-cv-13392) — challenging HUD final rule FR Doc. 2026-23003, 91 FR 72978 (November 12, 2026); RIN 2501-AE16; HUD Docket No. FR-6524-F-02",
-   "court_en": "U.S. District Court for the District of Massachusetts (Judge Brian E. Murphy); a related case is pending in the U.S. District Court for the Central District of California (Judge Michael W. Fitzgerald)",
-   "court_es": "Tribunal de Distrito de EE. UU. para el Distrito de Massachusetts (juez Brian E. Murphy); un caso relacionado está pendiente en el Tribunal de Distrito de EE. UU. para el Distrito Central de California (juez Michael W. Fitzgerald)",
-   "status": "injunction_in_effect",
-   "status_label_en": "Blocked by injunction",
-   "status_label_es": "Bloqueada por medida cautelar",
-   "what_it_affects_en": "Families in public housing, the Section 8 housing assistance programs, Section 236 (tenants paying below market rent only) and Housing Development Grant low-income units (24 CFR 5.500(a)), especially mixed-status families, in which some members have U.S. citizenship or eligible immigration status and others do not. Under the current rule, a mixed-status family receives prorated assistance based on the number of members whose eligibility has been established. If the final rule takes effect, every household member, regardless of age, would have to submit evidence of citizenship or eligible immigration status, verified through DHS's SAVE system; prorated assistance would last only while the other members' status is pending final verification, unless the family qualifies for continued assistance or a temporary deferral of termination (at most 18 months in total, a limit that does not apply to a family that includes a refugee or an asylum seeker). The rule text set a January 11, 2027 deadline for the required tenant notice and gave tenants in mixed families 90 days from December 14, 2026 (March 14, 2027) to submit evidence; those dates are tied to the postponed effective date.",
-   "what_it_affects_es": "Familias en vivienda pública, los programas de asistencia de vivienda de la Sección 8, la Sección 236 (solo inquilinos que pagan menos que la renta de mercado) y las unidades de bajos ingresos de los Housing Development Grants (24 CFR 5.500(a)), en especial las familias de estatus mixto, en las que algunos miembros tienen ciudadanía estadounidense o estatus migratorio elegible y otros no. Con la regla actual, una familia de estatus mixto recibe asistencia prorrateada según el número de miembros cuya elegibilidad quedó establecida. Si la regla final entra en vigor, cada miembro del hogar, sin importar la edad, tendría que entregar pruebas de ciudadanía o de estatus migratorio elegible, verificadas por el sistema SAVE del DHS; la asistencia prorrateada duraría solo mientras el estatus de los demás miembros está pendiente de verificación final, salvo que la familia califique para asistencia continuada o para un aplazamiento temporal de la terminación (como máximo 18 meses en total, un límite que no aplica a una familia que incluye a un refugiado o a un solicitante de asilo). El texto de la regla fijaba el 11 de enero de 2027 como plazo para el aviso a los inquilinos y daba a los inquilinos de familias mixtas 90 días desde el 14 de diciembre de 2026 (el 14 de marzo de 2027) para entregar pruebas; esas fechas están ligadas a la fecha de vigencia aplazada.",
-   "people_affected": null,
-   "timeline_events": 7,
-   "first_event": "2026-02-20",
+   "id": "sevis-terminations",
+   "title_en": "SEVIS terminations & student-visa revocations",
+   "title_es": "Terminaciones de SEVIS y revocaciones de visas de estudiante",
+   "case_name": "Presidents' Alliance on Higher Education and Immigration v. Bondi",
+   "docket": "1:25-cv-11109-PBS",
+   "court_en": "U.S. District Court for the District of Massachusetts (Judge Patti B. Saris)",
+   "court_es": "Tribunal Federal del Distrito de Massachusetts (jueza Saris)",
+   "status": "active_litigation",
+   "status_label_en": "Active litigation",
+   "status_label_es": "Litigio activo",
+   "what_it_affects_en": "Affects F-1 international students and Optional Practical Training (OPT) participants physically present in the United States whose SEVIS records were terminated and/or whose student visas were revoked in spring 2025, often without notice or individualized review. The suit is a facial challenge to the underlying federal policies, so its outcome bears on the broader category of international students subject to database-match-based SEVIS terminations.",
+   "what_it_affects_es": "Estudiantes internacionales F-1 y participantes de Optional Practical Training (OPT) que están físicamente en EE.UU. y cuyos registros SEVIS fueron terminados o cuyas visas de estudiante fueron revocadas en la primavera de 2025, a menudo sin aviso ni revisión individual. La demanda es una impugnación de las políticas federales subyacentes, así que su resultado afecta a la categoría más amplia de estudiantes internacionales.",
+   "people_affected": 4700,
+   "timeline_events": 6,
+   "first_event": "2025-04",
    "latest_event": "2026-12-16",
    "last_checked": "2026-12-22",
    "topics": [
-    "benefits",
-    "kyr"
+    "students"
    ],
-   "url_en": "/immigration-cases/hud-mixed-status-families-verification-rule/",
-   "url_es": "/es/casos-de-inmigracion/regla-hud-verificacion-familias-estatus-mixto/"
+   "url_en": "/immigration-cases/sevis-terminations-student-visas/",
+   "url_es": "/es/casos-de-inmigracion/terminaciones-sevis-visas-estudiante/"
   },
   {
    "id": "bia-eoir-restructuring",
@@ -181,6 +303,31 @@
    "url_es": "/es/casos-de-inmigracion/reestructuracion-apelaciones-bia/"
   },
   {
+   "id": "refugee-one-year-detention-policy-vacated",
+   "title_en": "Jean A. v. Mullin: Policy to Detain Refugees Without a Green Card After One Year (canceled, on appeal)",
+   "title_es": "Jean A. contra Mullin: política de detener a refugiados sin green card después de un año (anulada, en apelación)",
+   "case_name": "Jean A. v. Mullin",
+   "docket": "D. Mass. No. 3:26-cv-30031-RGS (Judge Richard G. Stearns)",
+   "court_en": "U.S. District Court for the District of Massachusetts; the notice of appeal goes to the U.S. Court of Appeals for the First Circuit",
+   "court_es": "Corte de Distrito de EE. UU. para el Distrito de Massachusetts; el aviso de apelación va a la Corte de Apelaciones de EE. UU. para el Primer Circuito",
+   "status": "decided",
+   "status_label_en": "Decided",
+   "status_label_es": "Resuelto",
+   "what_it_affects_en": "Refugees in the United States for more than one year who do not have a green card yet, including those whose application (Form I-485) is still pending.",
+   "what_it_affects_es": "Los refugiados que llevan más de un año en Estados Unidos y todavía no tienen la green card, incluidos quienes tienen la solicitud (formulario I-485) pendiente.",
+   "people_affected": null,
+   "timeline_events": 7,
+   "first_event": "2025-12-18",
+   "latest_event": "2026-12-14",
+   "last_checked": "2026-12-22",
+   "topics": [
+    "detention",
+    "asylum"
+   ],
+   "url_en": "/immigration-cases/refugee-admissions-suspension-usrap/",
+   "url_es": "/es/casos-de-inmigracion/suspension-de-admisiones-de-refugiados-usrap/"
+  },
+  {
    "id": "day-one-asylum-bar",
    "title_en": "Day-one asylum suspension (Proclamation 10888)",
    "title_es": "Suspensión del asilo del primer día (Proclamación 10888)",
@@ -197,7 +344,7 @@
    "timeline_events": 10,
    "first_event": "2025-01-20",
    "latest_event": "2026-12-14",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-22",
    "topics": [
     "asylum"
    ],
@@ -221,7 +368,7 @@
    "timeline_events": 7,
    "first_event": "2025-01-17",
    "latest_event": "2026-12-14",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-22",
    "topics": [
     "daca",
     "work-permit"
@@ -246,7 +393,7 @@
    "timeline_events": 21,
    "first_event": "2025-12-02",
    "latest_event": "2026-12-14",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-22",
    "topics": [
     "asylum",
     "benefits"
@@ -330,31 +477,6 @@
    "url_es": "/es/casos-de-inmigracion/acuerdo-flores-limites-a-la-detencion-familiar/"
   },
   {
-   "id": "chnv-parole",
-   "title_en": "CHNV humanitarian parole termination",
-   "title_es": "Terminación del parole humanitario CHNV",
-   "case_name": "Svitlana Doe v. Noem (CHNV / humanitarian parole termination)",
-   "docket": "1:25-cv-10495 (D. Mass.); SCOTUS application 24A1079 (Noem v. Doe); 1st Cir. Nos. 26-1314 and 26-1628 (Doe v. Mullin, government appeals of the FRP preliminary injunction, consolidated July 28, 2026)",
-   "court_en": "U.S. District Court for the District of Massachusetts (Judge Indira Talwani); U.S. Supreme Court (emergency stay, No. 24A1079); U.S. Court of Appeals for the First Circuit",
-   "court_es": "Tribunal Federal del Distrito de Massachusetts (jueza Talwani); Corte Suprema (suspensión); Primer Circuito",
-   "status": "in_effect",
-   "status_label_en": "Policy in effect",
-   "status_label_es": "Política en vigor",
-   "what_it_affects_en": "People already in the United States who hold or held humanitarian parole — primarily Cuban, Haitian, Nicaraguan, and Venezuelan (CHNV) parolees, plus beneficiaries of Family Reunification Parole (FRP), Uniting for Ukraine (U4U), Operation Allies Welcome (OAW), Central American Minors (CAM), and military parole-in-place — whose parole and associated work authorization the federal government moved to terminate categorically. CHNV terminations are currently in effect. FRP parole terminations under the December 2025 notice were enjoined; DHS replaced that notice on December 11, 2026, and USCIS will send new 60-day termination notices to parolees whose initial parole period has not expired, except those whose properly filed Form I-485 was received on or before December 11, 2026 and still pending on that date. The government also uses expedited removal, with no hearing before an immigration judge, for people who were paroled at a port of entry, including after the parole ends.",
-   "what_it_affects_es": "Personas que ya están en EE.UU. y tienen o tuvieron parole humanitario — principalmente parolados cubanos, haitianos, nicaragüenses y venezolanos (CHNV), más beneficiarios del Parole de Reunificación Familiar (FRP), Uniting for Ukraine, Operation Allies Welcome, Central American Minors y parole militar — cuyo parole y autorización de empleo el gobierno buscó terminar de forma categórica. Las terminaciones CHNV están en vigor. Las terminaciones del parole FRP del aviso de diciembre de 2025 quedaron suspendidas por orden judicial; el DHS reemplazó ese aviso el 11 de diciembre de 2026, y USCIS enviará nuevos avisos de terminación con plazo de 60 días a quienes no hayan llegado al final de su período inicial de parole, salvo a quienes tengan un Formulario I-485 presentado correctamente, recibido a más tardar el 11 de diciembre de 2026 y pendiente en esa fecha. El gobierno también usa la expulsión acelerada, sin audiencia ante un juez de inmigración, con personas que recibieron parole en un puerto de entrada, incluso después de que el parole termina.",
-   "people_affected": 500000,
-   "timeline_events": 16,
-   "first_event": "2025-03-25",
-   "latest_event": "2026-12-11",
-   "last_checked": "2026-12-20",
-   "topics": [
-    "enforcement",
-    "work-permit"
-   ],
-   "url_en": "/immigration-cases/chnv-humanitarian-parole-termination/",
-   "url_es": "/es/casos-de-inmigracion/terminacion-parole-humanitario-chnv/"
-  },
-  {
    "id": "benefits-eligibility",
    "title_en": "Immigrant eligibility for public benefits (PRWORA reinterpretation)",
    "title_es": "Elegibilidad de inmigrantes para beneficios públicos (reinterpretación de PRWORA)",
@@ -371,7 +493,7 @@
    "timeline_events": 7,
    "first_event": "2025-07-14",
    "latest_event": "2026-12-11",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "benefits"
    ],
@@ -395,38 +517,13 @@
    "timeline_events": 10,
    "first_event": "2025-04-18",
    "latest_event": "2026-12-09",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-22",
    "topics": [
     "asylum",
     "enforcement"
    ],
    "url_en": "/immigration-cases/third-country-removals/",
    "url_es": "/es/casos-de-inmigracion/expulsiones-a-terceros-paises/"
-  },
-  {
-   "id": "detention-bond-hearings",
-   "title_en": "Prolonged immigration detention & bond hearings",
-   "title_es": "Detención migratoria prolongada y audiencias de fianza",
-   "case_name": "Genalo v. Black (dismissed); Genalo v. D.C.",
-   "docket": "No. 25-886 (dismissed Sept. 11, 2026, Rule 46); No. 26-379 (petition for certiorari before judgment, filed Sept. 21, 2026)",
-   "court_en": "U.S. Supreme Court (on certiorari to the U.S. Court of Appeals for the Second Circuit)",
-   "court_es": "Corte Suprema de EE.UU. (certiorari del Segundo Circuito)",
-   "status": "active_litigation",
-   "status_label_en": "Active litigation",
-   "status_label_es": "Litigio activo",
-   "what_it_affects_en": "Noncitizens, including lawful permanent residents, who are already physically in the United States and held in mandatory ICE custody under 8 U.S.C. Section 1226(c) for prolonged periods (months to years) while their removal proceedings are pending. This case was meant to decide whether such prolonged detention triggers a constitutional right to an individualized bond hearing and, if so, whether the government must justify continued detention by clear and convincing evidence. Because it was dismissed without a ruling, the Second Circuit decision under review (covering immigration detention in New York, Connecticut, and Vermont) was not disturbed — the government said it would not seek vacatur of it — and the same question is now back before the Supreme Court in a new petition.",
-   "what_it_affects_es": "No ciudadanos, incluidos residentes permanentes legales, que ya están físicamente en EE.UU. y están bajo custodia obligatoria de ICE conforme a 8 U.S.C. § 1226(c) por periodos prolongados (meses o años) mientras se resuelve su proceso de deportación. Este caso iba a decidir si esa detención prolongada genera un derecho constitucional a una audiencia individual de fianza y, de ser así, si el gobierno debe justificar la detención continua con prueba clara y convincente. Como fue desestimado sin un fallo, la decisión del Segundo Circuito que se revisaba (que cubre la detención migratoria en Nueva York, Connecticut y Vermont) no se alteró — el gobierno dijo que no pediría su anulación — y la misma pregunta vuelve a estar ante la Corte Suprema en una nueva petición.",
-   "people_affected": null,
-   "timeline_events": 10,
-   "first_event": "2024",
-   "latest_event": "2026-12-08",
-   "last_checked": "2026-12-20",
-   "topics": [
-    "detention",
-    "kyr"
-   ],
-   "url_en": "/immigration-cases/immigration-detention-bond-hearings/",
-   "url_es": "/es/casos-de-inmigracion/audiencias-fianza-detencion-inmigratoria/"
   },
   {
    "id": "expedited-removal-expansion",
@@ -445,7 +542,7 @@
    "timeline_events": 9,
    "first_event": "2025-01-21",
    "latest_event": "2026-12-07",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-22",
    "topics": [
     "enforcement",
     "kyr"
@@ -470,13 +567,39 @@
    "timeline_events": 21,
    "first_event": "2025-06-04",
    "latest_event": "2026-12-04",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "tuition",
     "benefits"
    ],
    "url_en": "/immigration-cases/in-state-tuition-equity/",
    "url_es": "/es/casos-de-inmigracion/matricula-estatal-equidad/"
+  },
+  {
+   "id": "courthouse-and-checkin-arrests",
+   "title_en": "Court Strikes Down ICE Immigration-Courthouse Arrest Policy Nationwide",
+   "title_es": "Un tribunal anula a nivel nacional la política del ICE de arrestos en los tribunales de inmigración",
+   "case_name": "Pablo Sequen v. Albarran",
+   "docket": "N.D. Cal. No. 5:25-cv-06487 (Pitts, J.)",
+   "court_en": "U.S. District Court for the Northern District of California",
+   "court_es": "Tribunal de Distrito de los EE. UU. para el Distrito Norte de California",
+   "status": "decided",
+   "status_label_en": "Decided",
+   "status_label_es": "Resuelto",
+   "what_it_affects_en": "People who attend hearings at immigration courthouses, and people held in ICE short-term holding rooms. The ruling restores the prior rules nationwide: civil immigration arrests in and around immigration courthouses are again barred except in limited circumstances, and ICE's 12-hour cap on short-term detention is reinstated. Neither rule is absolute: ICE's 12-hour policy allows longer holds in exceptional circumstances. It is a court ruling about agency procedure, not a change in immigration eligibility, and both nationwide rulings are on appeal.",
+   "what_it_affects_es": "Las personas que asisten a audiencias en los tribunales de inmigración y las personas retenidas en las salas de detención de corto plazo del ICE. El fallo restablece las reglas anteriores en todo el país: los arrestos civiles de inmigración dentro y en los alrededores de los tribunales de inmigración vuelven a estar prohibidos salvo en circunstancias limitadas, y se restituye el tope del ICE de 12 horas para la detención de corto plazo. Ninguna de las dos reglas es absoluta: la política de 12 horas del ICE permite retenciones más largas en circunstancias excepcionales. Es un fallo judicial sobre el procedimiento de las agencias, no un cambio en la elegibilidad migratoria, y ambos fallos nacionales están en apelación.",
+   "people_affected": null,
+   "timeline_events": 6,
+   "first_event": "2025-07-31",
+   "latest_event": "2026-12-03",
+   "last_checked": "2026-12-22",
+   "topics": [
+    "enforcement",
+    "detention",
+    "kyr"
+   ],
+   "url_en": "/immigration-cases/courthouse-and-check-in-arrests-blocked/",
+   "url_es": "/es/casos-de-inmigracion/arrestos-en-tribunales-y-citas-bloqueados/"
   },
   {
    "id": "texas-sb8-mandatory-287g",
@@ -489,13 +612,13 @@
    "status": "in_effect",
    "status_label_en": "Policy in effect",
    "status_label_es": "Política en vigor",
-   "what_it_affects_en": "People booked into a county jail in Texas. In a county with a jail agreement, trained jail staff can question people about immigration status, serve ICE warrants or process people for ICE, depending on the type of agreement. ICE's list also shows Texas agencies with a task force agreement, which lets trained officers act during patrols and traffic stops. SB 8 does not change who can be arrested under state law or anyone's immigration status.",
-   "what_it_affects_es": "Las personas que ingresan en una cárcel de condado en Texas. En un condado con un acuerdo de cárcel, el personal capacitado puede preguntar por el estatus migratorio, entregar órdenes de ICE o procesar a personas para ICE, según el tipo de acuerdo. La lista de ICE también muestra agencias de Texas con un acuerdo de grupo operativo (task force), que permite a los oficiales capacitados actuar durante patrullajes y paradas de tráfico. La ley SB 8 no cambia quién puede ser arrestado bajo la ley estatal ni el estatus migratorio de nadie.",
+   "what_it_affects_en": "People booked into a county jail in Texas. In a county with a jail agreement, trained jail staff can question people about immigration status, serve ICE warrants or process people for ICE, depending on the type of agreement. ICE's list also shows Texas agencies with a task force agreement, which lets trained officers act during patrols and traffic stops. SB 8 itself does not create a crime or change anyone's immigration status. Another Texas law, SB 4 of 2023, does let state and local police arrest noncitizens for entering Texas from another country outside a legal port of entry, or for being in Texas at any time after being deported, removed or denied entry.",
+   "what_it_affects_es": "Las personas que ingresan en una cárcel de condado en Texas. En un condado con un acuerdo de cárcel, el personal capacitado puede preguntar por el estatus migratorio, entregar órdenes de ICE o procesar a personas para ICE, según el tipo de acuerdo. La lista de ICE también muestra agencias de Texas con un acuerdo de grupo operativo (task force), que permite a los oficiales capacitados actuar durante patrullajes y paradas de tráfico. La SB 8 en sí no crea un delito ni cambia el estatus migratorio de nadie. Otra ley de Texas, la SB 4 de 2023, sí permite que la policía estatal y local arreste a personas no ciudadanas por entrar a Texas desde otro país fuera de un puerto de entrada legal, o por estar en Texas en cualquier momento después de haber sido deportadas, expulsadas o rechazadas en la entrada.",
    "people_affected": null,
    "timeline_events": 5,
    "first_event": "2025-04-01",
    "latest_event": "2026-12-01",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "enforcement",
     "detention"
@@ -532,7 +655,7 @@
    "id": "interior-arrest-bond-circuit-split",
    "title_en": "Bond hearings after interior ICE arrests: circuit split",
    "title_es": "Audiencias de fianza tras arrestos de ICE en el interior: división de circuitos",
-   "case_name": "Rhoney v. Barbosa da Cunha; Guerrero Orellana v. Moniz; Cunha v. Freden; Buele Morocho v. Warden; Lopez Garcia v. Guadian; Buenrostro-Mendez v. Bondi; Lopez-Campos v. Raycraft; Cirrus Rojas v. Olson; Herrera Avila v. Bondi; Rodriguez Vazquez v. Bostock; Santillan Quiroz v. Mullin; Hernandez Alvarez v. Warden",
+   "case_name": "Sukmanowski v. Barbosa da Cunha; Guerrero Orellana v. Moniz; Cunha v. Freden; Buele Morocho v. Warden; Lopez Garcia v. Guadian; Buenrostro-Mendez v. Bondi; Lopez-Campos v. Raycraft; Cirrus Rojas v. Olson; Herrera Avila v. Bondi; Rodriguez Vazquez v. Bostock; Santillan Quiroz v. Mullin; Hernandez Alvarez v. Warden",
    "docket": "U.S. No. 26-104; 1st Cir. Nos. 25-2152, 26-1094; 2d Cir. No. 25-3141; 3d Cir. Nos. 26-1150, 26-1454; 4th Cir. No. 25-7044; 5th Cir. Nos. 25-20496, 26-50183; 7th Cir. No. 25-3127; 8th Cir. No. 25-3248; 9th Cir. No. 25-6842; 10th Cir. No. 26-6019; 11th Cir. No. 25-14065",
    "court_en": "U.S. Courts of Appeals (1st through 11th Circuits); U.S. Supreme Court (certiorari granted October 1, 2026, No. 26-104)",
    "court_es": "Cortes de Apelaciones de EE.UU. (Circuitos 1.º a 11.º); Corte Suprema de EE.UU. (certiorari concedido el 1 de octubre de 2026, n.º 26-104)",
@@ -570,7 +693,7 @@
    "timeline_events": 18,
    "first_event": "2026-04-06",
    "latest_event": "2026-11-24",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-22",
    "topics": [
     "enforcement",
     "kyr"
@@ -595,7 +718,7 @@
    "timeline_events": 6,
    "first_event": "2018-11-29",
    "latest_event": "2026-11-23",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "enforcement",
     "kyr"
@@ -620,7 +743,7 @@
    "timeline_events": 7,
    "first_event": "2025-06-06",
    "latest_event": "2026-11-20",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-22",
    "topics": [
     "green-card",
     "work-permit"
@@ -671,7 +794,7 @@
    "timeline_events": 6,
    "first_event": "2025-10-14",
    "latest_event": "2026-11-18",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "green-card",
     "kyr"
@@ -721,7 +844,7 @@
    "timeline_events": 8,
    "first_event": "2025-07-11",
    "latest_event": "2026-11-06",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "enforcement",
     "kyr"
@@ -746,37 +869,13 @@
    "timeline_events": 7,
    "first_event": "2025-03-14",
    "latest_event": "2026-11-06",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "enforcement",
     "detention"
    ],
    "url_en": "/immigration-cases/alien-enemies-act-removals/",
    "url_es": "/es/casos-de-inmigracion/expulsiones-ley-enemigos-extranjeros/"
-  },
-  {
-   "id": "adjustment-of-status-memo",
-   "title_en": "Adjustment-of-status discretion memo (PM-602-0199)",
-   "title_es": "Memorando sobre la discreción en el ajuste de estatus (PM-602-0199)",
-   "case_name": "USCIS Policy Memorandum PM-602-0199",
-   "docket": "PM-602-0199; challenged in AAUP v. Mullin, D. Mass. No. 1:26-cv-14527 (filed Oct. 5, 2026)",
-   "court_en": "USCIS policy; challenged in the U.S. District Court for the District of Massachusetts (AAUP v. Mullin)",
-   "court_es": "Política de USCIS; impugnada en el Tribunal Federal del Distrito de Massachusetts (AAUP v. Mullin)",
-   "status": "in_effect",
-   "status_label_en": "Policy in effect",
-   "status_label_es": "Política en vigor",
-   "what_it_affects_en": "Noncitizens physically in the U.S. seeking a green card through adjustment of status (Form I-485) under INA § 245(a) — especially students, temporary workers, tourists and parolees. The memo tells officers to treat adjustment as administrative grace and to decide case by case, weighing all positive and negative factors. It counts as negative factors staying after the purpose of a temporary admission or parole has ended and trying to avoid the ordinary consular process. It recognizes exceptions, including visa categories with dual intent and green card categories where adjustment is the only path. Keeping lawful status in a dual-intent category is not enough by itself to win approval, and neither is having no negative factors. It does not change statutory eligibility.",
-   "what_it_affects_es": "No ciudadanos físicamente en EE.UU. que buscan la green card mediante el ajuste de estatus (Formulario I-485) bajo INA § 245(a) — especialmente estudiantes, trabajadores temporales, turistas y personas con parole. El memorando indica a los oficiales tratar el ajuste como una gracia administrativa y decidir caso por caso, tomando en cuenta todos los factores positivos y negativos. Cuenta como factores negativos quedarse después de que terminó el propósito de una admisión temporal o un parole y tratar de evitar el proceso consular ordinario. Reconoce excepciones, entre ellas las categorías de visa con doble intención (dual intent) y las categorías de green card en las que el ajuste es la única vía. Mantener un estatus legal en una categoría de doble intención no basta por sí solo para la aprobación, y tampoco basta no tener factores negativos. No cambia la elegibilidad establecida por ley.",
-   "people_affected": null,
-   "timeline_events": 5,
-   "first_event": "2026-05-21",
-   "latest_event": "2026-11-05",
-   "last_checked": "2026-12-22",
-   "topics": [
-    "green-card"
-   ],
-   "url_en": "/immigration-cases/adjustment-of-status-memo/",
-   "url_es": "/es/casos-de-inmigracion/memorando-ajuste-de-estatus/"
   },
   {
    "id": "gomez-ruiz-california-city-detention-conditions",
@@ -845,7 +944,7 @@
    "timeline_events": 10,
    "first_event": "2025-03-12",
    "latest_event": "2026-10-22",
-   "last_checked": "2026-11-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "enforcement",
     "kyr"
@@ -895,7 +994,7 @@
    "timeline_events": 6,
    "first_event": "2025-01-20",
    "latest_event": "2026-10-20",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "enforcement",
     "kyr"
@@ -954,30 +1053,6 @@
    "url_es": "/es/casos-de-inmigracion/ciudadania-por-nacimiento-corte-suprema/"
   },
   {
-   "id": "h2a-aewr-farmworker-wage-rule",
-   "title_en": "H-2A Farmworker Wage Rule Changes (AEWR) and United Farm Workers v. DOL",
-   "title_es": "Cambios en la regla salarial (AEWR) para trabajadores agrícolas H-2A y United Farm Workers contra el DOL",
-   "case_name": "United Farm Workers v. U.S. Department of Labor (H-2A Adverse Effect Wage Rate methodology rule)",
-   "docket": "No. 1:25-cv-01614 (E.D. Cal.); rule: FR Doc. 2025-19365, RIN 1205-AC24, DOL Docket No. ETA-2025-0008",
-   "court_en": "U.S. District Court for the Eastern District of California (rule issued by the U.S. Department of Labor)",
-   "court_es": "Tribunal de Distrito de EE.UU. para el Distrito Este de California (regla emitida por el Departamento de Trabajo de EE.UU.)",
-   "status": "decided",
-   "status_label_en": "Decided",
-   "status_label_es": "Resuelto",
-   "what_it_affects_en": "The Adverse Effect Wage Rate (AEWR) is the minimum hourly wage floor employers must pay H-2A temporary agricultural workers, and it also influences pay for many U.S. farmworkers who do the same jobs. This rule changes how that floor is calculated: it uses the Bureau of Labor Statistics' Occupational Employment and Wage Statistics (OEWS) survey by state and territory instead of the U.S. Department of Agriculture's Farm Labor Survey, sorts most field and livestock positions into five occupational codes and two skill levels (entry-level and higher-skill), and adds an adjustment factor that can lower the wage when the employer provides free housing. It affects H-2A crop and livestock workers nationwide and the domestic farmworkers whose pay tracks these rates.",
-   "what_it_affects_es": "El Salario de Efecto Adverso (AEWR, por sus siglas en inglés) es el salario mínimo por hora que los empleadores deben pagar a los trabajadores agrícolas temporales H-2A, y también influye en la paga de muchos trabajadores agrícolas de EE.UU. que realizan las mismas labores. Esta regla cambia cómo se calcula ese mínimo: usa la Encuesta de Empleo y Salarios por Ocupación (OEWS) de la Oficina de Estadísticas Laborales (BLS), por estado y territorio, en lugar de la Encuesta de Mano de Obra Agrícola del Departamento de Agricultura (USDA); agrupa la mayoría de los empleos de campo y ganadería en cinco códigos ocupacionales y dos niveles de habilidad (de nivel inicial y de mayor destreza); y añade un factor de ajuste que puede reducir el salario cuando el empleador proporciona vivienda gratuita. Afecta a los trabajadores H-2A de cosecha y ganadería en todo el país y a los trabajadores agrícolas nacionales cuya paga sigue estas tarifas.",
-   "people_affected": null,
-   "timeline_events": 7,
-   "first_event": "2025-10-02",
-   "latest_event": "2026-10-02",
-   "last_checked": "2026-12-22",
-   "topics": [
-    "work-permit"
-   ],
-   "url_en": "/immigration-cases/h2a-farmworker-wage-rule-changes/",
-   "url_es": "/es/casos-de-inmigracion/cambios-en-la-regla-de-salarios-de-trabajadores-agricolas-h2a/"
-  },
-  {
    "id": "pacito-v-trump-refugee-suspension",
    "title_en": "Pacito v. Trump: Court Challenge to the Refugee Admissions (USRAP) Suspension",
    "title_es": "Pacito contra Trump: demanda contra la suspensión de admisiones de refugiados (USRAP)",
@@ -994,7 +1069,7 @@
    "timeline_events": 8,
    "first_event": "2025-01-20",
    "latest_event": "2026-09-25",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "asylum"
    ],
@@ -1018,7 +1093,7 @@
    "timeline_events": 9,
    "first_event": "2025-03-21",
    "latest_event": "2026-09-08",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "detention",
     "kyr"
@@ -1069,7 +1144,7 @@
    "timeline_events": 6,
    "first_event": "1981",
    "latest_event": "2026-08-25",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "naturalization"
    ],
@@ -1093,7 +1168,7 @@
    "timeline_events": 2,
    "first_event": "2026-06-23",
    "latest_event": "2026-08-24",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "naturalization",
     "citizenship"
@@ -1118,12 +1193,37 @@
    "timeline_events": 2,
    "first_event": "2026-06-05",
    "latest_event": "2026-08-04",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "work-permit"
    ],
    "url_en": "/immigration-cases/discretionary-work-permit-restrictions-parolees-deferred-action/",
    "url_es": "/es/casos-de-inmigracion/restricciones-al-permiso-de-trabajo-discrecional-parole-accion-diferida/"
+  },
+  {
+   "id": "louisiana-unlawful-entry-crime",
+   "title_en": "Louisiana Act 670: State Crimes for Unlawful Entry and Reentry",
+   "title_es": "Ley 670 de Luisiana: delitos estatales por entrada y reingreso ilegal",
+   "case_name": "Louisiana Act 670 of 2024 (unlawful entry or reentry)",
+   "docket": "La. R.S. 14:112.11 to 14:112.14",
+   "court_en": "Louisiana Legislature (Act 670 of 2024; effective date set by Act 764 of 2026)",
+   "court_es": "Legislatura de Luisiana (Ley 670 de 2024; fecha de vigencia fijada por la Ley 764 de 2026)",
+   "status": "in_effect",
+   "status_label_en": "Policy in effect",
+   "status_label_es": "Política en vigor",
+   "what_it_affects_en": "Noncitizens in Louisiana. The law counts permanent residents and people with an unexpired student visa, work permit or visitor visa, or who may be here under another federal law, as lawfully present. A first offense carries up to six months in jail, a fine of up to $1,000, or both. A later offense carries one to two years, a fine of up to $10,000, or both. Lawful presence or asylum granted by the federal government, or conduct that does not violate the federal illegal entry law, is a defense. The law does not apply to certain crime victims and witnesses.",
+   "what_it_affects_es": "A las personas no ciudadanas en Luisiana. La ley considera con presencia legal a los residentes permanentes y a quienes tienen una visa de estudiante, un permiso de trabajo o una visa de visitante sin vencer, o pueden estar aquí por otra ley federal. La primera vez puede llevar hasta seis meses de cárcel, una multa de hasta $1,000, o ambas. Las siguientes, de uno a dos años, una multa de hasta $10,000, o ambas. Tener presencia legal o asilo otorgados por el gobierno federal, o una conducta que no viole la ley federal de entrada ilegal, es una defensa. La ley no se aplica a ciertas víctimas y testigos de delitos.",
+   "people_affected": null,
+   "timeline_events": 3,
+   "first_event": "2024-06-18",
+   "latest_event": "2026-08-01",
+   "last_checked": "2026-12-22",
+   "topics": [
+    "enforcement",
+    "kyr"
+   ],
+   "url_en": "/immigration-cases/tennessee-sb-1779-remaining-after-a-removal-order/",
+   "url_es": "/es/casos-de-inmigracion/tennessee-sb-1779-permanecer-tras-una-orden-de-expulsion/"
   },
   {
    "id": "asylum-ead",
@@ -1167,37 +1267,13 @@
    "timeline_events": 5,
    "first_event": "2004",
    "latest_event": "2026-07-11",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "detention",
     "enforcement"
    ],
    "url_en": "/immigration-cases/ice-ankle-monitors-isap-check-in-rules/",
    "url_es": "/es/casos-de-inmigracion/monitores-de-tobillo-de-ice-isap-reglas-de-chequeo/"
-  },
-  {
-   "id": "sevis-terminations",
-   "title_en": "SEVIS terminations & student-visa revocations",
-   "title_es": "Terminaciones de SEVIS y revocaciones de visas de estudiante",
-   "case_name": "Presidents' Alliance on Higher Education and Immigration v. Bondi",
-   "docket": "1:25-cv-11109-PBS",
-   "court_en": "U.S. District Court for the District of Massachusetts (Judge Patti B. Saris)",
-   "court_es": "Tribunal Federal del Distrito de Massachusetts (jueza Saris)",
-   "status": "active_litigation",
-   "status_label_en": "Active litigation",
-   "status_label_es": "Litigio activo",
-   "what_it_affects_en": "Affects F-1 international students and Optional Practical Training (OPT) participants physically present in the United States whose SEVIS records were terminated and/or whose student visas were revoked in spring 2025, often without notice or individualized review. The suit is a facial challenge to the underlying federal policies, so its outcome bears on the broader category of international students subject to database-match-based SEVIS terminations.",
-   "what_it_affects_es": "Estudiantes internacionales F-1 y participantes de Optional Practical Training (OPT) que están físicamente en EE.UU. y cuyos registros SEVIS fueron terminados o cuyas visas de estudiante fueron revocadas en la primavera de 2025, a menudo sin aviso ni revisión individual. La demanda es una impugnación de las políticas federales subyacentes, así que su resultado afecta a la categoría más amplia de estudiantes internacionales.",
-   "people_affected": 4700,
-   "timeline_events": 5,
-   "first_event": "2025-04",
-   "latest_event": "2026-07-09",
-   "last_checked": "2026-12-22",
-   "topics": [
-    "students"
-   ],
-   "url_en": "/immigration-cases/sevis-terminations-student-visas/",
-   "url_es": "/es/casos-de-inmigracion/terminaciones-sevis-visas-estudiante/"
   },
   {
    "id": "asylum-metering",
@@ -1216,7 +1292,7 @@
    "timeline_events": 2,
    "first_event": "2016-11",
    "latest_event": "2026-06-25",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "asylum"
    ],
@@ -1240,39 +1316,13 @@
    "timeline_events": 3,
    "first_event": "2007-01-01",
    "latest_event": "2026-06-23",
-   "last_checked": "2026-09-24",
+   "last_checked": "2026-12-22",
    "topics": [
     "green-card",
     "kyr"
    ],
    "url_en": "/immigration-cases/green-card-holders-reentry-blanche-v-lau/",
    "url_es": "/es/casos-de-inmigracion/residentes-permanentes-reingreso-blanche-v-lau/"
-  },
-  {
-   "id": "courthouse-and-checkin-arrests",
-   "title_en": "Court Strikes Down ICE Immigration-Courthouse Arrest Policy Nationwide",
-   "title_es": "Un tribunal anula a nivel nacional la política del ICE de arrestos en los tribunales de inmigración",
-   "case_name": "Pablo Sequen v. Albarran",
-   "docket": "N.D. Cal. No. 5:25-cv-06487 (Pitts, J.)",
-   "court_en": "U.S. District Court for the Northern District of California",
-   "court_es": "Tribunal de Distrito de los EE. UU. para el Distrito Norte de California",
-   "status": "decided",
-   "status_label_en": "Decided",
-   "status_label_es": "Resuelto",
-   "what_it_affects_en": "People who attend hearings at immigration courthouses, and people held in ICE short-term holding rooms. The ruling restores the prior rules nationwide: civil immigration arrests in and around immigration courthouses are again barred except in limited circumstances, and ICE's 12-hour cap on short-term detention is reinstated. Neither rule is absolute: ICE's 12-hour policy allows longer holds in exceptional circumstances. It is a court ruling about agency procedure, not a change in immigration eligibility, and both nationwide rulings are on appeal.",
-   "what_it_affects_es": "Las personas que asisten a audiencias en los tribunales de inmigración y las personas retenidas en las salas de detención de corto plazo del ICE. El fallo restablece las reglas anteriores en todo el país: los arrestos civiles de inmigración dentro y en los alrededores de los tribunales de inmigración vuelven a estar prohibidos salvo en circunstancias limitadas, y se restituye el tope del ICE de 12 horas para la detención de corto plazo. Ninguna de las dos reglas es absoluta: la política de 12 horas del ICE permite retenciones más largas en circunstancias excepcionales. Es un fallo judicial sobre el procedimiento de las agencias, no un cambio en la elegibilidad migratoria, y ambos fallos nacionales están en apelación.",
-   "people_affected": null,
-   "timeline_events": 5,
-   "first_event": "2025-07-31",
-   "latest_event": "2026-06-23",
-   "last_checked": "2026-12-22",
-   "topics": [
-    "enforcement",
-    "detention",
-    "kyr"
-   ],
-   "url_en": "/immigration-cases/courthouse-and-check-in-arrests-blocked/",
-   "url_es": "/es/casos-de-inmigracion/arrestos-en-tribunales-y-citas-bloqueados/"
   },
   {
    "id": "secure-america-act-enforcement-funding",
@@ -1291,13 +1341,38 @@
    "timeline_events": 3,
    "first_event": "2026-06-04",
    "latest_event": "2026-06-10",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "enforcement",
     "detention"
    ],
    "url_en": "/immigration-cases/secure-america-act-immigration-enforcement-funding/",
    "url_es": "/es/casos-de-inmigracion/ley-secure-america-fondos-para-control-migratorio/"
+  },
+  {
+   "id": "texas-sb4-illegal-entry-reentry",
+   "title_en": "Texas SB 4 (2023): State Crimes for Illegal Entry and Reentry",
+   "title_es": "SB 4 de Texas (2023): delitos estatales por entrada y reingreso ilegal",
+   "case_name": "L.M.L. v. Martin",
+   "docket": "No. 26-50418 (5th Cir.); No. 1:26-cv-01170 (W.D. Tex.)",
+   "court_en": "U.S. Court of Appeals for the Fifth Circuit (from the Western District of Texas, Judge David A. Ezra)",
+   "court_es": "Tribunal de Apelaciones del Quinto Circuito de EE. UU. (desde el Distrito Oeste de Texas, juez David A. Ezra)",
+   "status": "in_effect",
+   "status_label_en": "Policy in effect",
+   "status_label_es": "Política en vigor",
+   "what_it_affects_en": "Noncitizens in Texas. A first entry offense is a Class B misdemeanor: up to 180 days in jail and a fine of up to $2,000. Reentry is a Class A misdemeanor, with up to one year and up to $4,000, and it is a felony in some cases. Lawful presence or asylum granted by the federal government, conduct that does not violate the federal illegal entry law, or DACA approved between June 15, 2012 and July 16, 2021 is a defense to the entry crime. The reentry crime has no such defenses. The lawyers who sued say it covers people who came back with federal permission or who now have a green card.",
+   "what_it_affects_es": "A las personas no ciudadanas en Texas. El primer delito de entrada es un delito menor de clase B: hasta 180 días de cárcel y multa de hasta $2,000. El reingreso es un delito menor de clase A, con hasta un año y hasta $4,000, y en algunos casos es un delito grave (felony). Tener presencia legal o asilo otorgados por el gobierno federal, una conducta que no viole la ley federal de entrada ilegal, o DACA aprobado entre el 15 de junio de 2012 y el 16 de julio de 2021 es una defensa contra el delito de entrada. El delito de reingreso no tiene esas defensas. Los abogados que demandaron dicen que abarca a personas que regresaron con permiso federal o que ahora tienen green card.",
+   "people_affected": null,
+   "timeline_events": 5,
+   "first_event": "2024-02-29",
+   "latest_event": "2026-05-29",
+   "last_checked": "2026-12-22",
+   "topics": [
+    "enforcement",
+    "kyr"
+   ],
+   "url_en": "/immigration-cases/texas-sb-8-mandatory-287g-jail-agreements/",
+   "url_es": "/es/casos-de-inmigracion/texas-sb-8-acuerdos-287g-obligatorios-en-carceles/"
   },
   {
    "id": "cdl-undocumented-scotus-denial",
@@ -1316,7 +1391,7 @@
    "timeline_events": 5,
    "first_event": "2025-08-12",
    "latest_event": "2026-05-26",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "dmv",
     "kyr"
@@ -1341,7 +1416,7 @@
    "timeline_events": 4,
    "first_event": "1997-03-06",
    "latest_event": "2026-04-14",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "work-permit",
     "enforcement"
@@ -1391,7 +1466,7 @@
    "timeline_events": 4,
    "first_event": "2025-01-17",
    "latest_event": "2026-03-04",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "asylum"
    ],
@@ -1490,7 +1565,7 @@
    "timeline_events": 3,
    "first_event": "2025-03-25",
    "latest_event": "2025-10-28",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "naturalization",
     "work-permit"
@@ -1515,7 +1590,7 @@
    "timeline_events": 3,
    "first_event": "2025-01-20",
    "latest_event": "2025-10-20",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "naturalization"
    ],
@@ -1564,7 +1639,7 @@
    "timeline_events": 2,
    "first_event": "2022-10-19",
    "latest_event": "2025-06-13",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-22",
    "topics": [
     "naturalization",
     "citizenship"
@@ -1655,9 +1730,14 @@
    "cases_with_activity": 1
   },
   {
-   "month": "2024-06",
+   "month": "2024-02",
    "events": 1,
    "cases_with_activity": 1
+  },
+  {
+   "month": "2024-06",
+   "events": 2,
+   "cases_with_activity": 2
   },
   {
    "month": "2025-01",
@@ -1716,8 +1796,8 @@
   },
   {
    "month": "2025-12",
-   "events": 14,
-   "cases_with_activity": 12
+   "events": 15,
+   "cases_with_activity": 13
   },
   {
    "month": "2026-01",
@@ -1726,28 +1806,28 @@
   },
   {
    "month": "2026-02",
-   "events": 16,
-   "cases_with_activity": 14
+   "events": 18,
+   "cases_with_activity": 15
   },
   {
    "month": "2026-03",
-   "events": 20,
-   "cases_with_activity": 17
+   "events": 21,
+   "cases_with_activity": 18
   },
   {
    "month": "2026-04",
-   "events": 14,
-   "cases_with_activity": 13
+   "events": 15,
+   "cases_with_activity": 14
   },
   {
    "month": "2026-05",
-   "events": 16,
-   "cases_with_activity": 11
+   "events": 19,
+   "cases_with_activity": 12
   },
   {
    "month": "2026-06",
-   "events": 42,
-   "cases_with_activity": 27
+   "events": 43,
+   "cases_with_activity": 28
   },
   {
    "month": "2026-07",
@@ -1756,8 +1836,8 @@
   },
   {
    "month": "2026-08",
-   "events": 45,
-   "cases_with_activity": 22
+   "events": 46,
+   "cases_with_activity": 23
   },
   {
    "month": "2026-09",
@@ -1776,8 +1856,8 @@
   },
   {
    "month": "2026-12",
-   "events": 32,
-   "cases_with_activity": 19
+   "events": 42,
+   "cases_with_activity": 24
   }
  ]
 }

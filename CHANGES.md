@@ -9,9 +9,57 @@ overwrite it; this file keeps the change itself.
 [`scripts/refresh.py`](scripts/refresh.py). Canonical human-readable version, with
 full context on each entry: <https://migrantusa.com/updates/>
 
-Showing the 40 most recent of 366 recorded changes. Source data as of 2026-12-21.
+Showing the 40 most recent of 372 recorded changes. Source data as of 2026-12-21.
 
 ---
+
+### 2026-12-22 · CORRECTION
+
+**Health plan deadlines for 2027 added for every state, with who loses help paying for a plan on January 1**
+
+Each state's Medicaid page now opens with that marketplace's enrollment dates for 2027. From January 1, 2027, help with the cost is only for US citizens and nationals, green-card holders, Cuban and Haitian entrants and people from Compact of Free Association countries, with the exceptions a state pays for. In Massachusetts, people on automatic payment who do not want the full-price plan have to cancel by December 23, 2026.
+
+Primary source: <https://www.healthcare.gov/keep-or-change-plan/>
+
+### 2026-12-22 · CONSULATES
+
+**Eleven new Venezuela and Nicaragua law guides: pensions, unpaid work benefits, occupied homes, titles, paternity**
+
+Eight guides for Venezuela and three for Nicaragua, each written from the text of the law with its articles, deadlines and courts.
+
+Primary source: <https://faolex.fao.org/docs/pdf/ven219669.pdf>
+
+### 2026-12-22 · ENFORCEMENT
+
+**The Florida site known as "Alligator Alcatraz" stopped operating in June 2026; page corrected**
+
+Our page still gave visiting and mail instructions. It now says the site is closed, how to look for someone who was held there, and what the DHS Inspector General found. Inspection findings were also added to other detention center pages.
+
+Primary source: <https://www.oig.dhs.gov/sites/default/files/assets/2026-09/OIG-26-22-Sep26.pdf>
+
+### 2026-12-22 · CORRECTION
+
+**Public charge: when a child's or relative's benefits can matter, corrected on housing, HUD, SNAP and prenatal pages**
+
+USCIS does not count a household member's benefits as the applicant's own. For applications filed on or after September 18, 2026, it can look at them as evidence of finances if they are the applicant's source of support or if the applicant is legally obligated to support that person.
+
+Primary source: <https://www.uscis.gov/policy-manual/volume-8-part-g-chapter-5>
+
+### 2026-12-22 · DATA
+
+**Professional license rules rechecked by state: Tennessee may report applicants without lawful status**
+
+The table of professional and occupational licenses was read again at each state's law, with corrections for Arkansas, California, Colorado, Illinois, Montana and Oklahoma, among others.
+
+Primary source: <https://publications.tnsosfiles.com/acts/114/pub/pc0955.pdf>
+
+### 2026-12-22 · CORRECTION
+
+**Work rights pages: deadlines to claim unpaid wages and to report retaliation corrected**
+
+Some states give much less time than federal law for unpaid wages, such as 180 days in Texas. A safety retaliation complaint under the federal job safety law has a 30-day limit.
+
+Primary source: <https://www.osha.gov/workers>
 
 ### 2026-12-22 · CORRECTION
 
@@ -284,54 +332,6 @@ Primary source: <https://www.law.cornell.edu/uscode/text/42/1395mmm>
 We compared our most-read Cuba pages with the consulate's current pages, its August 2026 agency list and the official gazette. The consular office in Washington, DC now has extended hours on Mondays, Wednesdays and Fridays. We corrected where a recurso de Alzada is filed: with the same authority that decided the first appeal, which sends it to its superior.
 
 Primary source: <https://misiones.cubaminrex.cu/es/ee.uu/servicios-consulares>
-
-### 2026-12-22 · ENFORCEMENT
-
-**Most-read ICE detention pages rechecked: money, mail, calls, visits and legal help**
-
-We compared our most-read ICE facility pages with ICE's own pages, detention standards and provider sites. Before sending money, check which ID number the facility asks for: not every facility uses the A-number. The Folkston pages now say to call before mailing money, because ICE's page also says mailed money is returned. The legal group Amica takes no new referrals until January 4, 2027.
-
-Primary source: <https://www.ice.gov/detention-facilities>
-
-### 2026-12-22 · CORRECTION
-
-**State ID and driver's license pages for 25 states rechecked: voter registration, data sharing and card markings added**
-
-We compared our pages with state laws, DMV pages and forms. They now say where an application also works as a voter registration application unless the person declines, such as in Vermont, Georgia, Maryland, Massachusetts and West Virginia. Only U.S. citizens can register to vote. The Utah page now says state law requires notice to ICE of criminal records or warrants found through driving privilege card fingerprints.
-
-Primary source: <https://le.utah.gov/xcode/Title53/Chapter3/53-3-S205.5.html>
-
-### 2026-12-22 · PROCEDURES
-
-**Birth, marriage, divorce and death records: every state office page rechecked**
-
-We reread the state vital records pages and order forms on December 21, 2026 and rewrote our pages for all 50 states, Washington, DC and Puerto Rico. They now show the current fees, who may order, which ID each office accepts, including foreign passports and consular IDs where the state lists them, and mail and in-person routes. The birth certificate cost changed in 14 states in our table.
-
-Primary source: <https://www.cdc.gov/nchs/w2w/index.htm>
-
-### 2026-12-22 · CONSULATES
-
-**Consulate directory corrected: Nicaragua, Venezuela, Peru and the Dominican Republic**
-
-We rechecked consulates of five countries on December 21, 2026. The US State Department's list (archived copy of April 30, 2026) names three Nicaraguan offices, not the seven we counted. We found no announcement that any Venezuelan consulate in the US is open for services. Peru has an office in Seattle that our directory was missing.
-
-Primary source: <https://www.gob.pe/consulado-del-peru-en-seattle>
-
-### 2026-12-22 · CONSULATES
-
-**New guides: civil records, divorce, custody and inheritance for Honduras, El Salvador, Nicaragua and the Dominican Republic**
-
-Fifteen new guides explain, from each country's own laws, how people in the US can handle family and civil-record matters back home, such as correcting a birth record, having a US divorce recognized, or claiming an inheritance.
-
-Primary source: <https://www.tsc.gob.hn/web/leyes/LEY-RNP-CON-REFORMAS.pdf>
-
-### 2026-12-21 · CORRECTION
-
-**Tax pages by country and Social Security agreement pages rechecked against treaties and IRS publications**
-
-Pages on taxes for people from 13 countries, and on Social Security agreements, were compared with the treaty texts, IRS publications and SSA pages. Of the Latin American countries we cover, only Chile, Mexico and Venezuela have an income tax treaty with the United States in force.
-
-Primary source: <https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z>
 
 ---
 

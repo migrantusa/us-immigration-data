@@ -12,7 +12,8 @@
     "tps_actions_kept": 294,
     "excluded_non_tps_actions": 214,
     "program_wide_rules": 5,
-    "unclassified_action": 6
+    "unclassified_action": 6,
+    "actions_note": "2026-12-22: \"designation\" is now used only for notices that designate a country. Before, titles such as \"Termination of the Designation of X\" also carried it."
   },
   "countries": {
     "(program-wide)": 5,
@@ -45,11 +46,11 @@
     "Yemen": 8
   },
   "action_totals": {
-    "designation": 223,
     "extension": 210,
-    "redesignation": 44,
+    "redesignation": 47,
     "termination": 40,
     "ead_auto_extension": 39,
+    "designation": 36,
     "correction": 14,
     "continuation": 9,
     "re_registration": 8,
@@ -72,8 +73,7 @@
         "Liberia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -91,8 +91,7 @@
         "Liberia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -128,8 +127,7 @@
         "Bosnia-Herzegovina"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -147,8 +145,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -166,8 +163,7 @@
         "Liberia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -185,8 +181,7 @@
         "Rwanda"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -204,8 +199,7 @@
         "Bosnia-Herzegovina"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -223,8 +217,7 @@
         "Liberia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -242,8 +235,7 @@
         "Rwanda"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -261,8 +253,7 @@
         "Rwanda"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -280,8 +271,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -299,8 +289,7 @@
         "Bosnia-Herzegovina"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -317,7 +306,9 @@
       "countries": [
         "El Salvador"
       ],
-      "actions": [],
+      "actions": [
+        "(unclassified)"
+      ],
       "scope": "country"
     },
     {
@@ -354,8 +345,7 @@
       ],
       "actions": [
         "termination",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -373,8 +363,7 @@
         "Bosnia-Herzegovina"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -392,8 +381,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -556,8 +544,7 @@
       ],
       "actions": [
         "termination",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -593,8 +580,7 @@
         "Bosnia-Herzegovina"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -612,8 +598,7 @@
         "Montserrat"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -631,8 +616,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -668,8 +652,7 @@
         "Sierra Leone"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -687,8 +670,7 @@
         "Sudan"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -706,8 +688,7 @@
         "Burundi"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -722,7 +703,9 @@
       "pdf_url": "https://www.govinfo.gov/content/pkg/FR-1998-11-16/pdf/98-30480.pdf",
       "agency": "Justice Department",
       "countries": [],
-      "actions": [],
+      "actions": [
+        "(unclassified)"
+      ],
       "scope": "program_wide"
     },
     {
@@ -736,7 +719,9 @@
       "pdf_url": "https://www.govinfo.gov/content/pkg/FR-1998-12-08/pdf/X98-31208.pdf",
       "agency": "Justice Department",
       "countries": [],
-      "actions": [],
+      "actions": [
+        "(unclassified)"
+      ],
       "scope": "program_wide"
     },
     {
@@ -786,7 +771,9 @@
       "pdf_url": "https://www.govinfo.gov/content/pkg/FR-1999-02-01/pdf/99-2334.pdf",
       "agency": "Justice Department",
       "countries": [],
-      "actions": [],
+      "actions": [
+        "(unclassified)"
+      ],
       "scope": "program_wide"
     },
     {
@@ -878,8 +865,7 @@
         "Liberia"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -916,8 +902,7 @@
         "Bosnia-Herzegovina"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -935,8 +920,7 @@
         "Montserrat"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -954,8 +938,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1031,8 +1014,7 @@
       ],
       "actions": [
         "termination",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1068,8 +1050,7 @@
         "Honduras"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1087,8 +1068,7 @@
         "Nicaragua"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1180,8 +1160,7 @@
         "Montserrat"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1199,8 +1178,7 @@
         "Sierra Leone"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1218,8 +1196,7 @@
         "Sudan"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1237,8 +1214,7 @@
         "Burundi"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1256,8 +1232,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1275,8 +1250,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1291,7 +1265,9 @@
       "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2000-12-28/pdf/00-33046.pdf",
       "agency": "Justice Department",
       "countries": [],
-      "actions": [],
+      "actions": [
+        "(unclassified)"
+      ],
       "scope": "program_wide"
     },
     {
@@ -1305,7 +1281,9 @@
       "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2001-01-26/pdf/01-2412.pdf",
       "agency": "Justice Department",
       "countries": [],
-      "actions": [],
+      "actions": [
+        "(unclassified)"
+      ],
       "scope": "program_wide"
     },
     {
@@ -1359,8 +1337,7 @@
         "Honduras"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1378,8 +1355,7 @@
         "Nicaragua"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1416,8 +1392,7 @@
         "Montserrat"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1435,8 +1410,7 @@
         "Sudan"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1454,8 +1428,7 @@
         "Burundi"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1473,8 +1446,7 @@
         "Sierra Leone"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1511,8 +1483,7 @@
         "Angola"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1530,8 +1501,7 @@
         "Nicaragua"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1549,8 +1519,7 @@
         "Honduras"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1589,8 +1558,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1608,8 +1576,7 @@
         "Montserrat"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1627,8 +1594,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1646,8 +1612,7 @@
         "Burundi"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1665,8 +1630,7 @@
         "Sudan"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1702,8 +1666,7 @@
         "Sierra Leone"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1721,8 +1684,7 @@
         "Angola"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -1741,8 +1703,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1761,8 +1722,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1780,8 +1740,7 @@
         "Montserrat"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1800,8 +1759,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1819,8 +1777,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1838,8 +1795,7 @@
         "Liberia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1858,8 +1814,7 @@
       ],
       "actions": [
         "termination",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1877,8 +1832,7 @@
         "Burundi"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1896,8 +1850,7 @@
         "Sudan"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1916,8 +1869,7 @@
       ],
       "actions": [
         "termination",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1935,8 +1887,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -1955,7 +1906,7 @@
       ],
       "actions": [
         "termination",
-        "designation"
+        "redesignation"
       ],
       "scope": "country"
     },
@@ -1974,7 +1925,7 @@
       ],
       "actions": [
         "termination",
-        "designation",
+        "redesignation",
         "correction"
       ],
       "scope": "country"
@@ -1993,8 +1944,7 @@
         "Burundi"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2012,8 +1962,8 @@
         "Sudan"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "redesignation",
+        "extension"
       ],
       "scope": "country"
     },
@@ -2032,8 +1982,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2052,8 +2001,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2110,8 +2058,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2149,8 +2096,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2168,8 +2114,7 @@
         "Liberia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2188,7 +2133,6 @@
       ],
       "actions": [
         "extension",
-        "designation",
         "correction"
       ],
       "scope": "country"
@@ -2207,8 +2151,7 @@
         "Sudan"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2226,8 +2169,7 @@
         "Burundi"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2246,8 +2188,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2266,8 +2207,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2287,7 +2227,6 @@
       "actions": [
         "ead_auto_extension",
         "extension",
-        "designation",
         "correction"
       ],
       "scope": "country"
@@ -2308,7 +2247,6 @@
       "actions": [
         "ead_auto_extension",
         "extension",
-        "designation",
         "correction"
       ],
       "scope": "country"
@@ -2328,8 +2266,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2367,8 +2304,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2387,8 +2323,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2408,8 +2343,7 @@
       "actions": [
         "termination",
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2428,8 +2362,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2448,8 +2381,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2468,8 +2400,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2488,8 +2419,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2509,8 +2439,7 @@
       "actions": [
         "termination",
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2529,8 +2458,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2549,8 +2477,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2568,8 +2495,7 @@
         "Honduras"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2587,8 +2513,7 @@
         "Nicaragua"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2606,8 +2531,7 @@
         "El Salvador"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2685,8 +2609,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2704,8 +2627,7 @@
         "Sudan"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2742,8 +2664,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2762,8 +2683,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2782,8 +2702,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2819,8 +2738,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2859,8 +2777,7 @@
       "actions": [
         "ead_auto_extension",
         "re_registration",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2897,8 +2814,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2917,8 +2833,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2937,8 +2852,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2957,8 +2871,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -2978,7 +2891,6 @@
       "actions": [
         "ead_auto_extension",
         "extension",
-        "designation",
         "correction"
       ],
       "scope": "country"
@@ -3052,8 +2964,7 @@
         "Haiti"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3128,8 +3039,7 @@
         "Honduras"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3147,8 +3057,7 @@
         "Nicaragua"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3166,8 +3075,7 @@
         "El Salvador"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3204,8 +3112,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3223,8 +3130,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3242,8 +3148,7 @@
         "Haiti"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3280,8 +3185,7 @@
         "Sudan"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3318,8 +3222,7 @@
         "Honduras"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3337,8 +3240,7 @@
         "Nicaragua"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3429,8 +3331,7 @@
         "El Salvador"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3448,8 +3349,7 @@
         "El Salvador"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3467,8 +3367,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3524,8 +3423,7 @@
         "Haiti"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3561,8 +3459,7 @@
         "Sudan"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3599,8 +3496,7 @@
         "Guinea"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3618,8 +3514,7 @@
         "Liberia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3637,8 +3532,7 @@
         "Sierra Leone"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3656,8 +3550,7 @@
         "Nicaragua"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3675,8 +3568,7 @@
         "Honduras"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3694,8 +3586,7 @@
         "El Salvador"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3733,8 +3624,7 @@
       ],
       "actions": [
         "termination",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3753,8 +3643,7 @@
       ],
       "actions": [
         "termination",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3773,8 +3662,7 @@
       ],
       "actions": [
         "termination",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3792,8 +3680,7 @@
         "Nepal"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3830,8 +3717,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3850,8 +3736,7 @@
       ],
       "actions": [
         "ead_auto_extension",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3869,8 +3754,7 @@
         "Haiti"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3906,8 +3790,7 @@
         "Sudan"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -3925,8 +3808,7 @@
         "Honduras"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -3944,8 +3826,7 @@
         "Nicaragua"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -3963,8 +3844,7 @@
         "El Salvador"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -3982,8 +3862,7 @@
         "Haiti"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -4001,8 +3880,7 @@
         "El Salvador"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -4020,8 +3898,7 @@
         "Syria"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -4039,8 +3916,7 @@
         "Nepal"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -4058,8 +3934,7 @@
         "Honduras"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -4077,8 +3952,7 @@
         "Yemen"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -4096,8 +3970,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -4118,8 +3991,7 @@
         "Sudan"
       ],
       "actions": [
-        "continuation",
-        "designation"
+        "continuation"
       ],
       "scope": "country"
     },
@@ -4140,8 +4012,7 @@
         "Sudan"
       ],
       "actions": [
-        "continuation",
-        "designation"
+        "continuation"
       ],
       "scope": "country"
     },
@@ -4159,8 +4030,7 @@
         "South Sudan"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -4179,8 +4049,7 @@
         "Nepal"
       ],
       "actions": [
-        "continuation",
-        "designation"
+        "continuation"
       ],
       "scope": "country"
     },
@@ -4200,7 +4069,6 @@
       ],
       "actions": [
         "continuation",
-        "designation",
         "correction"
       ],
       "scope": "country"
@@ -4219,8 +4087,7 @@
         "Syria"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -4243,8 +4110,7 @@
         "Sudan"
       ],
       "actions": [
-        "continuation",
-        "designation"
+        "continuation"
       ],
       "scope": "country"
     },
@@ -4262,8 +4128,7 @@
         "Yemen"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -4281,8 +4146,7 @@
         "Somalia"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -4300,8 +4164,7 @@
         "South Sudan"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -4324,8 +4187,7 @@
         "Sudan"
       ],
       "actions": [
-        "continuation",
-        "designation"
+        "continuation"
       ],
       "scope": "country"
     },
@@ -4476,7 +4338,6 @@
       ],
       "actions": [
         "extension",
-        "designation",
         "correction"
       ],
       "scope": "country"
@@ -4500,8 +4361,7 @@
         "Sudan"
       ],
       "actions": [
-        "continuation",
-        "designation"
+        "continuation"
       ],
       "scope": "country"
     },
@@ -4524,8 +4384,7 @@
         "Sudan"
       ],
       "actions": [
-        "continuation",
-        "designation"
+        "continuation"
       ],
       "scope": "country"
     },
@@ -4693,8 +4552,7 @@
         "Venezuela"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -4736,8 +4594,7 @@
         "Sudan"
       ],
       "actions": [
-        "continuation",
-        "designation"
+        "continuation"
       ],
       "scope": "country"
     },
@@ -4831,8 +4688,7 @@
       ],
       "actions": [
         "rescission",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -4851,8 +4707,7 @@
       ],
       "actions": [
         "rescission",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -4871,8 +4726,7 @@
       ],
       "actions": [
         "rescission",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -4891,8 +4745,7 @@
       ],
       "actions": [
         "rescission",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -5069,8 +4922,7 @@
       ],
       "actions": [
         "re_registration",
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -5220,8 +5072,7 @@
         "El Salvador"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -5239,8 +5090,7 @@
         "Venezuela"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -5258,8 +5108,7 @@
         "Sudan"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -5277,8 +5126,7 @@
         "Ukraine"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -5314,8 +5162,7 @@
         "Venezuela"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5351,8 +5198,7 @@
         "South Sudan"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -5370,8 +5216,7 @@
         "Afghanistan"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5389,8 +5234,7 @@
         "Cameroon"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5408,8 +5252,7 @@
         "Nepal"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5427,8 +5270,7 @@
         "Haiti"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5446,8 +5288,7 @@
         "Honduras"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5465,8 +5306,7 @@
         "Nicaragua"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5484,8 +5324,7 @@
         "Venezuela"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5503,8 +5342,7 @@
         "Syria"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5522,8 +5360,7 @@
         "South Sudan"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5541,8 +5378,7 @@
         "Myanmar (Burma)"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5560,8 +5396,7 @@
         "Haiti"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5579,8 +5414,7 @@
         "Ethiopia"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5598,8 +5432,7 @@
         "Somalia"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5617,8 +5450,7 @@
         "Yemen"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5636,8 +5468,7 @@
         "Lebanon"
       ],
       "actions": [
-        "extension",
-        "designation"
+        "extension"
       ],
       "scope": "country"
     },
@@ -5655,8 +5486,7 @@
         "Lebanon"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     },
@@ -5674,8 +5504,7 @@
         "Sudan"
       ],
       "actions": [
-        "termination",
-        "designation"
+        "termination"
       ],
       "scope": "country"
     }

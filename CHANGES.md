@@ -9,9 +9,29 @@ overwrite it; this file keeps the change itself.
 [`scripts/refresh.py`](scripts/refresh.py). Canonical human-readable version, with
 full context on each entry: <https://migrantusa.com/updates/>
 
-Showing the 40 most recent of 372 recorded changes. Source data as of 2026-12-21.
+Showing the 40 most recent of 375 recorded changes. Source data as of 2026-12-21.
 
 ---
+
+### 2026-12-23 · CONSULATES
+
+**Six more law guides: being sued back home while you live in the US, appealing a Cuban government decision, a co-owned home, a relative detained in Nicaragua**
+
+Lawsuit guides for Cuba, Venezuela and Nicaragua, two more for Cuba and one for Nicaragua. Where the law is unclear about how to count a deadline, the page says so and uses the shorter time.
+
+### 2026-12-23 · CONSULATES
+
+**Six new law guides for Cuba, Venezuela and Nicaragua: a relative detained in Cuba, criminal records, adoption, donating a home, a missing relative**
+
+Three guides for Cuba, two for Venezuela and one for Nicaragua, written from the text of each law with its articles and deadlines. In a Venezuelan adoption under the Hague Convention, USCIS says to wait until Form I-800 is provisionally approved before adopting.
+
+### 2026-12-23 · CORRECTION
+
+**Missed hearing and voluntary departure pages corrected: notices sent to an old address, and the 60-day passport limit**
+
+A hearing notice mailed to the last address you gave the court counts, even if you moved. If a judge grants voluntary departure before the case ends and the passport is not ready, it must be shown to DHS within 60 days unless DHS extends that time; if not, the removal order takes effect.
+
+Primary source: <https://www.ecfr.gov/current/title-8/section-1240.26>
 
 ### 2026-12-22 · CORRECTION
 
@@ -308,30 +328,6 @@ Primary source: <https://www.govinfo.gov/content/pkg/USCOURTS-ca11-25-14203/pdf/
 We rechecked tuition laws, state aid and scholarship rules. The pages now say that the FAFSA privacy notice allows sharing with enforcement agencies when a form indicates a violation or potential violation of law, and that the form also collects data from parents or a spouse. We also corrected Nevada deadlines, Florida's two-step proof of status and the scholarships that require a four-year school.
 
 Primary source: <https://studentaid.gov/notices/privacy>
-
-### 2026-12-22 · TAXES
-
-**State income tax pages rechecked: new top rates, credits that require an SSN, and child credits that accept an ITIN**
-
-We rechecked rates, filing rules and credits against state revenue agencies and statutes. Changes include Maine's 2% surcharge on taxable income over $1 million (lower for married people filing separately), Kansas credits that require a Social Security number, and North Carolina's 3.49% rate from 2027. Each state now shows the date we checked it.
-
-Primary source: <https://legislature.maine.gov/statutes/36/title36sec5111.html>
-
-### 2026-12-22 · CORRECTION
-
-**Guides by immigration status, unemployment, visa lottery and scam pages rechecked**
-
-We rechecked these pages against federal law and agency guidance. Corrections include: Medicare is now limited to certain statuses, with a January 4, 2027 date for some people already enrolled; FHA home loans no longer accept refugees or asylees who are not yet permanent residents; and the official Diversity Visa entry fee is $1, not free.
-
-Primary source: <https://www.law.cornell.edu/uscode/text/42/1395mmm>
-
-### 2026-12-22 · CONSULATES
-
-**Cuba consular pages rechecked: extended hours, agency list, current fees and where appeals are filed**
-
-We compared our most-read Cuba pages with the consulate's current pages, its August 2026 agency list and the official gazette. The consular office in Washington, DC now has extended hours on Mondays, Wednesdays and Fridays. We corrected where a recurso de Alzada is filed: with the same authority that decided the first appeal, which sends it to its superior.
-
-Primary source: <https://misiones.cubaminrex.cu/es/ee.uu/servicios-consulares>
 
 ---
 

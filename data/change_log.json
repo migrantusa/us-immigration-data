@@ -67,6 +67,40 @@
    "source_url": "https://www.uscis.gov/i-539"
   },
   {
+   "date": "2026-12-23",
+   "precision": "day",
+   "category": "consulates",
+   "title_en": "Six more law guides: being sued back home while you live in the US, appealing a Cuban government decision, a co-owned home, a relative detained in Nicaragua",
+   "title_es": "Seis guías más: una demanda en su país mientras vive en EE. UU., recurrir una decisión del gobierno cubano, una vivienda en copropiedad, un familiar detenido en Nicaragua",
+   "summary_en": "Lawsuit guides for Cuba, Venezuela and Nicaragua, two more for Cuba and one for Nicaragua. Where the law is unclear about how to count a deadline, the page says so and uses the shorter time.",
+   "summary_es": "Guías sobre demandas en Cuba, Venezuela y Nicaragua, dos más de Cuba y una de Nicaragua. Cuando la ley no deja claro cómo contar un plazo, la página lo dice y usa el más corto.",
+   "link_en": "/consulates/procedures-by-country/",
+   "link_es": "/es/consulados/tramites-por-pais/"
+  },
+  {
+   "date": "2026-12-23",
+   "precision": "day",
+   "category": "consulates",
+   "title_en": "Six new law guides for Cuba, Venezuela and Nicaragua: a relative detained in Cuba, criminal records, adoption, donating a home, a missing relative",
+   "title_es": "Seis guías nuevas de Cuba, Venezuela y Nicaragua: un familiar detenido en Cuba, antecedentes penales, adopción, donar una casa, un familiar desaparecido",
+   "summary_en": "Three guides for Cuba, two for Venezuela and one for Nicaragua, written from the text of each law with its articles and deadlines. In a Venezuelan adoption under the Hague Convention, USCIS says to wait until Form I-800 is provisionally approved before adopting.",
+   "summary_es": "Tres guías de Cuba, dos de Venezuela y una de Nicaragua, escritas a partir del texto de cada ley con sus artículos y plazos. En una adopción venezolana bajo el Convenio de La Haya, USCIS dice que hay que esperar la aprobación provisional del Formulario I-800 antes de adoptar.",
+   "link_en": "/consulates/procedures-by-country/",
+   "link_es": "/es/consulados/tramites-por-pais/"
+  },
+  {
+   "date": "2026-12-23",
+   "precision": "day",
+   "category": "correction",
+   "title_en": "Missed hearing and voluntary departure pages corrected: notices sent to an old address, and the 60-day passport limit",
+   "title_es": "Corregidas las páginas de audiencia perdida y salida voluntaria: avisos enviados a una dirección anterior y el límite de 60 días para el pasaporte",
+   "summary_en": "A hearing notice mailed to the last address you gave the court counts, even if you moved. If a judge grants voluntary departure before the case ends and the passport is not ready, it must be shown to DHS within 60 days unless DHS extends that time; if not, the removal order takes effect.",
+   "summary_es": "Un aviso de audiencia enviado a la última dirección que usted dio al tribunal cuenta, aunque se haya mudado. Si el juez concede la salida voluntaria antes de que termine el caso y el pasaporte no está listo, hay que presentarlo al DHS en 60 días, salvo que el DHS amplíe ese plazo; si no, la orden de expulsión entra en vigor.",
+   "link_en": "/immigration-cases/in-absentia-removal-orders-and-hearing-notices/",
+   "link_es": "/es/casos-de-inmigracion/ordenes-de-deportacion-en-ausencia-y-avisos-de-audiencia/",
+   "source_url": "https://www.ecfr.gov/current/title-8/section-1240.26"
+  },
+  {
    "date": "2026-12-22",
    "precision": "day",
    "category": "correction",

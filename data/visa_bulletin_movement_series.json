@@ -1,12 +1,12 @@
 {
  "_meta": {
-  "computed_on": "2026-12-16",
+  "computed_on": "2027-01-01",
   "source": "U.S. Department of State Visa Bulletin",
-  "source_url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html",
+  "source_url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-january-2027.html",
   "first_month": "2026-01",
-  "last_month": "2026-12",
+  "last_month": "2027-01",
   "first_label": "January 2026",
-  "last_label": "December 2026",
+  "last_label": "January 2027",
   "months": [
    "2026-01",
    "2026-02",
@@ -19,7 +19,8 @@
    "2026-09",
    "2026-10",
    "2026-11",
-   "2026-12"
+   "2026-12",
+   "2027-01"
   ],
   "month_labels": {
    "2026-01": "January 2026",
@@ -33,17 +34,18 @@
    "2026-09": "September 2026",
    "2026-10": "October 2026",
    "2026-11": "November 2026",
-   "2026-12": "December 2026"
+   "2026-12": "December 2026",
+   "2027-01": "January 2027"
   },
-  "transitions": 11,
+  "transitions": 12,
   "method": "Each monthly bulletin is banked as published, then every category x country cell is differenced against the prior month. 'Days' is the calendar distance the cut-off date moved; a cell listed as C (current) or U (unavailable) has no date to difference and is counted separately, never as zero movement."
  },
  "summary": {
-  "months_banked": 12,
-  "transitions": 11,
+  "months_banked": 13,
+  "transitions": 12,
   "lines_tracked": 150,
   "final_action_lines": 75,
-  "final_action_lines_moved": 52,
+  "final_action_lines_moved": 54,
   "final_action_lines_frozen": 0,
   "final_action_frozen_lines": [],
   "final_action_lines_current_all_window": 21,
@@ -166,6 +168,16 @@
     "retrogressed": 0,
     "days_total": 1420,
     "biggest_days": 365
+   },
+   {
+    "from": "2026-12",
+    "to": "2027-01",
+    "label": "December 2026 to January 2027",
+    "advanced": 33,
+    "held": 70,
+    "retrogressed": 0,
+    "days_total": 4527,
+    "biggest_days": 516
    }
   ],
   "months_ranked_by_days": [
@@ -175,6 +187,7 @@
    "October 2026 to November 2026",
    "February 2026 to March 2026",
    "July 2026 to August 2026",
+   "December 2026 to January 2027",
    "April 2026 to May 2026",
    "June 2026 to July 2026",
    "May 2026 to June 2026",
@@ -187,31 +200,24 @@
     "cat": "F1",
     "country": "PHILIPPINES",
     "code": "22APR15",
-    "months_held": 11
+    "months_held": 12
    },
    {
     "table": "family_dates_for_filing",
     "cat": "F4",
     "country": "MEXICO",
     "code": "30APR01",
-    "months_held": 11
-   },
-   {
-    "table": "employment_dates_for_filing",
-    "cat": "5th Unreserved (including C5, T5, I5, R5)",
-    "country": "INDIA",
-    "code": "01MAY24",
-    "months_held": 11
+    "months_held": 12
    }
   ],
-  "frozen_line_count": 3,
+  "frozen_line_count": 2,
   "lines_gone_unavailable": [
    {
     "table": "employment_final_action",
     "cat": "2nd",
     "country": "INDIA",
     "first_code": "15JUL13",
-    "last_code": "01NOV13"
+    "last_code": "01MAR14"
    },
    {
     "table": "employment_final_action",
@@ -253,7 +259,7 @@
     "cat": "5th Unreserved (including C5, T5, I5, R5, NU, RU)",
     "country": "INDIA",
     "first_code": "01MAY22",
-    "last_code": "01DEC23"
+    "last_code": "01MAY24"
    },
    {
     "table": "employment_dates_for_filing",
@@ -322,7 +328,7 @@
     "last_code": "22JAN21",
     "total_days": 1536,
     "months_advanced": 6,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -337,7 +343,8 @@
      "2026-09": "22JAN20",
      "2026-10": "22JAN20",
      "2026-11": "22JAN21",
-     "2026-12": "22JAN21"
+     "2026-12": "22JAN21",
+     "2027-01": "22JAN21"
     },
     "steps": [
      {
@@ -403,6 +410,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -417,7 +430,7 @@
     "last_code": "22JAN21",
     "total_days": 1536,
     "months_advanced": 6,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -432,7 +445,8 @@
      "2026-09": "22JAN20",
      "2026-10": "22JAN20",
      "2026-11": "22JAN21",
-     "2026-12": "22JAN21"
+     "2026-12": "22JAN21",
+     "2027-01": "22JAN21"
     },
     "steps": [
      {
@@ -498,6 +512,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -512,7 +532,7 @@
     "last_code": "22JAN21",
     "total_days": 1536,
     "months_advanced": 6,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -527,7 +547,8 @@
      "2026-09": "22JAN20",
      "2026-10": "22JAN20",
      "2026-11": "22JAN21",
-     "2026-12": "22JAN21"
+     "2026-12": "22JAN21",
+     "2027-01": "22JAN21"
     },
     "steps": [
      {
@@ -595,6 +616,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -607,7 +634,7 @@
     "last_code": "22SEP08",
     "total_days": 752,
     "months_advanced": 8,
-    "months_held": 3,
+    "months_held": 4,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -622,7 +649,8 @@
      "2026-09": "01JAN08",
      "2026-10": "08SEP08",
      "2026-11": "22SEP08",
-     "2026-12": "22SEP08"
+     "2026-12": "22SEP08",
+     "2027-01": "22SEP08"
     },
     "steps": [
      {
@@ -690,6 +718,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -702,7 +736,7 @@
     "last_code": "01NOV13",
     "total_days": 245,
     "months_advanced": 2,
-    "months_held": 9,
+    "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -717,7 +751,8 @@
      "2026-09": "01MAY13",
      "2026-10": "01NOV13",
      "2026-11": "01NOV13",
-     "2026-12": "01NOV13"
+     "2026-12": "01NOV13",
+     "2027-01": "01NOV13"
     },
     "steps": [
      {
@@ -785,6 +820,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -794,9 +835,9 @@
     "country_en": "All other countries",
     "country_es": "Todos los demás países",
     "first_code": "01FEB24",
-    "last_code": "22NOV26",
-    "total_days": 1025,
-    "months_advanced": 7,
+    "last_code": "22DEC26",
+    "total_days": 1055,
+    "months_advanced": 8,
     "months_held": 4,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -812,7 +853,8 @@
      "2026-09": "22AUG26",
      "2026-10": "22SEP26",
      "2026-11": "22OCT26",
-     "2026-12": "22NOV26"
+     "2026-12": "22NOV26",
+     "2027-01": "22DEC26"
     },
     "steps": [
      {
@@ -879,6 +921,12 @@
       "from": "2026-11",
       "to": "2026-12",
       "days": 31,
+      "status": "advanced"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 30,
       "status": "advanced"
      }
     ]
@@ -889,9 +937,9 @@
     "country_en": "China (mainland-born)",
     "country_es": "China (continental)",
     "first_code": "01FEB24",
-    "last_code": "22NOV26",
-    "total_days": 1025,
-    "months_advanced": 7,
+    "last_code": "22DEC26",
+    "total_days": 1055,
+    "months_advanced": 8,
     "months_held": 4,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -907,7 +955,8 @@
      "2026-09": "22AUG26",
      "2026-10": "22SEP26",
      "2026-11": "22OCT26",
-     "2026-12": "22NOV26"
+     "2026-12": "22NOV26",
+     "2027-01": "22DEC26"
     },
     "steps": [
      {
@@ -974,6 +1023,12 @@
       "from": "2026-11",
       "to": "2026-12",
       "days": 31,
+      "status": "advanced"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 30,
       "status": "advanced"
      }
     ]
@@ -984,9 +1039,9 @@
     "country_en": "India",
     "country_es": "India",
     "first_code": "01FEB24",
-    "last_code": "22NOV26",
-    "total_days": 1025,
-    "months_advanced": 7,
+    "last_code": "22DEC26",
+    "total_days": 1055,
+    "months_advanced": 8,
     "months_held": 4,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -1002,7 +1057,8 @@
      "2026-09": "22AUG26",
      "2026-10": "22SEP26",
      "2026-11": "22OCT26",
-     "2026-12": "22NOV26"
+     "2026-12": "22NOV26",
+     "2027-01": "22DEC26"
     },
     "steps": [
      {
@@ -1070,6 +1126,12 @@
       "to": "2026-12",
       "days": 31,
       "status": "advanced"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 30,
+      "status": "advanced"
      }
     ]
    },
@@ -1079,9 +1141,9 @@
     "country_en": "Mexico",
     "country_es": "México",
     "first_code": "01FEB23",
-    "last_code": "22MAY26",
-    "total_days": 1206,
-    "months_advanced": 7,
+    "last_code": "22JUN26",
+    "total_days": 1237,
+    "months_advanced": 8,
     "months_held": 4,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -1097,7 +1159,8 @@
      "2026-09": "22AUG25",
      "2026-10": "22MAR26",
      "2026-11": "22APR26",
-     "2026-12": "22MAY26"
+     "2026-12": "22MAY26",
+     "2027-01": "22JUN26"
     },
     "steps": [
      {
@@ -1165,6 +1228,12 @@
       "to": "2026-12",
       "days": 30,
       "status": "advanced"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 31,
+      "status": "advanced"
      }
     ]
    },
@@ -1174,9 +1243,9 @@
     "country_en": "Philippines",
     "country_es": "Filipinas",
     "first_code": "01FEB24",
-    "last_code": "22NOV26",
-    "total_days": 1025,
-    "months_advanced": 7,
+    "last_code": "22DEC26",
+    "total_days": 1055,
+    "months_advanced": 8,
     "months_held": 4,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -1192,7 +1261,8 @@
      "2026-09": "22AUG26",
      "2026-10": "22SEP26",
      "2026-11": "22OCT26",
-     "2026-12": "22NOV26"
+     "2026-12": "22NOV26",
+     "2027-01": "22DEC26"
     },
     "steps": [
      {
@@ -1260,6 +1330,12 @@
       "to": "2026-12",
       "days": 31,
       "status": "advanced"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 30,
+      "status": "advanced"
      }
     ]
    },
@@ -1272,7 +1348,7 @@
     "last_code": "22AUG20",
     "total_days": 1360,
     "months_advanced": 6,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -1287,7 +1363,8 @@
      "2026-09": "22AUG19",
      "2026-10": "22AUG19",
      "2026-11": "22AUG20",
-     "2026-12": "22AUG20"
+     "2026-12": "22AUG20",
+     "2027-01": "22AUG20"
     },
     "steps": [
      {
@@ -1353,6 +1430,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -1367,7 +1450,7 @@
     "last_code": "22AUG20",
     "total_days": 1360,
     "months_advanced": 6,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -1382,7 +1465,8 @@
      "2026-09": "22AUG19",
      "2026-10": "22AUG19",
      "2026-11": "22AUG20",
-     "2026-12": "22AUG20"
+     "2026-12": "22AUG20",
+     "2027-01": "22AUG20"
     },
     "steps": [
      {
@@ -1448,6 +1532,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -1462,7 +1552,7 @@
     "last_code": "22AUG20",
     "total_days": 1360,
     "months_advanced": 6,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -1477,7 +1567,8 @@
      "2026-09": "22AUG19",
      "2026-10": "22AUG19",
      "2026-11": "22AUG20",
-     "2026-12": "22AUG20"
+     "2026-12": "22AUG20",
+     "2027-01": "22AUG20"
     },
     "steps": [
      {
@@ -1545,6 +1636,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -1557,7 +1654,7 @@
     "last_code": "15MAY10",
     "total_days": 546,
     "months_advanced": 2,
-    "months_held": 9,
+    "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -1572,7 +1669,8 @@
      "2026-09": "15FEB09",
      "2026-10": "15MAY10",
      "2026-11": "15MAY10",
-     "2026-12": "15MAY10"
+     "2026-12": "15MAY10",
+     "2027-01": "15MAY10"
     },
     "steps": [
      {
@@ -1640,6 +1738,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -1652,7 +1756,7 @@
     "last_code": "01OCT13",
     "total_days": 283,
     "months_advanced": 4,
-    "months_held": 7,
+    "months_held": 8,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -1667,7 +1771,8 @@
      "2026-09": "01JUN13",
      "2026-10": "01OCT13",
      "2026-11": "01OCT13",
-     "2026-12": "01OCT13"
+     "2026-12": "01OCT13",
+     "2027-01": "01OCT13"
     },
     "steps": [
      {
@@ -1735,6 +1840,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -1747,7 +1858,7 @@
     "last_code": "22OCT15",
     "total_days": 1505,
     "months_advanced": 6,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -1762,7 +1873,8 @@
      "2026-09": "22OCT14",
      "2026-10": "22OCT14",
      "2026-11": "22OCT15",
-     "2026-12": "22OCT15"
+     "2026-12": "22OCT15",
+     "2027-01": "22OCT15"
     },
     "steps": [
      {
@@ -1828,6 +1940,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -1842,7 +1960,7 @@
     "last_code": "22OCT15",
     "total_days": 1505,
     "months_advanced": 6,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -1857,7 +1975,8 @@
      "2026-09": "22OCT14",
      "2026-10": "22OCT14",
      "2026-11": "22OCT15",
-     "2026-12": "22OCT15"
+     "2026-12": "22OCT15",
+     "2027-01": "22OCT15"
     },
     "steps": [
      {
@@ -1923,6 +2042,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -1937,7 +2062,7 @@
     "last_code": "22OCT15",
     "total_days": 1505,
     "months_advanced": 6,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -1952,7 +2077,8 @@
      "2026-09": "22OCT14",
      "2026-10": "22OCT14",
      "2026-11": "22OCT15",
-     "2026-12": "22OCT15"
+     "2026-12": "22OCT15",
+     "2027-01": "22OCT15"
     },
     "steps": [
      {
@@ -2020,6 +2146,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -2032,7 +2164,7 @@
     "last_code": "15JUL02",
     "total_days": 440,
     "months_advanced": 4,
-    "months_held": 7,
+    "months_held": 8,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -2047,7 +2179,8 @@
      "2026-09": "01JUL01",
      "2026-10": "01JUL01",
      "2026-11": "15JUL01",
-     "2026-12": "15JUL02"
+     "2026-12": "15JUL02",
+     "2027-01": "15JUL02"
     },
     "steps": [
      {
@@ -2115,6 +2248,12 @@
       "to": "2026-12",
       "days": 365,
       "status": "advanced"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -2127,7 +2266,7 @@
     "last_code": "01AUG06",
     "total_days": 518,
     "months_advanced": 5,
-    "months_held": 6,
+    "months_held": 7,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -2142,7 +2281,8 @@
      "2026-09": "22FEB06",
      "2026-10": "22JUL06",
      "2026-11": "22JUL06",
-     "2026-12": "01AUG06"
+     "2026-12": "01AUG06",
+     "2027-01": "01AUG06"
     },
     "steps": [
      {
@@ -2210,6 +2350,12 @@
       "to": "2026-12",
       "days": 10,
       "status": "advanced"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -2222,7 +2368,7 @@
     "last_code": "22OCT12",
     "total_days": 1749,
     "months_advanced": 7,
-    "months_held": 4,
+    "months_held": 5,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -2237,7 +2383,8 @@
      "2026-09": "22OCT11",
      "2026-10": "22OCT11",
      "2026-11": "22OCT12",
-     "2026-12": "22OCT12"
+     "2026-12": "22OCT12",
+     "2027-01": "22OCT12"
     },
     "steps": [
      {
@@ -2303,6 +2450,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -2317,7 +2470,7 @@
     "last_code": "22OCT12",
     "total_days": 1749,
     "months_advanced": 7,
-    "months_held": 4,
+    "months_held": 5,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -2332,7 +2485,8 @@
      "2026-09": "22OCT11",
      "2026-10": "22OCT11",
      "2026-11": "22OCT12",
-     "2026-12": "22OCT12"
+     "2026-12": "22OCT12",
+     "2027-01": "22OCT12"
     },
     "steps": [
      {
@@ -2400,6 +2554,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -2412,7 +2572,7 @@
     "last_code": "15FEB07",
     "total_days": 106,
     "months_advanced": 2,
-    "months_held": 9,
+    "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -2427,7 +2587,8 @@
      "2026-09": "01NOV06",
      "2026-10": "15DEC06",
      "2026-11": "15DEC06",
-     "2026-12": "15FEB07"
+     "2026-12": "15FEB07",
+     "2027-01": "15FEB07"
     },
     "steps": [
      {
@@ -2495,6 +2656,12 @@
       "to": "2026-12",
       "days": 62,
       "status": "advanced"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -2507,7 +2674,7 @@
     "last_code": "22APR01",
     "total_days": 14,
     "months_advanced": 1,
-    "months_held": 10,
+    "months_held": 11,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -2522,7 +2689,8 @@
      "2026-09": "08APR01",
      "2026-10": "22APR01",
      "2026-11": "22APR01",
-     "2026-12": "22APR01"
+     "2026-12": "22APR01",
+     "2027-01": "22APR01"
     },
     "steps": [
      {
@@ -2590,6 +2758,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -2602,7 +2776,7 @@
     "last_code": "15MAY09",
     "total_days": 1028,
     "months_advanced": 7,
-    "months_held": 4,
+    "months_held": 5,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -2617,7 +2791,8 @@
      "2026-09": "22AUG07",
      "2026-10": "15MAY08",
      "2026-11": "15MAY08",
-     "2026-12": "15MAY09"
+     "2026-12": "15MAY09",
+     "2027-01": "15MAY09"
     },
     "steps": [
      {
@@ -2685,6 +2860,12 @@
       "to": "2026-12",
       "days": 365,
       "status": "advanced"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    }
@@ -2701,7 +2882,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -2714,7 +2895,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -2782,6 +2964,12 @@
       "to": "2026-12",
       "days": null,
       "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": null,
+      "status": "current"
      }
     ]
    },
@@ -2791,9 +2979,9 @@
     "country_en": "China (mainland-born)",
     "country_es": "China (continental)",
     "first_code": "01FEB23",
-    "last_code": "01AUG23",
-    "total_days": 181,
-    "months_advanced": 5,
+    "last_code": "01OCT23",
+    "total_days": 242,
+    "months_advanced": 6,
     "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -2809,7 +2997,8 @@
      "2026-09": "01JUL23",
      "2026-10": "01JUL23",
      "2026-11": "01AUG23",
-     "2026-12": "01AUG23"
+     "2026-12": "01AUG23",
+     "2027-01": "01OCT23"
     },
     "steps": [
      {
@@ -2877,6 +3066,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 61,
+      "status": "advanced"
      }
     ]
    },
@@ -2886,9 +3081,9 @@
     "country_en": "India",
     "country_es": "India",
     "first_code": "01FEB23",
-    "last_code": "01FEB23",
-    "total_days": 0,
-    "months_advanced": 3,
+    "last_code": "01JUN23",
+    "total_days": 120,
+    "months_advanced": 4,
     "months_held": 6,
     "months_retrogressed": 2,
     "months_current": 0,
@@ -2904,7 +3099,8 @@
      "2026-09": "15OCT22",
      "2026-10": "01FEB23",
      "2026-11": "01FEB23",
-     "2026-12": "01FEB23"
+     "2026-12": "01FEB23",
+     "2027-01": "01JUN23"
     },
     "steps": [
      {
@@ -2972,6 +3168,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 120,
+      "status": "advanced"
      }
     ]
    },
@@ -2986,7 +3188,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -2999,7 +3201,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -3065,6 +3268,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -3081,7 +3290,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -3094,7 +3303,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -3162,6 +3372,12 @@
       "to": "2026-12",
       "days": null,
       "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": null,
+      "status": "current"
      }
     ]
    },
@@ -3171,9 +3387,9 @@
     "country_en": "All other countries",
     "country_es": "Todos los demás países",
     "first_code": "01APR24",
-    "last_code": "01APR25",
-    "total_days": 287,
-    "months_advanced": 2,
+    "last_code": "01JAN26",
+    "total_days": 562,
+    "months_advanced": 3,
     "months_held": 2,
     "months_retrogressed": 0,
     "months_current": 5,
@@ -3189,7 +3405,8 @@
      "2026-09": "C",
      "2026-10": "01JAN25",
      "2026-11": "01APR25",
-     "2026-12": "01APR25"
+     "2026-12": "01APR25",
+     "2027-01": "01JAN26"
     },
     "steps": [
      {
@@ -3257,6 +3474,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 275,
+      "status": "advanced"
      }
     ]
    },
@@ -3266,9 +3489,9 @@
     "country_en": "China (mainland-born)",
     "country_es": "China (continental)",
     "first_code": "01SEP21",
-    "last_code": "01OCT21",
-    "total_days": 30,
-    "months_advanced": 1,
+    "last_code": "01APR22",
+    "total_days": 212,
+    "months_advanced": 2,
     "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -3284,7 +3507,8 @@
      "2026-09": "01SEP21",
      "2026-10": "01OCT21",
      "2026-11": "01OCT21",
-     "2026-12": "01OCT21"
+     "2026-12": "01OCT21",
+     "2027-01": "01APR22"
     },
     "steps": [
      {
@@ -3352,6 +3576,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 182,
+      "status": "advanced"
      }
     ]
    },
@@ -3361,9 +3591,9 @@
     "country_en": "India",
     "country_es": "India",
     "first_code": "15JUL13",
-    "last_code": "01NOV13",
-    "total_days": 48,
-    "months_advanced": 2,
+    "last_code": "01MAR14",
+    "total_days": 168,
+    "months_advanced": 3,
     "months_held": 4,
     "months_retrogressed": 1,
     "months_current": 0,
@@ -3379,7 +3609,8 @@
      "2026-09": "U",
      "2026-10": "01NOV13",
      "2026-11": "01NOV13",
-     "2026-12": "01NOV13"
+     "2026-12": "01NOV13",
+     "2027-01": "01MAR14"
     },
     "steps": [
      {
@@ -3447,6 +3678,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 120,
+      "status": "advanced"
      }
     ]
    },
@@ -3456,9 +3693,9 @@
     "country_en": "Mexico",
     "country_es": "México",
     "first_code": "01APR24",
-    "last_code": "01APR25",
-    "total_days": 287,
-    "months_advanced": 2,
+    "last_code": "01JAN26",
+    "total_days": 562,
+    "months_advanced": 3,
     "months_held": 2,
     "months_retrogressed": 0,
     "months_current": 5,
@@ -3474,7 +3711,8 @@
      "2026-09": "C",
      "2026-10": "01JAN25",
      "2026-11": "01APR25",
-     "2026-12": "01APR25"
+     "2026-12": "01APR25",
+     "2027-01": "01JAN26"
     },
     "steps": [
      {
@@ -3542,6 +3780,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 275,
+      "status": "advanced"
      }
     ]
    },
@@ -3551,9 +3795,9 @@
     "country_en": "Philippines",
     "country_es": "Filipinas",
     "first_code": "01APR24",
-    "last_code": "01APR25",
-    "total_days": 287,
-    "months_advanced": 2,
+    "last_code": "01JAN26",
+    "total_days": 562,
+    "months_advanced": 3,
     "months_held": 2,
     "months_retrogressed": 0,
     "months_current": 5,
@@ -3569,7 +3813,8 @@
      "2026-09": "C",
      "2026-10": "01JAN25",
      "2026-11": "01APR25",
-     "2026-12": "01APR25"
+     "2026-12": "01APR25",
+     "2027-01": "01JAN26"
     },
     "steps": [
      {
@@ -3637,6 +3882,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 275,
+      "status": "advanced"
      }
     ]
    },
@@ -3646,9 +3897,9 @@
     "country_en": "All other countries",
     "country_es": "Todos los demás países",
     "first_code": "22APR23",
-    "last_code": "15JUN24",
-    "total_days": 420,
-    "months_advanced": 6,
+    "last_code": "15AUG24",
+    "total_days": 481,
+    "months_advanced": 7,
     "months_held": 4,
     "months_retrogressed": 1,
     "months_current": 0,
@@ -3664,7 +3915,8 @@
      "2026-09": "01SEP24",
      "2026-10": "15MAY24",
      "2026-11": "15JUN24",
-     "2026-12": "15JUN24"
+     "2026-12": "15JUN24",
+     "2027-01": "15AUG24"
     },
     "steps": [
      {
@@ -3732,6 +3984,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 61,
+      "status": "advanced"
      }
     ]
    },
@@ -3741,9 +3999,9 @@
     "country_en": "China (mainland-born)",
     "country_es": "China (continental)",
     "first_code": "01MAY21",
-    "last_code": "22JAN22",
-    "total_days": 266,
-    "months_advanced": 6,
+    "last_code": "22JUN23",
+    "total_days": 782,
+    "months_advanced": 7,
     "months_held": 5,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -3759,7 +4017,8 @@
      "2026-09": "01JAN22",
      "2026-10": "08JAN22",
      "2026-11": "22JAN22",
-     "2026-12": "22JAN22"
+     "2026-12": "22JAN22",
+     "2027-01": "22JUN23"
     },
     "steps": [
      {
@@ -3827,6 +4086,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 516,
+      "status": "advanced"
      }
     ]
    },
@@ -3836,9 +4101,9 @@
     "country_en": "India",
     "country_es": "India",
     "first_code": "15NOV13",
-    "last_code": "22JAN14",
-    "total_days": 68,
-    "months_advanced": 3,
+    "last_code": "22MAY14",
+    "total_days": 188,
+    "months_advanced": 4,
     "months_held": 8,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -3854,7 +4119,8 @@
      "2026-09": "01JAN14",
      "2026-10": "01JAN14",
      "2026-11": "22JAN14",
-     "2026-12": "22JAN14"
+     "2026-12": "22JAN14",
+     "2027-01": "22MAY14"
     },
     "steps": [
      {
@@ -3922,6 +4188,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 120,
+      "status": "advanced"
      }
     ]
    },
@@ -3931,9 +4203,9 @@
     "country_en": "Mexico",
     "country_es": "México",
     "first_code": "22APR23",
-    "last_code": "15JUN24",
-    "total_days": 420,
-    "months_advanced": 6,
+    "last_code": "15AUG24",
+    "total_days": 481,
+    "months_advanced": 7,
     "months_held": 4,
     "months_retrogressed": 1,
     "months_current": 0,
@@ -3949,7 +4221,8 @@
      "2026-09": "01SEP24",
      "2026-10": "15MAY24",
      "2026-11": "15JUN24",
-     "2026-12": "15JUN24"
+     "2026-12": "15JUN24",
+     "2027-01": "15AUG24"
     },
     "steps": [
      {
@@ -4017,6 +4290,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 61,
+      "status": "advanced"
      }
     ]
    },
@@ -4026,9 +4305,9 @@
     "country_en": "Philippines",
     "country_es": "Filipinas",
     "first_code": "22APR23",
-    "last_code": "15AUG23",
-    "total_days": 115,
-    "months_advanced": 3,
+    "last_code": "15NOV23",
+    "total_days": 207,
+    "months_advanced": 4,
     "months_held": 8,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -4044,7 +4323,8 @@
      "2026-09": "01AUG23",
      "2026-10": "15AUG23",
      "2026-11": "15AUG23",
-     "2026-12": "15AUG23"
+     "2026-12": "15AUG23",
+     "2027-01": "15NOV23"
     },
     "steps": [
      {
@@ -4112,6 +4392,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 92,
+      "status": "advanced"
      }
     ]
    },
@@ -4124,7 +4410,7 @@
     "last_code": "01JUN22",
     "total_days": 273,
     "months_advanced": 5,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 1,
     "months_current": 0,
     "codes": {
@@ -4139,7 +4425,8 @@
      "2026-09": "01APR22",
      "2026-10": "01JAN22",
      "2026-11": "01JUN22",
-     "2026-12": "01JUN22"
+     "2026-12": "01JUN22",
+     "2027-01": "01JUN22"
     },
     "steps": [
      {
@@ -4207,6 +4494,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -4219,7 +4512,7 @@
     "last_code": "01OCT19",
     "total_days": 297,
     "months_advanced": 4,
-    "months_held": 7,
+    "months_held": 8,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -4234,7 +4527,8 @@
      "2026-09": "01MAY19",
      "2026-10": "01OCT19",
      "2026-11": "01OCT19",
-     "2026-12": "01OCT19"
+     "2026-12": "01OCT19",
+     "2027-01": "01OCT19"
     },
     "steps": [
      {
@@ -4302,6 +4596,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -4311,9 +4611,9 @@
     "country_en": "India",
     "country_es": "India",
     "first_code": "15NOV13",
-    "last_code": "22JAN14",
-    "total_days": 68,
-    "months_advanced": 3,
+    "last_code": "22MAY14",
+    "total_days": 188,
+    "months_advanced": 4,
     "months_held": 8,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -4329,7 +4629,8 @@
      "2026-09": "01JAN14",
      "2026-10": "01JAN14",
      "2026-11": "22JAN14",
-     "2026-12": "22JAN14"
+     "2026-12": "22JAN14",
+     "2027-01": "22MAY14"
     },
     "steps": [
      {
@@ -4397,6 +4698,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 120,
+      "status": "advanced"
      }
     ]
    },
@@ -4409,7 +4716,7 @@
     "last_code": "01JUN22",
     "total_days": 273,
     "months_advanced": 5,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 1,
     "months_current": 0,
     "codes": {
@@ -4424,7 +4731,8 @@
      "2026-09": "01APR22",
      "2026-10": "01JAN22",
      "2026-11": "01JUN22",
-     "2026-12": "01JUN22"
+     "2026-12": "01JUN22",
+     "2027-01": "01JUN22"
     },
     "steps": [
      {
@@ -4492,6 +4800,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -4504,7 +4818,7 @@
     "last_code": "01JAN22",
     "total_days": 122,
     "months_advanced": 3,
-    "months_held": 8,
+    "months_held": 9,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -4519,7 +4833,8 @@
      "2026-09": "01DEC21",
      "2026-10": "01JAN22",
      "2026-11": "01JAN22",
-     "2026-12": "01JAN22"
+     "2026-12": "01JAN22",
+     "2027-01": "01JAN22"
     },
     "steps": [
      {
@@ -4587,6 +4902,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -4599,7 +4920,7 @@
     "last_code": "15DEC22",
     "total_days": 713,
     "months_advanced": 5,
-    "months_held": 6,
+    "months_held": 7,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -4614,7 +4935,8 @@
      "2026-09": "15DEC22",
      "2026-10": "15DEC22",
      "2026-11": "15DEC22",
-     "2026-12": "15DEC22"
+     "2026-12": "15DEC22",
+     "2027-01": "15DEC22"
     },
     "steps": [
      {
@@ -4680,6 +5002,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -4694,7 +5022,7 @@
     "last_code": "15DEC22",
     "total_days": 713,
     "months_advanced": 5,
-    "months_held": 6,
+    "months_held": 7,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -4709,7 +5037,8 @@
      "2026-09": "15DEC22",
      "2026-10": "15DEC22",
      "2026-11": "15DEC22",
-     "2026-12": "15DEC22"
+     "2026-12": "15DEC22",
+     "2027-01": "15DEC22"
     },
     "steps": [
      {
@@ -4775,6 +5104,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -4789,7 +5124,7 @@
     "last_code": "15DEC22",
     "total_days": 713,
     "months_advanced": 5,
-    "months_held": 6,
+    "months_held": 7,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -4804,7 +5139,8 @@
      "2026-09": "15DEC22",
      "2026-10": "15DEC22",
      "2026-11": "15DEC22",
-     "2026-12": "15DEC22"
+     "2026-12": "15DEC22",
+     "2027-01": "15DEC22"
     },
     "steps": [
      {
@@ -4870,6 +5206,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -4884,7 +5226,7 @@
     "last_code": "15DEC22",
     "total_days": 713,
     "months_advanced": 5,
-    "months_held": 6,
+    "months_held": 7,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -4899,7 +5241,8 @@
      "2026-09": "15DEC22",
      "2026-10": "15DEC22",
      "2026-11": "15DEC22",
-     "2026-12": "15DEC22"
+     "2026-12": "15DEC22",
+     "2027-01": "15DEC22"
     },
     "steps": [
      {
@@ -4965,6 +5308,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -4979,7 +5328,7 @@
     "last_code": "15DEC22",
     "total_days": 713,
     "months_advanced": 5,
-    "months_held": 6,
+    "months_held": 7,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -4994,7 +5343,8 @@
      "2026-09": "15DEC22",
      "2026-10": "15DEC22",
      "2026-11": "15DEC22",
-     "2026-12": "15DEC22"
+     "2026-12": "15DEC22",
+     "2027-01": "15DEC22"
     },
     "steps": [
      {
@@ -5060,6 +5410,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -5074,7 +5430,7 @@
     "last_code": "15DEC22",
     "total_days": 518,
     "months_advanced": 4,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -5089,7 +5445,8 @@
      "2026-09": "15DEC22",
      "2026-10": "15DEC22",
      "2026-11": "15DEC22",
-     "2026-12": "15DEC22"
+     "2026-12": "15DEC22",
+     "2027-01": "15DEC22"
     },
     "steps": [
      {
@@ -5155,6 +5512,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -5169,7 +5532,7 @@
     "last_code": "15DEC22",
     "total_days": 518,
     "months_advanced": 4,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -5184,7 +5547,8 @@
      "2026-09": "15DEC22",
      "2026-10": "15DEC22",
      "2026-11": "15DEC22",
-     "2026-12": "15DEC22"
+     "2026-12": "15DEC22",
+     "2027-01": "15DEC22"
     },
     "steps": [
      {
@@ -5250,6 +5614,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -5264,7 +5634,7 @@
     "last_code": "15DEC22",
     "total_days": 518,
     "months_advanced": 4,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -5279,7 +5649,8 @@
      "2026-09": "15DEC22",
      "2026-10": "15DEC22",
      "2026-11": "15DEC22",
-     "2026-12": "15DEC22"
+     "2026-12": "15DEC22",
+     "2027-01": "15DEC22"
     },
     "steps": [
      {
@@ -5345,6 +5716,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -5359,7 +5736,7 @@
     "last_code": "15DEC22",
     "total_days": 518,
     "months_advanced": 4,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -5374,7 +5751,8 @@
      "2026-09": "15DEC22",
      "2026-10": "15DEC22",
      "2026-11": "15DEC22",
-     "2026-12": "15DEC22"
+     "2026-12": "15DEC22",
+     "2027-01": "15DEC22"
     },
     "steps": [
      {
@@ -5440,6 +5818,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -5454,7 +5838,7 @@
     "last_code": "15DEC22",
     "total_days": 518,
     "months_advanced": 4,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -5469,7 +5853,8 @@
      "2026-09": "15DEC22",
      "2026-10": "15DEC22",
      "2026-11": "15DEC22",
-     "2026-12": "15DEC22"
+     "2026-12": "15DEC22",
+     "2027-01": "15DEC22"
     },
     "steps": [
      {
@@ -5535,6 +5920,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -5551,7 +5942,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -5564,7 +5955,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -5632,6 +6024,12 @@
       "to": "2026-12",
       "days": null,
       "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": null,
+      "status": "current"
      }
     ]
    },
@@ -5641,9 +6039,9 @@
     "country_en": "China (mainland-born)",
     "country_es": "China (continental)",
     "first_code": "15AUG16",
-    "last_code": "01JAN17",
-    "total_days": 139,
-    "months_advanced": 4,
+    "last_code": "01JUN17",
+    "total_days": 290,
+    "months_advanced": 5,
     "months_held": 7,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -5659,7 +6057,8 @@
      "2026-09": "01DEC16",
      "2026-10": "01DEC16",
      "2026-11": "01DEC16",
-     "2026-12": "01JAN17"
+     "2026-12": "01JAN17",
+     "2027-01": "01JUN17"
     },
     "steps": [
      {
@@ -5727,6 +6126,12 @@
       "to": "2026-12",
       "days": 31,
       "status": "advanced"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 151,
+      "status": "advanced"
      }
     ]
    },
@@ -5736,9 +6141,9 @@
     "country_en": "India",
     "country_es": "India",
     "first_code": "01MAY22",
-    "last_code": "01DEC23",
-    "total_days": 0,
-    "months_advanced": 0,
+    "last_code": "01MAY24",
+    "total_days": 152,
+    "months_advanced": 1,
     "months_held": 7,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -5754,7 +6159,8 @@
      "2026-09": "U",
      "2026-10": "01DEC23",
      "2026-11": "01DEC23",
-     "2026-12": "01DEC23"
+     "2026-12": "01DEC23",
+     "2027-01": "01MAY24"
     },
     "steps": [
      {
@@ -5822,6 +6228,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 152,
+      "status": "advanced"
      }
     ]
    },
@@ -5836,7 +6248,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -5849,7 +6261,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -5915,6 +6328,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -5931,7 +6350,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -5944,7 +6363,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -6010,6 +6430,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -6026,7 +6452,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -6039,7 +6465,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -6105,6 +6532,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -6121,7 +6554,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -6134,7 +6567,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -6200,6 +6634,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -6216,7 +6656,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -6229,7 +6669,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -6295,6 +6736,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -6311,7 +6758,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -6324,7 +6771,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -6390,6 +6838,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -6406,7 +6860,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -6419,7 +6873,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -6485,6 +6940,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -6501,7 +6962,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -6514,7 +6975,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -6580,6 +7042,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -6596,7 +7064,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -6609,7 +7077,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -6675,6 +7144,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -6691,7 +7166,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -6704,7 +7179,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -6770,6 +7246,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -6786,7 +7268,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -6799,7 +7281,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -6865,6 +7348,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -6881,7 +7370,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -6894,7 +7383,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -6960,6 +7450,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -6976,7 +7472,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -6989,7 +7485,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -7055,6 +7552,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -7071,7 +7574,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -7084,7 +7587,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -7150,6 +7654,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -7166,7 +7676,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -7179,7 +7689,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -7245,6 +7756,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -7261,7 +7778,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -7274,7 +7791,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -7340,6 +7858,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -7356,7 +7880,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -7369,7 +7893,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -7435,6 +7960,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -7451,7 +7982,7 @@
     "last_code": "01FEB21",
     "total_days": 1249,
     "months_advanced": 6,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -7466,7 +7997,8 @@
      "2026-09": "01FEB20",
      "2026-10": "01FEB20",
      "2026-11": "01FEB21",
-     "2026-12": "01FEB21"
+     "2026-12": "01FEB21",
+     "2027-01": "01FEB21"
     },
     "steps": [
      {
@@ -7532,6 +8064,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -7546,7 +8084,7 @@
     "last_code": "01FEB21",
     "total_days": 1249,
     "months_advanced": 6,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -7561,7 +8099,8 @@
      "2026-09": "01FEB20",
      "2026-10": "01FEB20",
      "2026-11": "01FEB21",
-     "2026-12": "01FEB21"
+     "2026-12": "01FEB21",
+     "2027-01": "01FEB21"
     },
     "steps": [
      {
@@ -7627,6 +8166,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -7641,7 +8186,7 @@
     "last_code": "01FEB21",
     "total_days": 1249,
     "months_advanced": 6,
-    "months_held": 5,
+    "months_held": 6,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -7656,7 +8201,8 @@
      "2026-09": "01FEB20",
      "2026-10": "01FEB20",
      "2026-11": "01FEB21",
-     "2026-12": "01FEB21"
+     "2026-12": "01FEB21",
+     "2027-01": "01FEB21"
     },
     "steps": [
      {
@@ -7724,6 +8270,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -7733,9 +8285,9 @@
     "country_en": "Mexico",
     "country_es": "México",
     "first_code": "01SEP07",
-    "last_code": "01DEC08",
-    "total_days": 457,
-    "months_advanced": 4,
+    "last_code": "01JUN09",
+    "total_days": 639,
+    "months_advanced": 5,
     "months_held": 7,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -7751,7 +8303,8 @@
      "2026-09": "01DEC08",
      "2026-10": "01DEC08",
      "2026-11": "01DEC08",
-     "2026-12": "01DEC08"
+     "2026-12": "01DEC08",
+     "2027-01": "01JUN09"
     },
     "steps": [
      {
@@ -7819,6 +8372,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 182,
+      "status": "advanced"
      }
     ]
    },
@@ -7831,7 +8390,7 @@
     "last_code": "22APR15",
     "total_days": 0,
     "months_advanced": 0,
-    "months_held": 11,
+    "months_held": 12,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -7846,7 +8405,8 @@
      "2026-09": "22APR15",
      "2026-10": "22APR15",
      "2026-11": "22APR15",
-     "2026-12": "22APR15"
+     "2026-12": "22APR15",
+     "2027-01": "22APR15"
     },
     "steps": [
      {
@@ -7912,6 +8472,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -7928,7 +8494,7 @@
     "months_advanced": 2,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 8,
+    "months_current": 9,
     "codes": {
      "2026-01": "22DEC25",
      "2026-02": "22JAN26",
@@ -7941,7 +8507,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -8007,6 +8574,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -8023,7 +8596,7 @@
     "months_advanced": 2,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 8,
+    "months_current": 9,
     "codes": {
      "2026-01": "22DEC25",
      "2026-02": "22JAN26",
@@ -8036,7 +8609,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -8102,6 +8676,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -8118,7 +8698,7 @@
     "months_advanced": 2,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 8,
+    "months_current": 9,
     "codes": {
      "2026-01": "22DEC25",
      "2026-02": "22JAN26",
@@ -8131,7 +8711,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -8197,6 +8778,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -8213,7 +8800,7 @@
     "months_advanced": 2,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 8,
+    "months_current": 9,
     "codes": {
      "2026-01": "22DEC25",
      "2026-02": "22JAN26",
@@ -8226,7 +8813,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -8292,6 +8880,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -8308,7 +8902,7 @@
     "months_advanced": 2,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 8,
+    "months_current": 9,
     "codes": {
      "2026-01": "22DEC25",
      "2026-02": "22JAN26",
@@ -8321,7 +8915,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -8389,6 +8984,12 @@
       "to": "2026-12",
       "days": null,
       "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": null,
+      "status": "current"
      }
     ]
    },
@@ -8401,7 +9002,7 @@
     "last_code": "01SEP20",
     "total_days": 1266,
     "months_advanced": 7,
-    "months_held": 4,
+    "months_held": 5,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -8416,7 +9017,8 @@
      "2026-09": "01SEP19",
      "2026-10": "01SEP19",
      "2026-11": "01SEP20",
-     "2026-12": "01SEP20"
+     "2026-12": "01SEP20",
+     "2027-01": "01SEP20"
     },
     "steps": [
      {
@@ -8482,6 +9084,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -8496,7 +9104,7 @@
     "last_code": "01SEP20",
     "total_days": 1266,
     "months_advanced": 7,
-    "months_held": 4,
+    "months_held": 5,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -8511,7 +9119,8 @@
      "2026-09": "01SEP19",
      "2026-10": "01SEP19",
      "2026-11": "01SEP20",
-     "2026-12": "01SEP20"
+     "2026-12": "01SEP20",
+     "2027-01": "01SEP20"
     },
     "steps": [
      {
@@ -8577,6 +9186,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -8591,7 +9206,7 @@
     "last_code": "01SEP20",
     "total_days": 1266,
     "months_advanced": 7,
-    "months_held": 4,
+    "months_held": 5,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -8606,7 +9221,8 @@
      "2026-09": "01SEP19",
      "2026-10": "01SEP19",
      "2026-11": "01SEP20",
-     "2026-12": "01SEP20"
+     "2026-12": "01SEP20",
+     "2027-01": "01SEP20"
     },
     "steps": [
      {
@@ -8674,6 +9290,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -8683,9 +9305,9 @@
     "country_en": "Mexico",
     "country_es": "México",
     "first_code": "15NOV09",
-    "last_code": "22MAR11",
-    "total_days": 492,
-    "months_advanced": 3,
+    "last_code": "22JUN11",
+    "total_days": 584,
+    "months_advanced": 4,
     "months_held": 8,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -8701,7 +9323,8 @@
      "2026-09": "15MAY10",
      "2026-10": "22MAR11",
      "2026-11": "22MAR11",
-     "2026-12": "22MAR11"
+     "2026-12": "22MAR11",
+     "2027-01": "22JUN11"
     },
     "steps": [
      {
@@ -8769,6 +9392,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 92,
+      "status": "advanced"
      }
     ]
    },
@@ -8778,9 +9407,9 @@
     "country_en": "Philippines",
     "country_es": "Filipinas",
     "first_code": "01OCT13",
-    "last_code": "01OCT14",
-    "total_days": 365,
-    "months_advanced": 1,
+    "last_code": "01JAN15",
+    "total_days": 457,
+    "months_advanced": 2,
     "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -8796,7 +9425,8 @@
      "2026-09": "01OCT13",
      "2026-10": "01OCT14",
      "2026-11": "01OCT14",
-     "2026-12": "01OCT14"
+     "2026-12": "01OCT14",
+     "2027-01": "01JAN15"
     },
     "steps": [
      {
@@ -8864,6 +9494,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 92,
+      "status": "advanced"
      }
     ]
    },
@@ -8876,7 +9512,7 @@
     "last_code": "01NOV15",
     "total_days": 1197,
     "months_advanced": 5,
-    "months_held": 6,
+    "months_held": 7,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -8891,7 +9527,8 @@
      "2026-09": "01NOV14",
      "2026-10": "01NOV14",
      "2026-11": "01NOV15",
-     "2026-12": "01NOV15"
+     "2026-12": "01NOV15",
+     "2027-01": "01NOV15"
     },
     "steps": [
      {
@@ -8957,6 +9594,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -8971,7 +9614,7 @@
     "last_code": "01NOV15",
     "total_days": 1197,
     "months_advanced": 5,
-    "months_held": 6,
+    "months_held": 7,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -8986,7 +9629,8 @@
      "2026-09": "01NOV14",
      "2026-10": "01NOV14",
      "2026-11": "01NOV15",
-     "2026-12": "01NOV15"
+     "2026-12": "01NOV15",
+     "2027-01": "01NOV15"
     },
     "steps": [
      {
@@ -9052,6 +9696,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -9066,7 +9716,7 @@
     "last_code": "01NOV15",
     "total_days": 1197,
     "months_advanced": 5,
-    "months_held": 6,
+    "months_held": 7,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -9081,7 +9731,8 @@
      "2026-09": "01NOV14",
      "2026-10": "01NOV14",
      "2026-11": "01NOV15",
-     "2026-12": "01NOV15"
+     "2026-12": "01NOV15",
+     "2027-01": "01NOV15"
     },
     "steps": [
      {
@@ -9149,6 +9800,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -9158,9 +9815,9 @@
     "country_en": "Mexico",
     "country_es": "México",
     "first_code": "01JUL01",
-    "last_code": "01DEC02",
-    "total_days": 518,
-    "months_advanced": 2,
+    "last_code": "15JUL03",
+    "total_days": 744,
+    "months_advanced": 3,
     "months_held": 9,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -9176,7 +9833,8 @@
      "2026-09": "15JUL01",
      "2026-10": "01DEC02",
      "2026-11": "01DEC02",
-     "2026-12": "01DEC02"
+     "2026-12": "01DEC02",
+     "2027-01": "15JUL03"
     },
     "steps": [
      {
@@ -9244,6 +9902,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 226,
+      "status": "advanced"
      }
     ]
    },
@@ -9253,9 +9917,9 @@
     "country_en": "Philippines",
     "country_es": "Filipinas",
     "first_code": "01FEB06",
-    "last_code": "22OCT06",
-    "total_days": 263,
-    "months_advanced": 4,
+    "last_code": "01JAN07",
+    "total_days": 334,
+    "months_advanced": 5,
     "months_held": 7,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -9271,7 +9935,8 @@
      "2026-09": "08AUG06",
      "2026-10": "22OCT06",
      "2026-11": "22OCT06",
-     "2026-12": "22OCT06"
+     "2026-12": "22OCT06",
+     "2027-01": "01JAN07"
     },
     "steps": [
      {
@@ -9339,6 +10004,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 71,
+      "status": "advanced"
      }
     ]
    },
@@ -9351,7 +10022,7 @@
     "last_code": "01NOV12",
     "total_days": 1341,
     "months_advanced": 7,
-    "months_held": 4,
+    "months_held": 5,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -9366,7 +10037,8 @@
      "2026-09": "01NOV11",
      "2026-10": "01NOV11",
      "2026-11": "01NOV12",
-     "2026-12": "01NOV12"
+     "2026-12": "01NOV12",
+     "2027-01": "01NOV12"
     },
     "steps": [
      {
@@ -9432,6 +10104,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -9446,7 +10124,7 @@
     "last_code": "01NOV12",
     "total_days": 1341,
     "months_advanced": 7,
-    "months_held": 4,
+    "months_held": 5,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -9461,7 +10139,8 @@
      "2026-09": "01NOV11",
      "2026-10": "01NOV11",
      "2026-11": "01NOV12",
-     "2026-12": "01NOV12"
+     "2026-12": "01NOV12",
+     "2027-01": "01NOV12"
     },
     "steps": [
      {
@@ -9529,6 +10208,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -9541,7 +10226,7 @@
     "last_code": "15AUG07",
     "total_days": 243,
     "months_advanced": 2,
-    "months_held": 9,
+    "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -9556,7 +10241,8 @@
      "2026-09": "15DEC06",
      "2026-10": "01FEB07",
      "2026-11": "01FEB07",
-     "2026-12": "15AUG07"
+     "2026-12": "15AUG07",
+     "2027-01": "15AUG07"
     },
     "steps": [
      {
@@ -9624,6 +10310,12 @@
       "to": "2026-12",
       "days": 195,
       "status": "advanced"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -9636,7 +10328,7 @@
     "last_code": "30APR01",
     "total_days": 0,
     "months_advanced": 0,
-    "months_held": 11,
+    "months_held": 12,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -9651,7 +10343,8 @@
      "2026-09": "30APR01",
      "2026-10": "30APR01",
      "2026-11": "30APR01",
-     "2026-12": "30APR01"
+     "2026-12": "30APR01",
+     "2027-01": "30APR01"
     },
     "steps": [
      {
@@ -9719,6 +10412,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -9731,7 +10430,7 @@
     "last_code": "15NOV09",
     "total_days": 670,
     "months_advanced": 3,
-    "months_held": 8,
+    "months_held": 9,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -9746,7 +10445,8 @@
      "2026-09": "22MAR08",
      "2026-10": "22MAR09",
      "2026-11": "22MAR09",
-     "2026-12": "15NOV09"
+     "2026-12": "15NOV09",
+     "2027-01": "15NOV09"
     },
     "steps": [
      {
@@ -9814,6 +10514,12 @@
       "to": "2026-12",
       "days": 238,
       "status": "advanced"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    }
@@ -9830,7 +10536,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -9843,7 +10549,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -9909,6 +10616,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -9923,7 +10636,7 @@
     "last_code": "01JUL24",
     "total_days": 335,
     "months_advanced": 2,
-    "months_held": 9,
+    "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -9938,7 +10651,8 @@
      "2026-09": "01DEC23",
      "2026-10": "01JUL24",
      "2026-11": "01JUL24",
-     "2026-12": "01JUL24"
+     "2026-12": "01JUL24",
+     "2027-01": "01JUL24"
     },
     "steps": [
      {
@@ -10004,6 +10718,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -10018,7 +10738,7 @@
     "last_code": "01JUL24",
     "total_days": 335,
     "months_advanced": 2,
-    "months_held": 9,
+    "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -10033,7 +10753,8 @@
      "2026-09": "01DEC23",
      "2026-10": "01JUL24",
      "2026-11": "01JUL24",
-     "2026-12": "01JUL24"
+     "2026-12": "01JUL24",
+     "2027-01": "01JUL24"
     },
     "steps": [
      {
@@ -10099,6 +10820,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -10115,7 +10842,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -10128,7 +10855,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -10194,6 +10922,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -10210,7 +10944,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -10223,7 +10957,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -10291,6 +11026,12 @@
       "to": "2026-12",
       "days": null,
       "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": null,
+      "status": "current"
      }
     ]
    },
@@ -10300,9 +11041,9 @@
     "country_en": "All other countries",
     "country_es": "Todos los demás países",
     "first_code": "15OCT24",
-    "last_code": "15MAR26",
-    "total_days": 0,
-    "months_advanced": 0,
+    "last_code": "15AUG26",
+    "total_days": 153,
+    "months_advanced": 1,
     "months_held": 3,
     "months_retrogressed": 0,
     "months_current": 6,
@@ -10318,7 +11059,8 @@
      "2026-09": "C",
      "2026-10": "15MAR26",
      "2026-11": "15MAR26",
-     "2026-12": "15MAR26"
+     "2026-12": "15MAR26",
+     "2027-01": "15AUG26"
     },
     "steps": [
      {
@@ -10386,6 +11128,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 153,
+      "status": "advanced"
      }
     ]
    },
@@ -10398,7 +11146,7 @@
     "last_code": "01JAN23",
     "total_days": 365,
     "months_advanced": 1,
-    "months_held": 10,
+    "months_held": 11,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -10413,7 +11161,8 @@
      "2026-09": "01JAN22",
      "2026-10": "01JAN23",
      "2026-11": "01JAN23",
-     "2026-12": "01JAN23"
+     "2026-12": "01JAN23",
+     "2027-01": "01JAN23"
     },
     "steps": [
      {
@@ -10481,6 +11230,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -10493,7 +11248,7 @@
     "last_code": "15JAN15",
     "total_days": 410,
     "months_advanced": 2,
-    "months_held": 9,
+    "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -10508,7 +11263,8 @@
      "2026-09": "15JAN15",
      "2026-10": "15JAN15",
      "2026-11": "15JAN15",
-     "2026-12": "15JAN15"
+     "2026-12": "15JAN15",
+     "2027-01": "15JAN15"
     },
     "steps": [
      {
@@ -10576,6 +11332,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -10585,9 +11347,9 @@
     "country_en": "Mexico",
     "country_es": "México",
     "first_code": "15OCT24",
-    "last_code": "15MAR26",
-    "total_days": 0,
-    "months_advanced": 0,
+    "last_code": "15AUG26",
+    "total_days": 153,
+    "months_advanced": 1,
     "months_held": 3,
     "months_retrogressed": 0,
     "months_current": 6,
@@ -10603,7 +11365,8 @@
      "2026-09": "C",
      "2026-10": "15MAR26",
      "2026-11": "15MAR26",
-     "2026-12": "15MAR26"
+     "2026-12": "15MAR26",
+     "2027-01": "15AUG26"
     },
     "steps": [
      {
@@ -10671,6 +11434,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 153,
+      "status": "advanced"
      }
     ]
    },
@@ -10680,9 +11449,9 @@
     "country_en": "Philippines",
     "country_es": "Filipinas",
     "first_code": "15OCT24",
-    "last_code": "15MAR26",
-    "total_days": 0,
-    "months_advanced": 0,
+    "last_code": "15AUG26",
+    "total_days": 153,
+    "months_advanced": 1,
     "months_held": 3,
     "months_retrogressed": 0,
     "months_current": 6,
@@ -10698,7 +11467,8 @@
      "2026-09": "C",
      "2026-10": "15MAR26",
      "2026-11": "15MAR26",
-     "2026-12": "15MAR26"
+     "2026-12": "15MAR26",
+     "2027-01": "15AUG26"
     },
     "steps": [
      {
@@ -10766,6 +11536,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 153,
+      "status": "advanced"
      }
     ]
    },
@@ -10775,9 +11551,9 @@
     "country_en": "All other countries",
     "country_es": "Todos los demás países",
     "first_code": "01JUL23",
-    "last_code": "01AUG24",
-    "total_days": 198,
-    "months_advanced": 2,
+    "last_code": "01NOV24",
+    "total_days": 290,
+    "months_advanced": 3,
     "months_held": 2,
     "months_retrogressed": 0,
     "months_current": 5,
@@ -10793,7 +11569,8 @@
      "2026-09": "C",
      "2026-10": "01AUG24",
      "2026-11": "01AUG24",
-     "2026-12": "01AUG24"
+     "2026-12": "01AUG24",
+     "2027-01": "01NOV24"
     },
     "steps": [
      {
@@ -10861,6 +11638,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 92,
+      "status": "advanced"
      }
     ]
    },
@@ -10873,7 +11656,7 @@
     "last_code": "01APR24",
     "total_days": 821,
     "months_advanced": 2,
-    "months_held": 9,
+    "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -10888,7 +11671,8 @@
      "2026-09": "08JAN22",
      "2026-10": "01APR24",
      "2026-11": "01APR24",
-     "2026-12": "01APR24"
+     "2026-12": "01APR24",
+     "2027-01": "01APR24"
     },
     "steps": [
      {
@@ -10956,6 +11740,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -10968,7 +11758,7 @@
     "last_code": "15JAN15",
     "total_days": 153,
     "months_advanced": 1,
-    "months_held": 10,
+    "months_held": 11,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -10983,7 +11773,8 @@
      "2026-09": "15JAN15",
      "2026-10": "15JAN15",
      "2026-11": "15JAN15",
-     "2026-12": "15JAN15"
+     "2026-12": "15JAN15",
+     "2027-01": "15JAN15"
     },
     "steps": [
      {
@@ -11051,6 +11842,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -11060,9 +11857,9 @@
     "country_en": "Mexico",
     "country_es": "México",
     "first_code": "01JUL23",
-    "last_code": "01AUG24",
-    "total_days": 198,
-    "months_advanced": 2,
+    "last_code": "01NOV24",
+    "total_days": 290,
+    "months_advanced": 3,
     "months_held": 2,
     "months_retrogressed": 0,
     "months_current": 5,
@@ -11078,7 +11875,8 @@
      "2026-09": "C",
      "2026-10": "01AUG24",
      "2026-11": "01AUG24",
-     "2026-12": "01AUG24"
+     "2026-12": "01AUG24",
+     "2027-01": "01NOV24"
     },
     "steps": [
      {
@@ -11146,6 +11944,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 92,
+      "status": "advanced"
      }
     ]
    },
@@ -11158,7 +11962,7 @@
     "last_code": "01JAN24",
     "total_days": 184,
     "months_advanced": 2,
-    "months_held": 9,
+    "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -11173,7 +11977,8 @@
      "2026-09": "01JAN24",
      "2026-10": "01JAN24",
      "2026-11": "01JAN24",
-     "2026-12": "01JAN24"
+     "2026-12": "01JAN24",
+     "2027-01": "01JAN24"
     },
     "steps": [
      {
@@ -11241,6 +12046,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -11250,9 +12061,9 @@
     "country_en": "All other countries",
     "country_es": "Todos los demás países",
     "first_code": "01DEC21",
-    "last_code": "01JUL22",
-    "total_days": 212,
-    "months_advanced": 3,
+    "last_code": "01SEP22",
+    "total_days": 274,
+    "months_advanced": 4,
     "months_held": 7,
     "months_retrogressed": 1,
     "months_current": 0,
@@ -11268,7 +12079,8 @@
      "2026-09": "01AUG22",
      "2026-10": "01JUN22",
      "2026-11": "01JUL22",
-     "2026-12": "01JUL22"
+     "2026-12": "01JUL22",
+     "2027-01": "01SEP22"
     },
     "steps": [
      {
@@ -11336,6 +12148,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 62,
+      "status": "advanced"
      }
     ]
    },
@@ -11348,7 +12166,7 @@
     "last_code": "01OCT20",
     "total_days": 366,
     "months_advanced": 1,
-    "months_held": 10,
+    "months_held": 11,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -11363,7 +12181,8 @@
      "2026-09": "01OCT19",
      "2026-10": "01OCT20",
      "2026-11": "01OCT20",
-     "2026-12": "01OCT20"
+     "2026-12": "01OCT20",
+     "2027-01": "01OCT20"
     },
     "steps": [
      {
@@ -11431,6 +12250,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -11443,7 +12268,7 @@
     "last_code": "15JAN15",
     "total_days": 153,
     "months_advanced": 1,
-    "months_held": 10,
+    "months_held": 11,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -11458,7 +12283,8 @@
      "2026-09": "15JAN15",
      "2026-10": "15JAN15",
      "2026-11": "15JAN15",
-     "2026-12": "15JAN15"
+     "2026-12": "15JAN15",
+     "2027-01": "15JAN15"
     },
     "steps": [
      {
@@ -11526,6 +12352,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -11535,9 +12367,9 @@
     "country_en": "Mexico",
     "country_es": "México",
     "first_code": "01DEC21",
-    "last_code": "01JUL22",
-    "total_days": 212,
-    "months_advanced": 3,
+    "last_code": "01SEP22",
+    "total_days": 274,
+    "months_advanced": 4,
     "months_held": 7,
     "months_retrogressed": 1,
     "months_current": 0,
@@ -11553,7 +12385,8 @@
      "2026-09": "01AUG22",
      "2026-10": "01JUN22",
      "2026-11": "01JUL22",
-     "2026-12": "01JUL22"
+     "2026-12": "01JUL22",
+     "2027-01": "01SEP22"
     },
     "steps": [
      {
@@ -11621,6 +12454,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 62,
+      "status": "advanced"
      }
     ]
    },
@@ -11633,7 +12472,7 @@
     "last_code": "01JUN22",
     "total_days": 182,
     "months_advanced": 2,
-    "months_held": 8,
+    "months_held": 9,
     "months_retrogressed": 1,
     "months_current": 0,
     "codes": {
@@ -11648,7 +12487,8 @@
      "2026-09": "01AUG22",
      "2026-10": "01JUN22",
      "2026-11": "01JUN22",
-     "2026-12": "01JUN22"
+     "2026-12": "01JUN22",
+     "2027-01": "01JUN22"
     },
     "steps": [
      {
@@ -11716,6 +12556,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -11728,7 +12574,7 @@
     "last_code": "01JAN25",
     "total_days": 1388,
     "months_advanced": 2,
-    "months_held": 9,
+    "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -11743,7 +12589,8 @@
      "2026-09": "01JAN23",
      "2026-10": "01JAN25",
      "2026-11": "01JAN25",
-     "2026-12": "01JAN25"
+     "2026-12": "01JAN25",
+     "2027-01": "01JAN25"
     },
     "steps": [
      {
@@ -11809,6 +12656,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -11823,7 +12676,7 @@
     "last_code": "01JAN25",
     "total_days": 1388,
     "months_advanced": 2,
-    "months_held": 9,
+    "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -11838,7 +12691,8 @@
      "2026-09": "01JAN23",
      "2026-10": "01JAN25",
      "2026-11": "01JAN25",
-     "2026-12": "01JAN25"
+     "2026-12": "01JAN25",
+     "2027-01": "01JAN25"
     },
     "steps": [
      {
@@ -11904,6 +12758,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -11918,7 +12778,7 @@
     "last_code": "01JAN25",
     "total_days": 1388,
     "months_advanced": 2,
-    "months_held": 9,
+    "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -11933,7 +12793,8 @@
      "2026-09": "01JAN23",
      "2026-10": "01JAN25",
      "2026-11": "01JAN25",
-     "2026-12": "01JAN25"
+     "2026-12": "01JAN25",
+     "2027-01": "01JAN25"
     },
     "steps": [
      {
@@ -11999,6 +12860,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -12013,7 +12880,7 @@
     "last_code": "01JAN25",
     "total_days": 1388,
     "months_advanced": 2,
-    "months_held": 9,
+    "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -12028,7 +12895,8 @@
      "2026-09": "01JAN23",
      "2026-10": "01JAN25",
      "2026-11": "01JAN25",
-     "2026-12": "01JAN25"
+     "2026-12": "01JAN25",
+     "2027-01": "01JAN25"
     },
     "steps": [
      {
@@ -12094,6 +12962,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -12108,7 +12982,7 @@
     "last_code": "01JAN25",
     "total_days": 1388,
     "months_advanced": 2,
-    "months_held": 9,
+    "months_held": 10,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -12123,7 +12997,8 @@
      "2026-09": "01JAN23",
      "2026-10": "01JAN25",
      "2026-11": "01JAN25",
-     "2026-12": "01JAN25"
+     "2026-12": "01JAN25",
+     "2027-01": "01JAN25"
     },
     "steps": [
      {
@@ -12189,6 +13064,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -12203,7 +13084,7 @@
     "last_code": "01JAN25",
     "total_days": 731,
     "months_advanced": 1,
-    "months_held": 8,
+    "months_held": 9,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -12218,7 +13099,8 @@
      "2026-09": "01JAN23",
      "2026-10": "01JAN25",
      "2026-11": "01JAN25",
-     "2026-12": "01JAN25"
+     "2026-12": "01JAN25",
+     "2027-01": "01JAN25"
     },
     "steps": [
      {
@@ -12284,6 +13166,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -12298,7 +13186,7 @@
     "last_code": "01JAN25",
     "total_days": 731,
     "months_advanced": 1,
-    "months_held": 8,
+    "months_held": 9,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -12313,7 +13201,8 @@
      "2026-09": "01JAN23",
      "2026-10": "01JAN25",
      "2026-11": "01JAN25",
-     "2026-12": "01JAN25"
+     "2026-12": "01JAN25",
+     "2027-01": "01JAN25"
     },
     "steps": [
      {
@@ -12379,6 +13268,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -12393,7 +13288,7 @@
     "last_code": "01JAN25",
     "total_days": 731,
     "months_advanced": 1,
-    "months_held": 8,
+    "months_held": 9,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -12408,7 +13303,8 @@
      "2026-09": "01JAN23",
      "2026-10": "01JAN25",
      "2026-11": "01JAN25",
-     "2026-12": "01JAN25"
+     "2026-12": "01JAN25",
+     "2027-01": "01JAN25"
     },
     "steps": [
      {
@@ -12474,6 +13370,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -12488,7 +13390,7 @@
     "last_code": "01JAN25",
     "total_days": 731,
     "months_advanced": 1,
-    "months_held": 8,
+    "months_held": 9,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -12503,7 +13405,8 @@
      "2026-09": "01JAN23",
      "2026-10": "01JAN25",
      "2026-11": "01JAN25",
-     "2026-12": "01JAN25"
+     "2026-12": "01JAN25",
+     "2027-01": "01JAN25"
     },
     "steps": [
      {
@@ -12569,6 +13472,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -12583,7 +13492,7 @@
     "last_code": "01JAN25",
     "total_days": 731,
     "months_advanced": 1,
-    "months_held": 8,
+    "months_held": 9,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -12598,7 +13507,8 @@
      "2026-09": "01JAN23",
      "2026-10": "01JAN25",
      "2026-11": "01JAN25",
-     "2026-12": "01JAN25"
+     "2026-12": "01JAN25",
+     "2027-01": "01JAN25"
     },
     "steps": [
      {
@@ -12664,6 +13574,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": 0,
+      "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": 0,
       "status": "held"
      }
@@ -12680,7 +13596,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -12693,7 +13609,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -12761,6 +13678,12 @@
       "to": "2026-12",
       "days": null,
       "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": null,
+      "status": "current"
      }
     ]
    },
@@ -12773,7 +13696,7 @@
     "last_code": "01MAR21",
     "total_days": 1652,
     "months_advanced": 3,
-    "months_held": 8,
+    "months_held": 9,
     "months_retrogressed": 0,
     "months_current": 0,
     "codes": {
@@ -12788,7 +13711,8 @@
      "2026-09": "01MAR17",
      "2026-10": "01MAR21",
      "2026-11": "01MAR21",
-     "2026-12": "01MAR21"
+     "2026-12": "01MAR21",
+     "2027-01": "01MAR21"
     },
     "steps": [
      {
@@ -12856,6 +13780,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 0,
+      "status": "held"
      }
     ]
    },
@@ -12865,9 +13795,9 @@
     "country_en": "India",
     "country_es": "India",
     "first_code": "01MAY24",
-    "last_code": "01MAY24",
-    "total_days": 0,
-    "months_advanced": 0,
+    "last_code": "01MAY25",
+    "total_days": 365,
+    "months_advanced": 1,
     "months_held": 11,
     "months_retrogressed": 0,
     "months_current": 0,
@@ -12883,7 +13813,8 @@
      "2026-09": "01MAY24",
      "2026-10": "01MAY24",
      "2026-11": "01MAY24",
-     "2026-12": "01MAY24"
+     "2026-12": "01MAY24",
+     "2027-01": "01MAY25"
     },
     "steps": [
      {
@@ -12951,6 +13882,12 @@
       "to": "2026-12",
       "days": 0,
       "status": "held"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
+      "days": 365,
+      "status": "advanced"
      }
     ]
    },
@@ -12965,7 +13902,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -12978,7 +13915,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -13044,6 +13982,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -13060,7 +14004,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -13073,7 +14017,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -13139,6 +14084,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -13155,7 +14106,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -13168,7 +14119,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -13234,6 +14186,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -13250,7 +14208,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -13263,7 +14221,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -13329,6 +14288,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -13345,7 +14310,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -13358,7 +14323,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -13424,6 +14390,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -13440,7 +14412,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -13453,7 +14425,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -13519,6 +14492,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -13535,7 +14514,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -13548,7 +14527,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -13614,6 +14594,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -13630,7 +14616,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -13643,7 +14629,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -13709,6 +14696,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -13725,7 +14718,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -13738,7 +14731,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -13804,6 +14798,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -13820,7 +14820,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -13833,7 +14833,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -13899,6 +14900,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -13915,7 +14922,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -13928,7 +14935,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -13994,6 +15002,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -14010,7 +15024,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -14023,7 +15037,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -14089,6 +15104,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -14105,7 +15126,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -14118,7 +15139,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -14184,6 +15206,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -14200,7 +15228,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -14213,7 +15241,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -14279,6 +15308,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -14295,7 +15330,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -14308,7 +15343,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -14374,6 +15410,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -14390,7 +15432,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -14403,7 +15445,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -14469,6 +15512,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }
@@ -14485,7 +15534,7 @@
     "months_advanced": 0,
     "months_held": 0,
     "months_retrogressed": 0,
-    "months_current": 11,
+    "months_current": 12,
     "codes": {
      "2026-01": "C",
      "2026-02": "C",
@@ -14498,7 +15547,8 @@
      "2026-09": "C",
      "2026-10": "C",
      "2026-11": "C",
-     "2026-12": "C"
+     "2026-12": "C",
+     "2027-01": "C"
     },
     "steps": [
      {
@@ -14564,6 +15614,12 @@
      {
       "from": "2026-11",
       "to": "2026-12",
+      "days": null,
+      "status": "current"
+     },
+     {
+      "from": "2026-12",
+      "to": "2027-01",
       "days": null,
       "status": "current"
      }

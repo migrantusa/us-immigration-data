@@ -1,151 +1,151 @@
 ﻿table,cat,country,country_en,country_es,first_code,last_code,total_days,months_advanced,months_held,months_retrogressed,months_current
-family_final_action,F1,ALL,All other countries,Todos los demás países,08NOV16,22JAN21,1536,6,5,0,0
-family_final_action,F1,CHINA,China (mainland-born),China (continental),08NOV16,22JAN21,1536,6,5,0,0
-family_final_action,F1,INDIA,India,India,08NOV16,22JAN21,1536,6,5,0,0
-family_final_action,F1,MEXICO,Mexico,México,01SEP06,22SEP08,752,8,3,0,0
-family_final_action,F1,PHILIPPINES,Philippines,Filipinas,01MAR13,01NOV13,245,2,9,0,0
-family_final_action,F2A,ALL,All other countries,Todos los demás países,01FEB24,22NOV26,1025,7,4,0,0
-family_final_action,F2A,CHINA,China (mainland-born),China (continental),01FEB24,22NOV26,1025,7,4,0,0
-family_final_action,F2A,INDIA,India,India,01FEB24,22NOV26,1025,7,4,0,0
-family_final_action,F2A,MEXICO,Mexico,México,01FEB23,22MAY26,1206,7,4,0,0
-family_final_action,F2A,PHILIPPINES,Philippines,Filipinas,01FEB24,22NOV26,1025,7,4,0,0
-family_final_action,F2B,ALL,All other countries,Todos los demás países,01DEC16,22AUG20,1360,6,5,0,0
-family_final_action,F2B,CHINA,China (mainland-born),China (continental),01DEC16,22AUG20,1360,6,5,0,0
-family_final_action,F2B,INDIA,India,India,01DEC16,22AUG20,1360,6,5,0,0
-family_final_action,F2B,MEXICO,Mexico,México,15NOV08,15MAY10,546,2,9,0,0
-family_final_action,F2B,PHILIPPINES,Philippines,Filipinas,22DEC12,01OCT13,283,4,7,0,0
-family_final_action,F3,ALL,All other countries,Todos los demás países,08SEP11,22OCT15,1505,6,5,0,0
-family_final_action,F3,CHINA,China (mainland-born),China (continental),08SEP11,22OCT15,1505,6,5,0,0
-family_final_action,F3,INDIA,India,India,08SEP11,22OCT15,1505,6,5,0,0
-family_final_action,F3,MEXICO,Mexico,México,01MAY01,15JUL02,440,4,7,0,0
-family_final_action,F3,PHILIPPINES,Philippines,Filipinas,01MAR05,01AUG06,518,5,6,0,0
-family_final_action,F4,ALL,All other countries,Todos los demás países,08JAN08,22OCT12,1749,7,4,0,0
-family_final_action,F4,CHINA,China (mainland-born),China (continental),08JAN08,22OCT12,1749,7,4,0,0
-family_final_action,F4,INDIA,India,India,01NOV06,15FEB07,106,2,9,0,0
-family_final_action,F4,MEXICO,Mexico,México,08APR01,22APR01,14,1,10,0,0
-family_final_action,F4,PHILIPPINES,Philippines,Filipinas,22JUL06,15MAY09,1028,7,4,0,0
-employment_final_action,1st,ALL,All other countries,Todos los demás países,C,C,0,0,0,0,11
-employment_final_action,1st,CHINA,China (mainland-born),China (continental),01FEB23,01AUG23,181,5,6,0,0
-employment_final_action,1st,INDIA,India,India,01FEB23,01FEB23,0,3,6,2,0
-employment_final_action,1st,MEXICO,Mexico,México,C,C,0,0,0,0,11
-employment_final_action,1st,PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,11
-employment_final_action,2nd,ALL,All other countries,Todos los demás países,01APR24,01APR25,287,2,2,0,5
-employment_final_action,2nd,CHINA,China (mainland-born),China (continental),01SEP21,01OCT21,30,1,10,0,0
-employment_final_action,2nd,INDIA,India,India,15JUL13,01NOV13,48,2,4,1,0
-employment_final_action,2nd,MEXICO,Mexico,México,01APR24,01APR25,287,2,2,0,5
-employment_final_action,2nd,PHILIPPINES,Philippines,Filipinas,01APR24,01APR25,287,2,2,0,5
-employment_final_action,3rd,ALL,All other countries,Todos los demás países,22APR23,15JUN24,420,6,4,1,0
-employment_final_action,3rd,CHINA,China (mainland-born),China (continental),01MAY21,22JAN22,266,6,5,0,0
-employment_final_action,3rd,INDIA,India,India,15NOV13,22JAN14,68,3,8,0,0
-employment_final_action,3rd,MEXICO,Mexico,México,22APR23,15JUN24,420,6,4,1,0
-employment_final_action,3rd,PHILIPPINES,Philippines,Filipinas,22APR23,15AUG23,115,3,8,0,0
-employment_final_action,Other Workers,ALL,All other countries,Todos los demás países,01SEP21,01JUN22,273,5,5,1,0
-employment_final_action,Other Workers,CHINA,China (mainland-born),China (continental),08DEC18,01OCT19,297,4,7,0,0
-employment_final_action,Other Workers,INDIA,India,India,15NOV13,22JAN14,68,3,8,0,0
-employment_final_action,Other Workers,MEXICO,Mexico,México,01SEP21,01JUN22,273,5,5,1,0
-employment_final_action,Other Workers,PHILIPPINES,Philippines,Filipinas,01SEP21,01JAN22,122,3,8,0,0
-employment_final_action,4th,ALL,All other countries,Todos los demás países,01JAN21,15DEC22,713,5,6,0,0
-employment_final_action,4th,CHINA,China (mainland-born),China (continental),01JAN21,15DEC22,713,5,6,0,0
-employment_final_action,4th,INDIA,India,India,01JAN21,15DEC22,713,5,6,0,0
-employment_final_action,4th,MEXICO,Mexico,México,01JAN21,15DEC22,713,5,6,0,0
-employment_final_action,4th,PHILIPPINES,Philippines,Filipinas,01JAN21,15DEC22,713,5,6,0,0
-employment_final_action,Certain Religious Workers,ALL,All other countries,Todos los demás países,01JAN21,15DEC22,518,4,5,0,0
-employment_final_action,Certain Religious Workers,CHINA,China (mainland-born),China (continental),01JAN21,15DEC22,518,4,5,0,0
-employment_final_action,Certain Religious Workers,INDIA,India,India,01JAN21,15DEC22,518,4,5,0,0
-employment_final_action,Certain Religious Workers,MEXICO,Mexico,México,01JAN21,15DEC22,518,4,5,0,0
-employment_final_action,Certain Religious Workers,PHILIPPINES,Philippines,Filipinas,01JAN21,15DEC22,518,4,5,0,0
-employment_final_action,"5th Unreserved (including C5, T5, I5, R5, NU, RU)",ALL,All other countries,Todos los demás países,C,C,0,0,0,0,11
-employment_final_action,"5th Unreserved (including C5, T5, I5, R5, NU, RU)",CHINA,China (mainland-born),China (continental),15AUG16,01JAN17,139,4,7,0,0
-employment_final_action,"5th Unreserved (including C5, T5, I5, R5, NU, RU)",INDIA,India,India,01MAY22,01DEC23,0,0,7,0,0
-employment_final_action,"5th Unreserved (including C5, T5, I5, R5, NU, RU)",MEXICO,Mexico,México,C,C,0,0,0,0,11
-employment_final_action,"5th Unreserved (including C5, T5, I5, R5, NU, RU)",PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,11
-employment_final_action,"5th Set Aside: Rural (20%, including NR, RR)",ALL,All other countries,Todos los demás países,C,C,0,0,0,0,11
-employment_final_action,"5th Set Aside: Rural (20%, including NR, RR)",CHINA,China (mainland-born),China (continental),C,C,0,0,0,0,11
-employment_final_action,"5th Set Aside: Rural (20%, including NR, RR)",INDIA,India,India,C,C,0,0,0,0,11
-employment_final_action,"5th Set Aside: Rural (20%, including NR, RR)",MEXICO,Mexico,México,C,C,0,0,0,0,11
-employment_final_action,"5th Set Aside: Rural (20%, including NR, RR)",PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,11
-employment_final_action,"5th Set Aside: High Unemployment (10%, including NH, RH)",ALL,All other countries,Todos los demás países,C,C,0,0,0,0,11
-employment_final_action,"5th Set Aside: High Unemployment (10%, including NH, RH)",CHINA,China (mainland-born),China (continental),C,C,0,0,0,0,11
-employment_final_action,"5th Set Aside: High Unemployment (10%, including NH, RH)",INDIA,India,India,C,C,0,0,0,0,11
-employment_final_action,"5th Set Aside: High Unemployment (10%, including NH, RH)",MEXICO,Mexico,México,C,C,0,0,0,0,11
-employment_final_action,"5th Set Aside: High Unemployment (10%, including NH, RH)",PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,11
-employment_final_action,"5th Set Aside: Infrastructure (2%, including RI)",ALL,All other countries,Todos los demás países,C,C,0,0,0,0,11
-employment_final_action,"5th Set Aside: Infrastructure (2%, including RI)",CHINA,China (mainland-born),China (continental),C,C,0,0,0,0,11
-employment_final_action,"5th Set Aside: Infrastructure (2%, including RI)",INDIA,India,India,C,C,0,0,0,0,11
-employment_final_action,"5th Set Aside: Infrastructure (2%, including RI)",MEXICO,Mexico,México,C,C,0,0,0,0,11
-employment_final_action,"5th Set Aside: Infrastructure (2%, including RI)",PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,11
-family_dates_for_filing,F1,ALL,All other countries,Todos los demás países,01SEP17,01FEB21,1249,6,5,0,0
-family_dates_for_filing,F1,CHINA,China (mainland-born),China (continental),01SEP17,01FEB21,1249,6,5,0,0
-family_dates_for_filing,F1,INDIA,India,India,01SEP17,01FEB21,1249,6,5,0,0
-family_dates_for_filing,F1,MEXICO,Mexico,México,01SEP07,01DEC08,457,4,7,0,0
-family_dates_for_filing,F1,PHILIPPINES,Philippines,Filipinas,22APR15,22APR15,0,0,11,0,0
-family_dates_for_filing,F2A,ALL,All other countries,Todos los demás países,22DEC25,C,62,2,0,0,8
-family_dates_for_filing,F2A,CHINA,China (mainland-born),China (continental),22DEC25,C,62,2,0,0,8
-family_dates_for_filing,F2A,INDIA,India,India,22DEC25,C,62,2,0,0,8
-family_dates_for_filing,F2A,MEXICO,Mexico,México,22DEC25,C,62,2,0,0,8
-family_dates_for_filing,F2A,PHILIPPINES,Philippines,Filipinas,22DEC25,C,62,2,0,0,8
-family_dates_for_filing,F2B,ALL,All other countries,Todos los demás países,15MAR17,01SEP20,1266,7,4,0,0
-family_dates_for_filing,F2B,CHINA,China (mainland-born),China (continental),15MAR17,01SEP20,1266,7,4,0,0
-family_dates_for_filing,F2B,INDIA,India,India,15MAR17,01SEP20,1266,7,4,0,0
-family_dates_for_filing,F2B,MEXICO,Mexico,México,15NOV09,22MAR11,492,3,8,0,0
-family_dates_for_filing,F2B,PHILIPPINES,Philippines,Filipinas,01OCT13,01OCT14,365,1,10,0,0
-family_dates_for_filing,F3,ALL,All other countries,Todos los demás países,22JUL12,01NOV15,1197,5,6,0,0
-family_dates_for_filing,F3,CHINA,China (mainland-born),China (continental),22JUL12,01NOV15,1197,5,6,0,0
-family_dates_for_filing,F3,INDIA,India,India,22JUL12,01NOV15,1197,5,6,0,0
-family_dates_for_filing,F3,MEXICO,Mexico,México,01JUL01,01DEC02,518,2,9,0,0
-family_dates_for_filing,F3,PHILIPPINES,Philippines,Filipinas,01FEB06,22OCT06,263,4,7,0,0
-family_dates_for_filing,F4,ALL,All other countries,Todos los demás países,01MAR09,01NOV12,1341,7,4,0,0
-family_dates_for_filing,F4,CHINA,China (mainland-born),China (continental),01MAR09,01NOV12,1341,7,4,0,0
-family_dates_for_filing,F4,INDIA,India,India,15DEC06,15AUG07,243,2,9,0,0
-family_dates_for_filing,F4,MEXICO,Mexico,México,30APR01,30APR01,0,0,11,0,0
-family_dates_for_filing,F4,PHILIPPINES,Philippines,Filipinas,15JAN08,15NOV09,670,3,8,0,0
-employment_dates_for_filing,1st,ALL,All other countries,Todos los demás países,C,C,0,0,0,0,11
-employment_dates_for_filing,1st,CHINA,China (mainland-born),China (continental),01AUG23,01JUL24,335,2,9,0,0
-employment_dates_for_filing,1st,INDIA,India,India,01AUG23,01JUL24,335,2,9,0,0
-employment_dates_for_filing,1st,MEXICO,Mexico,México,C,C,0,0,0,0,11
-employment_dates_for_filing,1st,PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,11
-employment_dates_for_filing,2nd,ALL,All other countries,Todos los demás países,15OCT24,15MAR26,0,0,3,0,6
-employment_dates_for_filing,2nd,CHINA,China (mainland-born),China (continental),01JAN22,01JAN23,365,1,10,0,0
-employment_dates_for_filing,2nd,INDIA,India,India,01DEC13,15JAN15,410,2,9,0,0
-employment_dates_for_filing,2nd,MEXICO,Mexico,México,15OCT24,15MAR26,0,0,3,0,6
-employment_dates_for_filing,2nd,PHILIPPINES,Philippines,Filipinas,15OCT24,15MAR26,0,0,3,0,6
-employment_dates_for_filing,3rd,ALL,All other countries,Todos los demás países,01JUL23,01AUG24,198,2,2,0,5
-employment_dates_for_filing,3rd,CHINA,China (mainland-born),China (continental),01JAN22,01APR24,821,2,9,0,0
-employment_dates_for_filing,3rd,INDIA,India,India,15AUG14,15JAN15,153,1,10,0,0
-employment_dates_for_filing,3rd,MEXICO,Mexico,México,01JUL23,01AUG24,198,2,2,0,5
-employment_dates_for_filing,3rd,PHILIPPINES,Philippines,Filipinas,01JUL23,01JAN24,184,2,9,0,0
-employment_dates_for_filing,Other Workers,ALL,All other countries,Todos los demás países,01DEC21,01JUL22,212,3,7,1,0
-employment_dates_for_filing,Other Workers,CHINA,China (mainland-born),China (continental),01OCT19,01OCT20,366,1,10,0,0
-employment_dates_for_filing,Other Workers,INDIA,India,India,15AUG14,15JAN15,153,1,10,0,0
-employment_dates_for_filing,Other Workers,MEXICO,Mexico,México,01DEC21,01JUL22,212,3,7,1,0
-employment_dates_for_filing,Other Workers,PHILIPPINES,Philippines,Filipinas,01DEC21,01JUN22,182,2,8,1,0
-employment_dates_for_filing,4th,ALL,All other countries,Todos los demás países,15MAR21,01JAN25,1388,2,9,0,0
-employment_dates_for_filing,4th,CHINA,China (mainland-born),China (continental),15MAR21,01JAN25,1388,2,9,0,0
-employment_dates_for_filing,4th,INDIA,India,India,15MAR21,01JAN25,1388,2,9,0,0
-employment_dates_for_filing,4th,MEXICO,Mexico,México,15MAR21,01JAN25,1388,2,9,0,0
-employment_dates_for_filing,4th,PHILIPPINES,Philippines,Filipinas,15MAR21,01JAN25,1388,2,9,0,0
-employment_dates_for_filing,Certain Religious Workers,ALL,All other countries,Todos los demás países,15MAR21,01JAN25,731,1,8,0,0
-employment_dates_for_filing,Certain Religious Workers,CHINA,China (mainland-born),China (continental),15MAR21,01JAN25,731,1,8,0,0
-employment_dates_for_filing,Certain Religious Workers,INDIA,India,India,15MAR21,01JAN25,731,1,8,0,0
-employment_dates_for_filing,Certain Religious Workers,MEXICO,Mexico,México,15MAR21,01JAN25,731,1,8,0,0
-employment_dates_for_filing,Certain Religious Workers,PHILIPPINES,Philippines,Filipinas,15MAR21,01JAN25,731,1,8,0,0
-employment_dates_for_filing,"5th Unreserved (including C5, T5, I5, R5)",ALL,All other countries,Todos los demás países,C,C,0,0,0,0,11
-employment_dates_for_filing,"5th Unreserved (including C5, T5, I5, R5)",CHINA,China (mainland-born),China (continental),22AUG16,01MAR21,1652,3,8,0,0
-employment_dates_for_filing,"5th Unreserved (including C5, T5, I5, R5)",INDIA,India,India,01MAY24,01MAY24,0,0,11,0,0
-employment_dates_for_filing,"5th Unreserved (including C5, T5, I5, R5)",MEXICO,Mexico,México,C,C,0,0,0,0,11
-employment_dates_for_filing,"5th Unreserved (including C5, T5, I5, R5)",PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,11
-employment_dates_for_filing,"5th Set Aside: (Rural: NR, RR - 20%)",ALL,All other countries,Todos los demás países,C,C,0,0,0,0,11
-employment_dates_for_filing,"5th Set Aside: (Rural: NR, RR - 20%)",CHINA,China (mainland-born),China (continental),C,C,0,0,0,0,11
-employment_dates_for_filing,"5th Set Aside: (Rural: NR, RR - 20%)",INDIA,India,India,C,C,0,0,0,0,11
-employment_dates_for_filing,"5th Set Aside: (Rural: NR, RR - 20%)",MEXICO,Mexico,México,C,C,0,0,0,0,11
-employment_dates_for_filing,"5th Set Aside: (Rural: NR, RR - 20%)",PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,11
-employment_dates_for_filing,"5th Set Aside: (High Unemployment: NH, RH - 10%)",ALL,All other countries,Todos los demás países,C,C,0,0,0,0,11
-employment_dates_for_filing,"5th Set Aside: (High Unemployment: NH, RH - 10%)",CHINA,China (mainland-born),China (continental),C,C,0,0,0,0,11
-employment_dates_for_filing,"5th Set Aside: (High Unemployment: NH, RH - 10%)",INDIA,India,India,C,C,0,0,0,0,11
-employment_dates_for_filing,"5th Set Aside: (High Unemployment: NH, RH - 10%)",MEXICO,Mexico,México,C,C,0,0,0,0,11
-employment_dates_for_filing,"5th Set Aside: (High Unemployment: NH, RH - 10%)",PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,11
-employment_dates_for_filing,5th Set Aside: (Infrastructure: RI - 2%),ALL,All other countries,Todos los demás países,C,C,0,0,0,0,11
-employment_dates_for_filing,5th Set Aside: (Infrastructure: RI - 2%),CHINA,China (mainland-born),China (continental),C,C,0,0,0,0,11
-employment_dates_for_filing,5th Set Aside: (Infrastructure: RI - 2%),INDIA,India,India,C,C,0,0,0,0,11
-employment_dates_for_filing,5th Set Aside: (Infrastructure: RI - 2%),MEXICO,Mexico,México,C,C,0,0,0,0,11
-employment_dates_for_filing,5th Set Aside: (Infrastructure: RI - 2%),PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,11
+family_final_action,F1,ALL,All other countries,Todos los demás países,08NOV16,22JAN21,1536,6,6,0,0
+family_final_action,F1,CHINA,China (mainland-born),China (continental),08NOV16,22JAN21,1536,6,6,0,0
+family_final_action,F1,INDIA,India,India,08NOV16,22JAN21,1536,6,6,0,0
+family_final_action,F1,MEXICO,Mexico,México,01SEP06,22SEP08,752,8,4,0,0
+family_final_action,F1,PHILIPPINES,Philippines,Filipinas,01MAR13,01NOV13,245,2,10,0,0
+family_final_action,F2A,ALL,All other countries,Todos los demás países,01FEB24,22DEC26,1055,8,4,0,0
+family_final_action,F2A,CHINA,China (mainland-born),China (continental),01FEB24,22DEC26,1055,8,4,0,0
+family_final_action,F2A,INDIA,India,India,01FEB24,22DEC26,1055,8,4,0,0
+family_final_action,F2A,MEXICO,Mexico,México,01FEB23,22JUN26,1237,8,4,0,0
+family_final_action,F2A,PHILIPPINES,Philippines,Filipinas,01FEB24,22DEC26,1055,8,4,0,0
+family_final_action,F2B,ALL,All other countries,Todos los demás países,01DEC16,22AUG20,1360,6,6,0,0
+family_final_action,F2B,CHINA,China (mainland-born),China (continental),01DEC16,22AUG20,1360,6,6,0,0
+family_final_action,F2B,INDIA,India,India,01DEC16,22AUG20,1360,6,6,0,0
+family_final_action,F2B,MEXICO,Mexico,México,15NOV08,15MAY10,546,2,10,0,0
+family_final_action,F2B,PHILIPPINES,Philippines,Filipinas,22DEC12,01OCT13,283,4,8,0,0
+family_final_action,F3,ALL,All other countries,Todos los demás países,08SEP11,22OCT15,1505,6,6,0,0
+family_final_action,F3,CHINA,China (mainland-born),China (continental),08SEP11,22OCT15,1505,6,6,0,0
+family_final_action,F3,INDIA,India,India,08SEP11,22OCT15,1505,6,6,0,0
+family_final_action,F3,MEXICO,Mexico,México,01MAY01,15JUL02,440,4,8,0,0
+family_final_action,F3,PHILIPPINES,Philippines,Filipinas,01MAR05,01AUG06,518,5,7,0,0
+family_final_action,F4,ALL,All other countries,Todos los demás países,08JAN08,22OCT12,1749,7,5,0,0
+family_final_action,F4,CHINA,China (mainland-born),China (continental),08JAN08,22OCT12,1749,7,5,0,0
+family_final_action,F4,INDIA,India,India,01NOV06,15FEB07,106,2,10,0,0
+family_final_action,F4,MEXICO,Mexico,México,08APR01,22APR01,14,1,11,0,0
+family_final_action,F4,PHILIPPINES,Philippines,Filipinas,22JUL06,15MAY09,1028,7,5,0,0
+employment_final_action,1st,ALL,All other countries,Todos los demás países,C,C,0,0,0,0,12
+employment_final_action,1st,CHINA,China (mainland-born),China (continental),01FEB23,01OCT23,242,6,6,0,0
+employment_final_action,1st,INDIA,India,India,01FEB23,01JUN23,120,4,6,2,0
+employment_final_action,1st,MEXICO,Mexico,México,C,C,0,0,0,0,12
+employment_final_action,1st,PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,12
+employment_final_action,2nd,ALL,All other countries,Todos los demás países,01APR24,01JAN26,562,3,2,0,5
+employment_final_action,2nd,CHINA,China (mainland-born),China (continental),01SEP21,01APR22,212,2,10,0,0
+employment_final_action,2nd,INDIA,India,India,15JUL13,01MAR14,168,3,4,1,0
+employment_final_action,2nd,MEXICO,Mexico,México,01APR24,01JAN26,562,3,2,0,5
+employment_final_action,2nd,PHILIPPINES,Philippines,Filipinas,01APR24,01JAN26,562,3,2,0,5
+employment_final_action,3rd,ALL,All other countries,Todos los demás países,22APR23,15AUG24,481,7,4,1,0
+employment_final_action,3rd,CHINA,China (mainland-born),China (continental),01MAY21,22JUN23,782,7,5,0,0
+employment_final_action,3rd,INDIA,India,India,15NOV13,22MAY14,188,4,8,0,0
+employment_final_action,3rd,MEXICO,Mexico,México,22APR23,15AUG24,481,7,4,1,0
+employment_final_action,3rd,PHILIPPINES,Philippines,Filipinas,22APR23,15NOV23,207,4,8,0,0
+employment_final_action,Other Workers,ALL,All other countries,Todos los demás países,01SEP21,01JUN22,273,5,6,1,0
+employment_final_action,Other Workers,CHINA,China (mainland-born),China (continental),08DEC18,01OCT19,297,4,8,0,0
+employment_final_action,Other Workers,INDIA,India,India,15NOV13,22MAY14,188,4,8,0,0
+employment_final_action,Other Workers,MEXICO,Mexico,México,01SEP21,01JUN22,273,5,6,1,0
+employment_final_action,Other Workers,PHILIPPINES,Philippines,Filipinas,01SEP21,01JAN22,122,3,9,0,0
+employment_final_action,4th,ALL,All other countries,Todos los demás países,01JAN21,15DEC22,713,5,7,0,0
+employment_final_action,4th,CHINA,China (mainland-born),China (continental),01JAN21,15DEC22,713,5,7,0,0
+employment_final_action,4th,INDIA,India,India,01JAN21,15DEC22,713,5,7,0,0
+employment_final_action,4th,MEXICO,Mexico,México,01JAN21,15DEC22,713,5,7,0,0
+employment_final_action,4th,PHILIPPINES,Philippines,Filipinas,01JAN21,15DEC22,713,5,7,0,0
+employment_final_action,Certain Religious Workers,ALL,All other countries,Todos los demás países,01JAN21,15DEC22,518,4,6,0,0
+employment_final_action,Certain Religious Workers,CHINA,China (mainland-born),China (continental),01JAN21,15DEC22,518,4,6,0,0
+employment_final_action,Certain Religious Workers,INDIA,India,India,01JAN21,15DEC22,518,4,6,0,0
+employment_final_action,Certain Religious Workers,MEXICO,Mexico,México,01JAN21,15DEC22,518,4,6,0,0
+employment_final_action,Certain Religious Workers,PHILIPPINES,Philippines,Filipinas,01JAN21,15DEC22,518,4,6,0,0
+employment_final_action,"5th Unreserved (including C5, T5, I5, R5, NU, RU)",ALL,All other countries,Todos los demás países,C,C,0,0,0,0,12
+employment_final_action,"5th Unreserved (including C5, T5, I5, R5, NU, RU)",CHINA,China (mainland-born),China (continental),15AUG16,01JUN17,290,5,7,0,0
+employment_final_action,"5th Unreserved (including C5, T5, I5, R5, NU, RU)",INDIA,India,India,01MAY22,01MAY24,152,1,7,0,0
+employment_final_action,"5th Unreserved (including C5, T5, I5, R5, NU, RU)",MEXICO,Mexico,México,C,C,0,0,0,0,12
+employment_final_action,"5th Unreserved (including C5, T5, I5, R5, NU, RU)",PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,12
+employment_final_action,"5th Set Aside: Rural (20%, including NR, RR)",ALL,All other countries,Todos los demás países,C,C,0,0,0,0,12
+employment_final_action,"5th Set Aside: Rural (20%, including NR, RR)",CHINA,China (mainland-born),China (continental),C,C,0,0,0,0,12
+employment_final_action,"5th Set Aside: Rural (20%, including NR, RR)",INDIA,India,India,C,C,0,0,0,0,12
+employment_final_action,"5th Set Aside: Rural (20%, including NR, RR)",MEXICO,Mexico,México,C,C,0,0,0,0,12
+employment_final_action,"5th Set Aside: Rural (20%, including NR, RR)",PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,12
+employment_final_action,"5th Set Aside: High Unemployment (10%, including NH, RH)",ALL,All other countries,Todos los demás países,C,C,0,0,0,0,12
+employment_final_action,"5th Set Aside: High Unemployment (10%, including NH, RH)",CHINA,China (mainland-born),China (continental),C,C,0,0,0,0,12
+employment_final_action,"5th Set Aside: High Unemployment (10%, including NH, RH)",INDIA,India,India,C,C,0,0,0,0,12
+employment_final_action,"5th Set Aside: High Unemployment (10%, including NH, RH)",MEXICO,Mexico,México,C,C,0,0,0,0,12
+employment_final_action,"5th Set Aside: High Unemployment (10%, including NH, RH)",PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,12
+employment_final_action,"5th Set Aside: Infrastructure (2%, including RI)",ALL,All other countries,Todos los demás países,C,C,0,0,0,0,12
+employment_final_action,"5th Set Aside: Infrastructure (2%, including RI)",CHINA,China (mainland-born),China (continental),C,C,0,0,0,0,12
+employment_final_action,"5th Set Aside: Infrastructure (2%, including RI)",INDIA,India,India,C,C,0,0,0,0,12
+employment_final_action,"5th Set Aside: Infrastructure (2%, including RI)",MEXICO,Mexico,México,C,C,0,0,0,0,12
+employment_final_action,"5th Set Aside: Infrastructure (2%, including RI)",PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,12
+family_dates_for_filing,F1,ALL,All other countries,Todos los demás países,01SEP17,01FEB21,1249,6,6,0,0
+family_dates_for_filing,F1,CHINA,China (mainland-born),China (continental),01SEP17,01FEB21,1249,6,6,0,0
+family_dates_for_filing,F1,INDIA,India,India,01SEP17,01FEB21,1249,6,6,0,0
+family_dates_for_filing,F1,MEXICO,Mexico,México,01SEP07,01JUN09,639,5,7,0,0
+family_dates_for_filing,F1,PHILIPPINES,Philippines,Filipinas,22APR15,22APR15,0,0,12,0,0
+family_dates_for_filing,F2A,ALL,All other countries,Todos los demás países,22DEC25,C,62,2,0,0,9
+family_dates_for_filing,F2A,CHINA,China (mainland-born),China (continental),22DEC25,C,62,2,0,0,9
+family_dates_for_filing,F2A,INDIA,India,India,22DEC25,C,62,2,0,0,9
+family_dates_for_filing,F2A,MEXICO,Mexico,México,22DEC25,C,62,2,0,0,9
+family_dates_for_filing,F2A,PHILIPPINES,Philippines,Filipinas,22DEC25,C,62,2,0,0,9
+family_dates_for_filing,F2B,ALL,All other countries,Todos los demás países,15MAR17,01SEP20,1266,7,5,0,0
+family_dates_for_filing,F2B,CHINA,China (mainland-born),China (continental),15MAR17,01SEP20,1266,7,5,0,0
+family_dates_for_filing,F2B,INDIA,India,India,15MAR17,01SEP20,1266,7,5,0,0
+family_dates_for_filing,F2B,MEXICO,Mexico,México,15NOV09,22JUN11,584,4,8,0,0
+family_dates_for_filing,F2B,PHILIPPINES,Philippines,Filipinas,01OCT13,01JAN15,457,2,10,0,0
+family_dates_for_filing,F3,ALL,All other countries,Todos los demás países,22JUL12,01NOV15,1197,5,7,0,0
+family_dates_for_filing,F3,CHINA,China (mainland-born),China (continental),22JUL12,01NOV15,1197,5,7,0,0
+family_dates_for_filing,F3,INDIA,India,India,22JUL12,01NOV15,1197,5,7,0,0
+family_dates_for_filing,F3,MEXICO,Mexico,México,01JUL01,15JUL03,744,3,9,0,0
+family_dates_for_filing,F3,PHILIPPINES,Philippines,Filipinas,01FEB06,01JAN07,334,5,7,0,0
+family_dates_for_filing,F4,ALL,All other countries,Todos los demás países,01MAR09,01NOV12,1341,7,5,0,0
+family_dates_for_filing,F4,CHINA,China (mainland-born),China (continental),01MAR09,01NOV12,1341,7,5,0,0
+family_dates_for_filing,F4,INDIA,India,India,15DEC06,15AUG07,243,2,10,0,0
+family_dates_for_filing,F4,MEXICO,Mexico,México,30APR01,30APR01,0,0,12,0,0
+family_dates_for_filing,F4,PHILIPPINES,Philippines,Filipinas,15JAN08,15NOV09,670,3,9,0,0
+employment_dates_for_filing,1st,ALL,All other countries,Todos los demás países,C,C,0,0,0,0,12
+employment_dates_for_filing,1st,CHINA,China (mainland-born),China (continental),01AUG23,01JUL24,335,2,10,0,0
+employment_dates_for_filing,1st,INDIA,India,India,01AUG23,01JUL24,335,2,10,0,0
+employment_dates_for_filing,1st,MEXICO,Mexico,México,C,C,0,0,0,0,12
+employment_dates_for_filing,1st,PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,12
+employment_dates_for_filing,2nd,ALL,All other countries,Todos los demás países,15OCT24,15AUG26,153,1,3,0,6
+employment_dates_for_filing,2nd,CHINA,China (mainland-born),China (continental),01JAN22,01JAN23,365,1,11,0,0
+employment_dates_for_filing,2nd,INDIA,India,India,01DEC13,15JAN15,410,2,10,0,0
+employment_dates_for_filing,2nd,MEXICO,Mexico,México,15OCT24,15AUG26,153,1,3,0,6
+employment_dates_for_filing,2nd,PHILIPPINES,Philippines,Filipinas,15OCT24,15AUG26,153,1,3,0,6
+employment_dates_for_filing,3rd,ALL,All other countries,Todos los demás países,01JUL23,01NOV24,290,3,2,0,5
+employment_dates_for_filing,3rd,CHINA,China (mainland-born),China (continental),01JAN22,01APR24,821,2,10,0,0
+employment_dates_for_filing,3rd,INDIA,India,India,15AUG14,15JAN15,153,1,11,0,0
+employment_dates_for_filing,3rd,MEXICO,Mexico,México,01JUL23,01NOV24,290,3,2,0,5
+employment_dates_for_filing,3rd,PHILIPPINES,Philippines,Filipinas,01JUL23,01JAN24,184,2,10,0,0
+employment_dates_for_filing,Other Workers,ALL,All other countries,Todos los demás países,01DEC21,01SEP22,274,4,7,1,0
+employment_dates_for_filing,Other Workers,CHINA,China (mainland-born),China (continental),01OCT19,01OCT20,366,1,11,0,0
+employment_dates_for_filing,Other Workers,INDIA,India,India,15AUG14,15JAN15,153,1,11,0,0
+employment_dates_for_filing,Other Workers,MEXICO,Mexico,México,01DEC21,01SEP22,274,4,7,1,0
+employment_dates_for_filing,Other Workers,PHILIPPINES,Philippines,Filipinas,01DEC21,01JUN22,182,2,9,1,0
+employment_dates_for_filing,4th,ALL,All other countries,Todos los demás países,15MAR21,01JAN25,1388,2,10,0,0
+employment_dates_for_filing,4th,CHINA,China (mainland-born),China (continental),15MAR21,01JAN25,1388,2,10,0,0
+employment_dates_for_filing,4th,INDIA,India,India,15MAR21,01JAN25,1388,2,10,0,0
+employment_dates_for_filing,4th,MEXICO,Mexico,México,15MAR21,01JAN25,1388,2,10,0,0
+employment_dates_for_filing,4th,PHILIPPINES,Philippines,Filipinas,15MAR21,01JAN25,1388,2,10,0,0
+employment_dates_for_filing,Certain Religious Workers,ALL,All other countries,Todos los demás países,15MAR21,01JAN25,731,1,9,0,0
+employment_dates_for_filing,Certain Religious Workers,CHINA,China (mainland-born),China (continental),15MAR21,01JAN25,731,1,9,0,0
+employment_dates_for_filing,Certain Religious Workers,INDIA,India,India,15MAR21,01JAN25,731,1,9,0,0
+employment_dates_for_filing,Certain Religious Workers,MEXICO,Mexico,México,15MAR21,01JAN25,731,1,9,0,0
+employment_dates_for_filing,Certain Religious Workers,PHILIPPINES,Philippines,Filipinas,15MAR21,01JAN25,731,1,9,0,0
+employment_dates_for_filing,"5th Unreserved (including C5, T5, I5, R5)",ALL,All other countries,Todos los demás países,C,C,0,0,0,0,12
+employment_dates_for_filing,"5th Unreserved (including C5, T5, I5, R5)",CHINA,China (mainland-born),China (continental),22AUG16,01MAR21,1652,3,9,0,0
+employment_dates_for_filing,"5th Unreserved (including C5, T5, I5, R5)",INDIA,India,India,01MAY24,01MAY25,365,1,11,0,0
+employment_dates_for_filing,"5th Unreserved (including C5, T5, I5, R5)",MEXICO,Mexico,México,C,C,0,0,0,0,12
+employment_dates_for_filing,"5th Unreserved (including C5, T5, I5, R5)",PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,12
+employment_dates_for_filing,"5th Set Aside: (Rural: NR, RR - 20%)",ALL,All other countries,Todos los demás países,C,C,0,0,0,0,12
+employment_dates_for_filing,"5th Set Aside: (Rural: NR, RR - 20%)",CHINA,China (mainland-born),China (continental),C,C,0,0,0,0,12
+employment_dates_for_filing,"5th Set Aside: (Rural: NR, RR - 20%)",INDIA,India,India,C,C,0,0,0,0,12
+employment_dates_for_filing,"5th Set Aside: (Rural: NR, RR - 20%)",MEXICO,Mexico,México,C,C,0,0,0,0,12
+employment_dates_for_filing,"5th Set Aside: (Rural: NR, RR - 20%)",PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,12
+employment_dates_for_filing,"5th Set Aside: (High Unemployment: NH, RH - 10%)",ALL,All other countries,Todos los demás países,C,C,0,0,0,0,12
+employment_dates_for_filing,"5th Set Aside: (High Unemployment: NH, RH - 10%)",CHINA,China (mainland-born),China (continental),C,C,0,0,0,0,12
+employment_dates_for_filing,"5th Set Aside: (High Unemployment: NH, RH - 10%)",INDIA,India,India,C,C,0,0,0,0,12
+employment_dates_for_filing,"5th Set Aside: (High Unemployment: NH, RH - 10%)",MEXICO,Mexico,México,C,C,0,0,0,0,12
+employment_dates_for_filing,"5th Set Aside: (High Unemployment: NH, RH - 10%)",PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,12
+employment_dates_for_filing,5th Set Aside: (Infrastructure: RI - 2%),ALL,All other countries,Todos los demás países,C,C,0,0,0,0,12
+employment_dates_for_filing,5th Set Aside: (Infrastructure: RI - 2%),CHINA,China (mainland-born),China (continental),C,C,0,0,0,0,12
+employment_dates_for_filing,5th Set Aside: (Infrastructure: RI - 2%),INDIA,India,India,C,C,0,0,0,0,12
+employment_dates_for_filing,5th Set Aside: (Infrastructure: RI - 2%),MEXICO,Mexico,México,C,C,0,0,0,0,12
+employment_dates_for_filing,5th Set Aside: (Infrastructure: RI - 2%),PHILIPPINES,Philippines,Filipinas,C,C,0,0,0,0,12
